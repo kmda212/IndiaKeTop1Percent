@@ -45,18 +45,32 @@
     <div id="options"></div>
     <p id="status" role="status">Start the timer to choose A, B, C or D.</p>
     <button id="action">Start Puzzle</button>
+    <footer style="margin-top:12px"><a href="?puzzle=tins">Try the spice tins</a></footer>
   </main>
   <script>
     // Heights in each row, from the back of the board to the front.
-    const models = [
+    const tins = new URLSearchParams(location.search).get("puzzle") === "tins";
+    if (tins) {
+      document.querySelector("h1").textContent = "Which tray of spice tins did Meera photograph?";
+      document.querySelector("p").textContent = "The thick line marks the front. In the right-side view, the front is on the left.";
+      const link = document.querySelector("footer a");
+      link.href = "?puzzle=cubes";
+      link.textContent = "Try the cube puzzle";
+    }
+    const models = tins ? [
+      [[0, 3, 1], [2, 0, 2]],
+      [[0, 3, 1], [1, 0, 2]],
+      [[1, 3, 1], [1, 0, 2]],
+      [[0, 3, 2], [1, 0, 2]]
+    ] : [
       [[3, 1, 0], [2, 2, 1]],
       [[3, 2, 0], [1, 2, 1]],
       [[3, 1, 0], [1, 2, 1]],
       [[3, 1, 1], [1, 2, 1]]
     ];
-    const answer = 2;
+    const answer = tins ? 1 : 2;
     const colours = { B: "#82abff", Y: "#ffda65", M: "#64e0bd", R: "#ff907b" };
-    const paint = ["BYR", "MRR"];
+    const paint = tins ? ["YBR", "MYR"] : ["BYR", "MRR"];
     const names = { B: "blue", Y: "yellow", M: "mint", R: "coral", ".": "empty" };
 
     function views(model) {
@@ -66,16 +80,38 @@
           return y === undefined ? "." : paint[y][x];
         }).join(""));
       }
-      return {
-        Front: elevation([1, 0], [0, 1, 2]),
-        Back: elevation([0, 1], [2, 1, 0]),
-        Top: model.map((row, y) => row.map((height, x) => height ? paint[y][x] : ".").join(""))
-      };
+      const Front = elevation([1, 0], [0, 1, 2]);
+      const Top = model.map((row, y) => row.map((height, x) => height ? paint[y][x] : ".").join(""));
+      if (!tins) return { Front, Back: elevation([0, 1], [2, 1, 0]), Top };
+      const side = [3, 2, 1].map(level => [1, 0].map(y => {
+        const x = [2, 1, 0].find(col => model[y][col] >= level);
+        return x === undefined ? "." : paint[y][x];
+      }).join(""));
+      return { Front, Top, "Right side": side };
+    }
+
+    function tinView(title, rows) {
+      const top = title === "Top";
+      let drawing = "";
+      rows.forEach((row, y) => [...row].forEach((c, x) => {
+        const cx = 44 + (x - (row.length - 1) / 2) * 30;
+        if (top) {
+          drawing += `<circle cx="${cx}" cy="${15 + 30*y}" r="13" fill="${colours[c] || "#324563"}"/>`;
+          if (c !== ".") drawing += `<circle cx="${cx}" cy="${15 + 30*y}" r="10" fill="none" stroke="#172643" opacity=".35"/>`;
+        } else if (c !== "." && rows[y-1]?.[x] !== c) {
+          const height = (3 - y) * 24;
+          drawing += `<g transform="translate(${cx-13} ${80-height})">
+            <rect width="26" height="${height}" rx="3" fill="${colours[c]}"/>
+            <path d="M0 5H26" stroke="#172643"/><rect width="4" height="${height}" x="21" fill="#172643" opacity=".2"/>
+          </g>`;
+        }
+      }));
+      return drawing;
     }
 
     for (const [title, rows] of Object.entries(views(models[answer]))) {
       const description = rows.map(row => [...row].map(c => names[c]).join(", ")).join("; ");
-      const cells = rows.map((row, y) => [...row].map((c, x) =>
+      const cells = tins ? tinView(title, rows) : rows.map((row, y) => [...row].map((c, x) =>
         `<rect x="${x * 30}" y="${y * 30}" width="28" height="28" rx="3" fill="${colours[c] || "#2b3b59"}"/>`
       ).join("")).join("");
       const edge = title === "Top" ? '<path d="M0 63H88" stroke="white" stroke-width="4"/>' : "";
@@ -87,6 +123,18 @@
     function renderModel(model) {
       let drawing = `<path d="M74 68l72 36-48 24-72-36Z" fill="#d6ddf0" stroke="#acb9d3"/>`;
       model.forEach((row, y) => row.forEach((height, x) => {
+        if (tins && height) {
+          const h = height * 22;
+          drawing += `<g transform="translate(${74 + 24*(x-y)} ${80 + 12*(x+y) - h})"
+              fill="${colours[paint[y][x]]}" stroke="#172643">
+            <path d="M-15 0v${h}a15 7.5 0 0 0 30 0V0Z"/>
+            <path d="M9 0v${h+6}q6-2 6-6V0Z" fill="#172643" opacity=".2"/>
+            <path d="M-9 7v${h-5}" stroke="white" stroke-width="3" opacity=".4"/>
+            <path d="M-15 5a15 7.5 0 0 0 30 0" fill="none"/>
+            <ellipse rx="15" ry="7.5"/><ellipse rx="11" ry="5" opacity=".4"/>
+          </g>`;
+          return;
+        }
         for (let z = 0; z < height; z++) {
           const cx = 74 + 24 * (x - y);
           const cy = 68 + 12 * (x + y) - 22 * (z + 1);
@@ -112,7 +160,7 @@
       button.disabled = true;
       const letter = "ABCD"[i];
       button.innerHTML = renderModel(model) + letter;
-      const rows = model.map((row, y) => row.map((h, x) => h ? `${h} ${names[paint[y][x]]}` : "empty").join(", "));
+      const rows = model.map((row, y) => row.map((h, x) => h ? `${tins ? ["", "short", "medium", "tall"][h] : h} ${names[paint[y][x]]}` : "empty").join(", "));
       button.setAttribute("aria-label", `${letter}. Back row: ${rows[0]}. Front row: ${rows[1]}.`);
       button.onclick = () => {
         if (performance.now() >= deadline) return;
@@ -140,8 +188,9 @@
 
     function reveal() {
       choices[answer].classList.add("correct");
-      statusLine.textContent = (selected === answer ? "Correct! " : "") +
-        "C matches. The front shows one mint cube, the back shows one yellow cube, and the top has an empty back-right corner.";
+      statusLine.textContent = (selected === answer ? "Correct! " : "") + (tins
+        ? "B matches. The front shows a short mint tin, the top has an empty back-left spot, and the right side shows a shorter coral tin behind the taller one."
+        : "C matches. The front shows one mint cube, the back shows one yellow cube, and the top has an empty back-right corner.");
       action.textContent = "Play Again";
       action.onclick = start;
     }
@@ -153,7 +202,7 @@
         button.classList.remove("correct");
         button.setAttribute("aria-pressed", "false");
       });
-      statusLine.textContent = "Choose the matching stack.";
+      statusLine.textContent = tins ? "Choose the matching tray." : "Choose the matching stack.";
       action.hidden = true;
       deadline = performance.now() + 5000;
       tick();

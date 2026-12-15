@@ -17,16 +17,18 @@ Each game has 10 questions, mainly on quantitative aptitude, reasoning, common s
 
 ## Puzzle categories
 
+### Everyday reasoning, numbers and words
+
 | Category | Example 1 | Example 2 |
 | --- | --- | --- |
 | Matchsticks | Neha made her cricket score of 96 with matchsticks. Can you beat it by moving one match? | Aman used matchsticks to show `3 + 3 = 8` for his homework. Which match can he move to fix it? |
-| 3D views | A shopkeeper photographed a stack of boxes from the front, back and top. Which stack is hers? | Riya built stairs with toy blocks. Which picture shows them from directly above? |
+| 3D views | A shopkeeper photographed a stack of boxes from the front, back and top. Which stack is hers? | [Meera photographed her spice tins from the front, top and right side. Which tray is hers?](../Demo/ThreeViewsDemo/index.html?puzzle=tins) |
 | Family relationships | Your mother's brother picks you up from school. How do you introduce him to a friend? | At a wedding, Ravi points to Mira and says, "She's my sister's daughter." How is Mira related to Ravi? |
 | Queue positions | Asha is 4th from the front and 6th from the back at a ticket counter. How many people are in line? | Five people are ahead of Kabir at the bakery. Two leave. What position is he in now? |
 | Age ordering | The oldest cousin bats first. Dev is older than Tara but younger than Ali. Who bats first? | Pia is 8, Jai is 13 and Noor is 10. They board the bus youngest first. Who boards second? |
 | Word games | On a road trip, Dad asks you to drop one letter from `PLANE` to make a word for a narrow road. What is it? | A shoe shop sign reads `RAIN____` and `FOOT____`. Which four letters complete both words? |
 | Word jumbles | A juice stall's menu says `GOMAN`. Which fruit did the owner mean? | At the zoo, a clue reads `RIGET`. Which animal should you look for? |
-| Item frequency | A librarian needs to label every red book in the pictured stack. How many labels does she need? | A tea seller's last six orders were chai, coffee, chai, milk, coffee and chai. Which drink sold the most? |
+| Item frequency | A librarian logged returns as fiction, poetry, fiction, travel, poetry. Which genre came back least often? | A tea seller's last six orders were chai, coffee, chai, milk, coffee and chai. Which drink sold the most? |
 | Visual counting | [Meera needs one sticker for each apple in this crate. How many stickers does she need?](../Demo/FruitCountDemo/index.html) | A florist is picking out the sunflowers in the pictured bouquet. How many will she find? |
 | Path tracing | [Raju pulls the ribbon marked START at the school fair. Which of six prizes does he win?](../Demo/RibbonDemo/index.html) | Priya holds one of four tangled kite strings. Which kite is hers? |
 | Everyday maths | Raju buys a school bag, a pen and an eraser for a total of Rs 1,200 before a 10% discount. How much does he pay? | Meena paid Rs 60 for four pens. How much will six of the same pens cost at that price per pen? |
@@ -37,3 +39,80 @@ Each game has 10 questions, mainly on quantitative aptitude, reasoning, common s
 | Shape counting | A window has three rows of three square panes. Counting larger squares too, how many squares does the frame form? | A cafe cuts three square sandwiches in half diagonally. How many triangular pieces can it serve? |
 | Codes and ciphers | A treasure hunt uses A = 1 through Z = 26. Which pet does the clue `3-1-20` name? | For a class game, replace each letter of your team name `DOG` with the next letter of the alphabet. What goes on your badge? |
 | Common sense | At sports day, you pass the runner in second place. What place are you in now? | A milk bill is due on the 28th of every month. How many times a year will you pay it? |
+| Card games | Meera needs three consecutive cards of the same suit. She has the 5 and 7 of hearts. Which card completes her run? | Raju can play a card that matches the number or suit of the 8 of clubs. He holds the 3 of hearts, 8 of diamonds and 6 of spades. Which can he play? |
+
+### Grids and dice
+
+| Category | Question pattern | Example 1 | Example 2 |
+| --- | --- | --- | --- |
+| Mini Sudoku | Fill missing digits so each row, column and 2 by 2 box contains 1 to 4 exactly once. | [Which number goes in the yellow square of Riya's 4 by 4 Sudoku?](../Demo/GridsAndDiceDemo/index.html#sudoku) | Which pair of digits completes the last row of the newspaper's mini Sudoku? |
+| Word search | Hide themed words in a letter grid. State which directions players may read. | [Which two fruits are hidden in the juice stall's letter grid? Read right or down.](../Demo/GridsAndDiceDemo/index.html#words) | Find three animal names running across or down the zoo's puzzle board. |
+| Numbered dice | Show the dots on rolled dice. Ask for a total or a hidden face using a stated rule. | [How many spaces does Kabir move if he adds the two rolls shown?](../Demo/GridsAndDiceDemo/index.html#dice) | The top face shows 2 and opposite faces add to 7. Which number is underneath? |
+| Six-sided picture dice | Give each face a different print. Show two views of the same die or specify a roll. | [Which print is opposite the heart on Meera's die?](../Demo/GridsAndDiceDemo/index.html#prints) | A toy die has a different animal on each face. Which animal lands on top after one roll to the right? |
+| Cube folding and unfolding | Show six connected squares with distinct prints and four 3D dice. Only one choice may match after folding and rotating. The reverse puzzle starts with the cube. | [Meera folds this paper pattern with the prints facing out. Which die can she make?](../Demo/GridsAndDiceDemo/index.html#fold) | Which flat pattern folds into the gift box shown? |
+
+### Visual observation
+
+| Category | Example 1 | Example 2 |
+| --- | --- | --- |
+| Spot the difference | Compare the two market photos side by side. Which three prices differ? | Look at both birthday cards. Which decoration is different? |
+| Odd one out | Which umbrella has a different stripe pattern from the rest? | All but one sock have a matching partner. Which sock is left over? |
+| Mirror images | Which picture shows how the lettering on Raju's shirt looks in a mirror? | Which reflection of the shop sign would you see in a rear-view mirror? |
+| Shadow matching | Which shadow belongs to the child holding a bat? | Which kitchen utensil casts the silhouette on the wall? |
+| Hidden objects | Where is the house key in this cluttered drawer? | Can you find the gecko among the leaves? |
+| Missing piece | Which tile fragment fits the crack in the floor? | Which scrap fits the torn corner of Meera's map? |
+| Rotated objects | Which key matches yours after turning it without flipping it? | Which picture shows the school badge turned a quarter turn clockwise? |
+| Overlapping objects | Which postcard lies beneath all the others on the desk? | Which notebook can you lift without moving another one? |
+| Impossible pictures | What is physically impossible about the staircase in this station sketch? | Which detail in the playground drawing contradicts the direction of sunlight? |
+| Pattern completion | Which motif comes next along the rangoli border? | Which row of beads continues the bracelet's repeating pattern? |
+
+### Physical and mechanical reasoning
+
+| Category | Example 1 | Example 2 |
+| --- | --- | --- |
+| Water flow | Which glass fills first through the open pipes shown? | Which flower bed stays dry when the marked garden tap opens? |
+| Gear rotation | The first of three meshed gears turns clockwise. Which way does the last turn? | A 12-tooth gear turns twice. How many turns does the 24-tooth gear it drives make? |
+| Balance scales | Two apples balance three oranges. How many equally sized oranges balance six identical apples? | Which bag is heaviest according to the two tilted scales? |
+| Pulleys | Which bucket rises when Raju pulls the marked rope? | A flagpole uses one fixed pulley. How much rope must Mira pull to raise the flag 2 metres? |
+| Domino effect | Which bell rings when the first domino falls along the pictured rows? | Which single domino should Dev remove to stop both rows from reaching the toy car? |
+| Paper folding | Fold a napkin in half twice and punch through all layers away from the folds. How many holes appear when opened? | Which cutout appears when the pictured paper snowflake is unfolded? |
+| Ball and ramps | Which basket catches the marble rolling down these ramps? | Which way should Tara tilt the middle ramp to send the ball into the blue cup? |
+| Container capacity | Which holds more juice: six 150 ml cups or a 1 litre jug? | How many full 750 ml bottles can you fill from a 4 litre can? |
+| Moving mechanisms | Which way does the toy train's piston slide as the crank turns through the marked arc? | Which puppet arm rises when the linked lever shown is pushed down? |
+
+### Memory and attention
+
+For recall questions, hide the original scene before asking the question. Include viewing time in the 60 seconds.
+
+| Category | Example 1 | Example 2 |
+| --- | --- | --- |
+| Visual memory | Which of these dishes was on the breakfast table? | What number was printed on the bus ticket you just saw? |
+| Missing object | Which toy disappeared when the shelf was shown again? | Which vegetable did the vendor remove between photos? |
+| Position memory | Who was sitting next to Priya in the class photo? | Which locker held the cricket bat? |
+| Colour memory | What colour was the fruit seller's umbrella? | Which two colours were on the team's scarf? |
+| Sequence memory | Which light flashed fourth at the fair? | In what order did the three customers enter the bakery? |
+| Object tracking | Which cup hides the coin after the cups are shuffled? | Follow the marked suitcase after its tag disappears. Which belt does it reach? |
+| Selective attention | How many passes did the red team complete while both teams practised? | While the crowd cheers, how many times does the referee blow the whistle? |
+| Change detection | After the kitchen photo disappears and returns, which two jars have swapped places? | When the station board reappears, which train's platform number has changed? |
+
+### Logical deduction and planning
+
+| Category | Example 1 | Example 2 |
+| --- | --- | --- |
+| Truth and lies | Only one sign is true. Box A says "Prize in B", B says "Not in A" and C says "Not in B". Which box holds the prize? | One of two twins always lies. Anu says they both tell the truth. Which twin lies? |
+| Who owns what? | Ravi, Pia and Dev each own a different pet: a cat, dog or rabbit. Ravi owns the dog and Pia doesn't own the cat. Who owns the rabbit? | Tara, Jai and Noor brought fruit, nuts and biscuits, one snack each. Tara brought fruit and Jai didn't bring nuts. Who brought the biscuits? |
+| Seating arrangements | Four friends sit around a square table. Raj sits next to both Pia and Ali. Who sits opposite Raj if Dev is the fourth friend? | At the cinema, Noor sits between Dev and Pia in three adjacent seats. Dev is on the aisle at the left. Who sits on the right? |
+| Scheduling | The hall is booked from 10 to 11 and noon to 2. When can a one-hour rehearsal fit between 10 and 2? | A tutor is free Monday and Thursday. Ravi can attend Tuesday or Thursday. Which day works for both? |
+| Minimum moves | What's the fewest car slides needed to clear the exit in this parking puzzle? | How few adjacent swaps put lockers labelled `3, 1, 2` in ascending order? |
+| Route optimization | Which route on the street map visits all three customers in the fewest kilometres? | Which bus connection on the timetable gets Meera home earliest, including the wait? |
+| Venn diagrams | Of 30 pupils, 18 play cricket, 12 play football and 5 play both. How many play neither? | Of 20 guests, 14 drink tea and 9 drink coffee. Everyone drinks at least one. How many drink both? |
+| Elimination puzzles | Which suitcase matches all three clues: wheels, a blue tag and no stripes? | Which menu item is dairy-free, costs under Rs 80 and is available before noon? |
+
+### Creative and lateral thinking
+
+| Category | Example 1 | Example 2 |
+| --- | --- | --- |
+| Emoji puzzles | A packing list shows 🌧️ + 🧥. What should you take? | A cafe menu shows 🍋 + 🥤. Which lemon drink is on offer? |
+| Picture equations | At a fruit stall, 🥭 + 🥭 + 🍌 costs Rs 50 and 🥭 + 🍌 costs Rs 30. What does one mango cost? | A menu shows 🥪 + 🥪 = Rs 80 and 🥪 + 🧃 = Rs 65. What does the juice cost? |
+| Rebus puzzles | A greeting card shows `HEAD` above `HEELS`. Which phrase does it suggest? | A poster shows `READ` between two lines. What familiar expression does it illustrate? |
+| Hidden assumptions | A farmer has 17 sheep. All but nine come indoors. How many stay outside? | Two fathers and two sons buy one ticket each. How can three tickets be enough? |
