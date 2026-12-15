@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Quick Counts | India Ke Top 1%</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100svh; padding: 24px 16px; display: grid; place-items: center;
+      background: radial-gradient(#d7d4c8 1px, transparent 1px) 0 0 / 20px 20px #faf7ed;
+      color: #172643; font: 18px/1.5 system-ui, sans-serif;
+    }
+    main { width: min(100%, 760px); min-width: 0 }
+    header, .row { display: flex; align-items: center; justify-content: space-between; gap: 12px }
+    header { margin-bottom: 20px; font-weight: 850 }
+    .badge, small {
+      font-size: 13px; font-weight: 800; text-transform: uppercase; letter-spacing: .09em;
+    }
+    .badge { background: #ffe17b; padding: 5px 12px; border-radius: 20px }
+    article {
+      background: white; padding: clamp(20px, 5vw, 52px); text-align: center;
+      border: 2px solid; border-radius: 28px; box-shadow: 5px 6px #172643;
+    }
+    h1 { font-size: clamp(42px, 8vw, 78px); letter-spacing: -.06em; margin: 12px 0 }
+    h2 { font-size: clamp(24px, 4vw, 36px); line-height: 1.35; text-wrap: balance }
+    p { max-width: 44ch; margin: 16px auto 28px; color: #475674 }
+    .tiles { display: flex; gap: 10px; justify-content: center; margin: 14px 0 30px }
+    .tiles b {
+      display: grid; place-items: center; width: 1.55em; height: 1.55em;
+      border: 2px solid; border-radius: 22%; box-shadow: 0 4px #172643;
+      font-size: clamp(30px, 6vw, 48px); transform: rotate(-9deg); background: #92e5cd;
+    }
+    .tiles b:nth-child(even) { transform: rotate(9deg); background: #ffe17b }
+    .tiles b:nth-child(3) { background: #ffad99 }
+    button {
+      font: inherit; font-weight: 750; cursor: pointer; color: white; background: #324cce;
+      padding: 14px 28px; border: 0; border-radius: 14px;
+    }
+    button:hover { background: #24379b }
+    #clock { font-size: 26px; font-weight: 800; font-variant-numeric: tabular-nums }
+    progress { display: block; width: 100%; height: 12px; accent-color: #324cce }
+    img { max-width: 100%; max-height: 150px }
+    #choices { display: grid; grid-template-columns: 1fr 1fr; gap: 12px }
+    label {
+      background: #f1f3fc; padding: 12px; border: 2px solid transparent;
+      border-radius: 14px; font-size: 22px; font-weight: 650; cursor: pointer;
+    }
+    label:has(:checked) { border-color: #324cce }
+    input[type=radio] { accent-color: #324cce; margin-inline-end: 10px }
+    input[type=text] {
+      width: 100%; font: inherit; padding: 14px; text-align: center;
+      border: 2px solid #c6cde2; border-radius: 12px;
+    }
+    input:disabled, label:has(:disabled) { cursor: default; opacity: 1; color: inherit }
+    #answer { background: #d3f7e9; padding: 16px; border-radius: 14px; font-size: 23px }
+    #status { font-weight: 700; margin: 22px 0 0 }
+    #game button { margin-top: 22px }
+  </style>
+</head>
+<body>
+  <main>
+    <header>India Ke Top 1% <span class="badge">Easy quant</span></header>
+    <article>
+      <section id="intro">
+        <div class="tiles" aria-hidden="true"><b>+</b><b>−</b><b>×</b><b>÷</b></div>
+        <h1>Quick Counts</h1>
+        <small>10 questions &middot; <span id="duration"></span> seconds each</small>
+        <p>Discuss each question together. Pick or type your group’s answer before time runs out, then reveal the solution.</p>
+        <button id="start">Start Quiz &rarr;</button>
+      </section>
+      <section id="game" hidden>
+        <div class="row"><small id="count"></small><span id="clock" role="timer"></span></div>
+        <progress aria-label="Seconds remaining"></progress>
+        <div id="content" dir="auto">
+          <h2 id="prompt" tabindex="-1"></h2>
+          <img hidden alt="">
+          <div id="choices"></div>
+          <input type="text" aria-label="Group answer" placeholder="Your group’s answer" autocomplete="off" dir="auto">
+        </div>
+        <div role="status">
+          <div id="status"></div>
+          <div id="answer" hidden dir="auto"></div>
+        </div>
+        <button id="reveal" hidden>Reveal Answer</button>
+        <button id="next" hidden>Next Question</button>
+      </section>
+    </article>
+  </main>
+  <script>
+    const questions = [
+      { text: "A notebook costs ₹25. How much do 4 notebooks cost?",
+        options: ["₹75", "₹90", "₹100", "₹125"], answer: "₹100", work: "4 × ₹25 = ₹100" },
+      { text: "What is 15% of 200?", answer: "30", work: "15 × 200 ÷ 100 = 30" },
+      { text: "How many minutes are there in 2 hours and 15 minutes?",
+        options: ["115", "125", "135", "150"], answer: "135", work: "2 × 60 + 15 = 135" },
+      { text: "What fraction of the circle is shaded?",
+        image: "circle.svg", alt: "A circle with three of four equal parts shaded.",
+        options: ["1/4", "1/2", "2/3", "3/4"], answer: "3/4", work: "3 of the 4 equal parts are shaded." },
+      { text: "What is the average of 6, 8 and 10?", answer: "8", work: "(6 + 8 + 10) ÷ 3 = 8" },
+      { text: "A ₹500 shirt is discounted by 10%. What is the sale price?",
+        options: ["₹400", "₹450", "₹475", "₹490"], answer: "₹450", work: "₹500 − ₹50 = ₹450" },
+      { text: "What is the perimeter of a square with sides of 7 cm?",
+        answer: "28 cm", work: "4 × 7 cm = 28 cm" },
+      { text: "24 आम 6 बच्चों में बराबर बाँटे गए। हर बच्चे को कितने आम मिले?", lang: "hi",
+        translation: "24 mangoes are shared equally among 6 children. How many does each child get?",
+        options: ["3", "4", "5", "6"], answer: "4 आम", work: "24 ÷ 6 = 4" },
+      { text: "A bus travels at 40 km/h. How far does it go in 30 minutes?",
+        answer: "20 km", work: "40 km/h × 0.5 h = 20 km" },
+      { text: "A box has red and blue balls in a 2:3 ratio. If there are 20 balls, how many are red?",
+        options: ["8", "10", "12", "15"], answer: "8", work: "20 × 2 ÷ (2 + 3) = 8" }
+    ];
+
+    const $ = selector => document.querySelector(selector);
+    const questionSeconds = 5; // Testing only; standard rounds use 60 seconds.
+    $("#duration").textContent = questionSeconds;
+    $("progress").max = questionSeconds;
+    let index = 0;
+    let deadline;
+
+    function tick() {
+      const remaining = Math.max(0, deadline - performance.now());
+      const seconds = Math.ceil(remaining / 1000);
+      $("#clock").textContent = seconds === 60 ? "01:00" : `00:${String(seconds).padStart(2, "0")}`;
+      $("progress").value = seconds;
+      if (remaining > 0) {
+        setTimeout(tick, remaining - (seconds - 1) * 1000);
+      } else {
+        document.querySelectorAll("input").forEach(input => input.disabled = true);
+        $("#status").textContent = "Time’s up!";
+        $("#reveal").hidden = false;
+      }
+    }
+
+    function showQuestion() {
+      const q = questions[index];
+      $("#count").textContent = `Question ${index + 1} of ${questions.length}`;
+      $("#content").lang = q.lang || "en";
+      $("#prompt").textContent = q.text;
+      if (q.translation) {
+        const translation = document.createElement("p");
+        translation.lang = "en";
+        translation.textContent = q.translation;
+        $("#prompt").append(translation);
+      }
+      $("img").hidden = !q.image;
+      if (q.image) {
+        $("img").src = q.image;
+        $("img").alt = q.alt;
+      }
+      $("#choices").replaceChildren();
+      for (const option of q.options || []) {
+        const label = document.createElement("label");
+        const radio = document.createElement("input");
+        radio.type = "radio";
+        radio.name = "choice";
+        label.append(radio, option);
+        $("#choices").append(label);
+      }
+      const field = $("input[type=text]");
+      field.hidden = Boolean(q.options);
+      field.disabled = false;
+      field.value = "";
+      $("#status").textContent = "";
+      $("#answer").hidden = true;
+      $("#next").hidden = true;
+      $("#prompt").focus();
+      deadline = performance.now() + questionSeconds * 1000;
+      tick();
+    }
+
+    $("#start").onclick = () => {
+      $("#intro").hidden = true;
+      $("#game").hidden = false;
+      showQuestion();
+    };
+    $("#reveal").onclick = () => {
+      const q = questions[index];
+      const last = index === questions.length - 1;
+      $("#reveal").hidden = true;
+      $("#status").textContent = last ? "Quiz complete! Final answer:" : "Correct answer";
+      $("#answer").lang = q.lang || "en";
+      $("#answer").textContent = `${q.answer} — ${q.work}`;
+      $("#answer").hidden = false;
+      $("#next").textContent = last ? "Play Again" : "Next Question";
+      $("#next").hidden = false;
+      $("#next").focus();
+    };
+    $("#next").onclick = () => {
+      index = (index + 1) % questions.length;
+      showQuestion();
+    };
+  </script>
+</body>
+</html>

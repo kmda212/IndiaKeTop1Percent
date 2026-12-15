@@ -1,0 +1,196 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Matchstick Challenge | India Ke Top 1%</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 18px;
+      background: radial-gradient(#d7d4c8 1px, transparent 1px) 0 0 / 20px 20px #faf7ed;
+      color: #172643; font: 18px/1.5 system-ui, sans-serif;
+    }
+    main {
+      text-align: center; width: min(100%, 640px); padding: clamp(16px, 4vw, 36px);
+      border: 2px solid; background: white; border-radius: 28px; box-shadow: 5px 6px #172643;
+    }
+    header { display: flex; justify-content: space-between; align-items: center; font-weight: 800 }
+    #clock { background: #ffe17b; border-radius: 24px; padding: 4px 14px; font-variant-numeric: tabular-nums }
+    h1 { font-size: clamp(24px, 5vw, 34px); line-height: 1.2; text-wrap: balance }
+    fieldset {
+      margin: 0; padding: 24px 0; border: none; border-radius: 20px; background: #172643;
+      display: flex; justify-content: center; gap: 0.2em; font-size: clamp(84px, 28vw, 136px);
+    }
+    .digit { position: relative; width: 1em; height: 1.7em }
+    fieldset.equation { font-size: min(17vw, 104px); gap: .08em; align-items: center }
+    .operator { color: #ffe17b; font: bold .7em/1 system-ui; width: 1em }
+    .slot {
+      font-size: inherit; position: absolute; width: .66em; height: .32em; padding: 0;
+      border: none; background: transparent; border-radius: .08em; transform: translate(-50%, -50%);
+    }
+    .vertical { transform: translate(-50%, -50%) rotate(90deg) }
+    .slot::before {
+      content: ""; display: block; height: .09em; border-radius: .04em;
+      background: linear-gradient(#ffdf9d, #d59551); box-shadow: 0 3px 4px #0006;
+    }
+    .slot:not(.empty)::after {
+      content: ""; position: absolute; right: 0; top: .09em; width: .17em; height: .14em;
+      border-radius: 50%; background: radial-gradient(at 40% 30%, #ff9e78, #e14135 65%);
+    }
+    .empty::before { background: none; box-shadow: none; outline: 2px dashed #98aac7 }
+    .slot:enabled { cursor: pointer }
+    .slot:enabled:hover, .slot:focus-visible { outline: 2px solid white }
+    .highlight::before { background: #78ffce; box-shadow: 0 0 14px #78ffce }
+    #action {
+      background: #324cce; color: white; border: none; padding: 14px 26px;
+      border-radius: 14px; font: inherit; font-weight: 750; cursor: pointer;
+    }
+    #action:hover { background: #24379b }
+  </style>
+</head>
+<body>
+  <main>
+    <header>Matchstick Challenge <span id="clock" role="timer">00:05</span></header>
+    <h1></h1>
+    <fieldset disabled></fieldset>
+    <p id="message" role="status">Tap a match, then tap a dashed space to move it.</p>
+    <button id="action">Start Puzzle</button>
+  </main>
+  <script>
+    const board = document.querySelector("fieldset");
+    const action = document.querySelector("#action");
+    const message = document.querySelector("#message");
+    const clock = document.querySelector("#clock");
+    const positions = [
+      ["top", 50, 15], ["upper left", 15, 50], ["upper right", 85, 50],
+      ["middle", 50, 85], ["lower left", 15, 120], ["lower right", 85, 120],
+      ["bottom", 50, 155]
+    ];
+    const puzzles = [
+      {
+        prompt: "Move one matchstick to make a number larger than 96.",
+        display: "96",
+        solutions: [
+          { from: 11, to: 9, text: "96 becomes 99. Move the lower-left match of the 6 to its upper right." }
+        ]
+      },
+      {
+        prompt: "Move one matchstick to make the equation correct.",
+        display: "3+3=8",
+        solutions: [
+          { from: 2, to: 1, text: "5 + 3 = 8. Move the first 3's upper-right match to its upper left." },
+          { from: 9, to: 8, text: "3 + 5 = 8. Move the second 3's upper-right match to its upper left." }
+        ]
+      }
+    ];
+    const gaps = { 3: [1, 4], 6: [2], 8: [], 9: [4] };
+    const slots = [];
+    let index = 0;
+    let selected, deadline, solution;
+
+    function addDigit(value, side) {
+      const digit = document.createElement("div");
+      digit.className = "digit";
+      board.append(digit);
+      for (const [name, x, y] of positions) {
+        const slot = document.createElement("button");
+        slot.className = x === 50 ? "slot" : "slot vertical";
+        slot.style.left = `${x / 100}em`;
+        slot.style.top = `${y / 100}em`;
+        slot.dataset.position = `${side} digit, ${name}`;
+        slot.classList.toggle("initial-gap", gaps[value].includes(digit.childElementCount));
+        slot.onclick = () => choose(slot);
+        digit.append(slot);
+        slots.push(slot);
+      }
+    }
+
+    function loadPuzzle() {
+      const { prompt, display } = puzzles[index];
+      document.querySelector("h1").textContent = prompt;
+      board.setAttribute("aria-label", display);
+      board.classList.toggle("equation", display.includes("="));
+      board.replaceChildren();
+      slots.length = 0;
+      const sides = display.includes("=") ? ["Left", "Middle", "Right"] : ["Left", "Right"];
+      for (const symbol of display) {
+        if (symbol === "+" || symbol === "=") {
+          const operator = document.createElement("span");
+          operator.className = "operator";
+          operator.textContent = symbol;
+          board.append(operator);
+        } else {
+          addDigit(symbol, sides.shift());
+        }
+      }
+      draw();
+    }
+
+    function draw(from, to) {
+      for (const slot of slots) {
+        const empty = slot === from || (slot !== to && slot.classList.contains("initial-gap"));
+        slot.classList.toggle("empty", empty);
+        slot.classList.toggle("highlight", slot === to);
+        slot.setAttribute("aria-label", `${slot.dataset.position}, ${empty ? "empty" : "match"}`);
+      }
+    }
+
+    function choose(slot) {
+      if (performance.now() >= deadline) return;
+      if (!slot.classList.contains("empty")) {
+        selected?.classList.remove("highlight");
+        selected = slot;
+        selected.classList.add("highlight");
+        message.textContent = "Tap a dashed space to place the match.";
+      } else if (selected) {
+        draw(selected, slot);
+        solution = puzzles[index].solutions.find(move => slots[move.from] === selected && slots[move.to] === slot);
+        board.disabled = true;
+        message.textContent = "Move recorded. Wait for the timer.";
+      } else {
+        message.textContent = "Select a match first.";
+      }
+    }
+
+    function tick() {
+      const remaining = Math.max(0, deadline - performance.now());
+      clock.textContent = `00:0${Math.ceil(remaining / 1000)}`;
+      if (remaining > 0) {
+        setTimeout(tick, remaining % 1000 || 1000);
+        return;
+      }
+      board.disabled = true;
+      message.textContent = "Time's up!";
+      action.textContent = "Reveal Answer";
+      action.onclick = reveal;
+      action.hidden = false;
+    }
+
+    function reveal() {
+      const move = solution || puzzles[index].solutions[0];
+      draw(slots[move.from], slots[move.to]);
+      message.textContent = (solution ? "Correct! " : "") + move.text;
+      action.textContent = index === puzzles.length - 1 ? "Play Again" : "Next Question";
+      action.onclick = () => {
+        index = (index + 1) % puzzles.length;
+        start();
+      };
+    }
+
+    function start() {
+      loadPuzzle();
+      selected = null;
+      solution = null;
+      action.hidden = true;
+      board.disabled = false;
+      message.textContent = "Tap a match, then tap a dashed space to move it.";
+      deadline = performance.now() + 5000;
+      tick();
+    }
+
+    loadPuzzle();
+    action.onclick = start;
+  </script>
+</body>
+</html>

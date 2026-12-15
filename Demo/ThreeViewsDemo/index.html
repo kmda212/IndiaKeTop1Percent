@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Three Views | India Ke Top 1%</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 14px;
+      background: radial-gradient(#d7d4c8 1px, transparent 1px) 0 0 / 20px 20px #faf7ed;
+      color: #172643; font: 16px/1.4 system-ui, sans-serif;
+    }
+    main {
+      width: min(100%, 860px); padding: clamp(12px, 3vw, 30px); text-align: center;
+      background: white; border: 2px solid; border-radius: 24px; box-shadow: 5px 6px #172643;
+    }
+    header { display: flex; align-items: center; justify-content: space-between; font-weight: 800 }
+    #clock { background: #ffe17b; border-radius: 22px; padding: 5px 14px; font-variant-numeric: tabular-nums }
+    h1 { font-size: clamp(22px, 4vw, 32px); margin: 12px 0; text-wrap: balance }
+    section { display: flex; background: #172643; color: white; padding: 14px 0; border-radius: 16px }
+    figure { flex: 1; margin: 0; font-weight: 650 }
+    figure + figure { border-left: 1px solid #536078 }
+    svg { display: block; width: 100%; height: clamp(80px, 15vw, 130px) }
+    #options { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px }
+    button { font: inherit; font-weight: 750; border-radius: 14px; cursor: pointer }
+    .choice { background: #f4f6fe; color: inherit; border: 2px solid #d6ddf0; padding: 8px }
+    .choice:enabled:hover, .choice[aria-pressed=true] { border-color: #324cce; background: #e1e6ff }
+    .choice.correct { background: #cefae5; border-color: #08794e }
+    .choice:disabled { cursor: default; opacity: 1 }
+    #action { padding: 12px 24px; color: white; background: #324cce; border: none }
+    #status { font-weight: 600 }
+    @media (max-width: 570px) {
+      #options { grid-template-columns: repeat(2, 1fr) }
+      .choice svg { height: 100px }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>Three Views <span id="clock" role="timer">00:05</span></header>
+    <h1>Which stack of cubes matches all three views?</h1>
+    <section aria-label="Clues"></section>
+    <p>The thick line marks the front edge. Match the colours as well as the shape.</p>
+    <div id="options"></div>
+    <p id="status" role="status">Start the timer to choose A, B, C or D.</p>
+    <button id="action">Start Puzzle</button>
+  </main>
+  <script>
+    // Heights in each row, from the back of the board to the front.
+    const models = [
+      [[3, 1, 0], [2, 2, 1]],
+      [[3, 2, 0], [1, 2, 1]],
+      [[3, 1, 0], [1, 2, 1]],
+      [[3, 1, 1], [1, 2, 1]]
+    ];
+    const answer = 2;
+    const colours = { B: "#82abff", Y: "#ffda65", M: "#64e0bd", R: "#ff907b" };
+    const paint = ["BYR", "MRR"];
+    const names = { B: "blue", Y: "yellow", M: "mint", R: "coral", ".": "empty" };
+
+    function views(model) {
+      function elevation(rows, columns) {
+        return [3, 2, 1].map(level => columns.map(x => {
+          const y = rows.find(row => model[row][x] >= level);
+          return y === undefined ? "." : paint[y][x];
+        }).join(""));
+      }
+      return {
+        Front: elevation([1, 0], [0, 1, 2]),
+        Back: elevation([0, 1], [2, 1, 0]),
+        Top: model.map((row, y) => row.map((height, x) => height ? paint[y][x] : ".").join(""))
+      };
+    }
+
+    for (const [title, rows] of Object.entries(views(models[answer]))) {
+      const description = rows.map(row => [...row].map(c => names[c]).join(", ")).join("; ");
+      const cells = rows.map((row, y) => [...row].map((c, x) =>
+        `<rect x="${x * 30}" y="${y * 30}" width="28" height="28" rx="3" fill="${colours[c] || "#2b3b59"}"/>`
+      ).join("")).join("");
+      const edge = title === "Top" ? '<path d="M0 63H88" stroke="white" stroke-width="4"/>' : "";
+      document.querySelector("section").insertAdjacentHTML("beforeend",
+        `<figure><svg viewBox="-5 -5 98 98" role="img" aria-label="${description}">${cells}${edge}</svg>
+        <figcaption>${title}</figcaption></figure>`);
+    }
+
+    function renderModel(model) {
+      let drawing = `<path d="M74 68l72 36-48 24-72-36Z" fill="#d6ddf0" stroke="#acb9d3"/>`;
+      model.forEach((row, y) => row.forEach((height, x) => {
+        for (let z = 0; z < height; z++) {
+          const cx = 74 + 24 * (x - y);
+          const cy = 68 + 12 * (x + y) - 22 * (z + 1);
+          drawing += `<g transform="translate(${cx} ${cy})" fill="${colours[paint[y][x]]}" stroke="#172643" stroke-linejoin="round">
+            <path d="M0 0l24 12-24 12-24-12Z"/>
+            <path d="M-24 12l24 12v22l-24-12Z"/>
+            <path d="M24 12L0 24v22l24-12Z"/>
+            <path d="M24 12L0 24v22l24-12Z" fill="#172643" opacity=".23"/>
+          </g>`;
+        }
+      }));
+      return `<svg viewBox="15 -2 142 136" aria-hidden="true">${drawing}
+        <path d="M26 92l72 36" stroke="#172643" stroke-width="5"/></svg>`;
+    }
+
+    const action = document.querySelector("#action");
+    const statusLine = document.querySelector("#status");
+    const clock = document.querySelector("#clock");
+    let deadline, selected;
+    const choices = models.map((model, i) => {
+      const button = document.createElement("button");
+      button.className = "choice";
+      button.disabled = true;
+      const letter = "ABCD"[i];
+      button.innerHTML = renderModel(model) + letter;
+      const rows = model.map((row, y) => row.map((h, x) => h ? `${h} ${names[paint[y][x]]}` : "empty").join(", "));
+      button.setAttribute("aria-label", `${letter}. Back row: ${rows[0]}. Front row: ${rows[1]}.`);
+      button.onclick = () => {
+        if (performance.now() >= deadline) return;
+        selected = i;
+        choices.forEach((choice, j) => choice.setAttribute("aria-pressed", i === j));
+        statusLine.textContent = `You chose ${letter}. You can change your choice until time runs out.`;
+      };
+      document.querySelector("#options").append(button);
+      return button;
+    });
+
+    function tick() {
+      const remaining = Math.max(0, deadline - performance.now());
+      clock.textContent = `00:0${Math.ceil(remaining / 1000)}`;
+      if (remaining > 0) {
+        setTimeout(tick, remaining % 1000 || 1000);
+        return;
+      }
+      choices.forEach(button => button.disabled = true);
+      statusLine.textContent = "Time's up!";
+      action.textContent = "Reveal Answer";
+      action.onclick = reveal;
+      action.hidden = false;
+    }
+
+    function reveal() {
+      choices[answer].classList.add("correct");
+      statusLine.textContent = (selected === answer ? "Correct! " : "") +
+        "C matches. The front shows one mint cube, the back shows one yellow cube, and the top has an empty back-right corner.";
+      action.textContent = "Play Again";
+      action.onclick = start;
+    }
+
+    function start() {
+      selected = null;
+      choices.forEach(button => {
+        button.disabled = false;
+        button.classList.remove("correct");
+        button.setAttribute("aria-pressed", "false");
+      });
+      statusLine.textContent = "Choose the matching stack.";
+      action.hidden = true;
+      deadline = performance.now() + 5000;
+      tick();
+    }
+    action.onclick = start;
+  </script>
+</body>
+</html>

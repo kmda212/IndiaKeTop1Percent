@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fruit Stall | India Ke Top 1%</title>
+  <style>
+    * { box-sizing: border-box }
+    body {
+      margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 16px;
+      background: radial-gradient(#d7d4c8 1px, transparent 1px) 0 0 / 20px 20px #faf7ed;
+      color: #172643; font: 17px/1.4 system-ui, sans-serif;
+    }
+    main {
+      width: min(100%, 670px); text-align: center; background: white;
+      border: 2px solid; border-radius: 24px; box-shadow: 5px 6px #172643;
+      padding: clamp(14px, 4vw, 30px);
+    }
+    header { display: flex; align-items: center; justify-content: space-between; font-weight: 800 }
+    #clock { background: #ffe17b; padding: 5px 14px; border-radius: 20px; font-variant-numeric: tabular-nums }
+    h1 { font-size: clamp(21px, 4vw, 29px); line-height: 1.25; text-wrap: balance }
+    svg { display: block; width: 100%; max-height: 42svh }
+    .cover { background: #183e39; color: #fff3ce; border-radius: 16px }
+    .cover text { font: 800 36px system-ui; letter-spacing: 3px }
+    .cover #crate, svg:not(.cover) #sign, .number { display: none }
+    .revealed .number { display: block; font: 800 24px system-ui; fill: white }
+    .revealed .other { opacity: .25 }
+    #choices { display: flex; gap: 10px; margin-top: 16px }
+    button { border-radius: 14px; font: inherit; font-weight: 750; cursor: pointer }
+    #choices button { flex: 1; border: 2px solid #d6ddf0; background: #f4f6fe; color: inherit; padding: 10px 0 }
+    #choices button:enabled:hover, #choices [aria-pressed=true] { border-color: #324cce; background: #dce3ff }
+    #choices button.correct { border-color: #08794e; background: #cefae5 }
+    button:disabled { cursor: default; opacity: 1 }
+    #action { border: none; padding: 12px 24px; background: #324cce; color: white }
+    #action:hover { background: #24379b }
+  </style>
+</head>
+<body>
+  <main>
+    <header>Fruit Stall <span role="timer" id="clock">00:05</span></header>
+    <h1>Meera needs one sticker for each apple in this crate. How many stickers does she need?</h1>
+    <svg class="cover" viewBox="0 0 580 336" role="img" aria-label="Closed fruit crate" text-anchor="middle">
+      <defs>
+        <radialGradient id="red" cx=".3" cy=".25" r=".75">
+          <stop stop-color="#ff7966"/><stop offset="1" stop-color="#c81c39"/>
+        </radialGradient>
+        <g id="apple">
+          <path fill="url(#red)" d="M0-18C-38-36-40 19-14 31Q-8 34 0 30Q9 34 15 31C40 18 37-35 0-18"/>
+          <path d="M0-14Q0-26-6-32" fill="none" stroke="#552f22" stroke-width="5" stroke-linecap="round"/>
+          <path fill="#409641" d="M0-22Q2-38 22-34Q16-19 0-22"/>
+          <path d="M-19 1Q-19-7-13-9" fill="none" stroke="#ffb9ae" stroke-width="5" stroke-linecap="round"/>
+        </g>
+        <g id="pear">
+          <path d="M0-20Q0-30 7-34" fill="none" stroke="#552f22" stroke-width="5"/>
+          <path fill="#aaca3b" d="M0-25C16-25 10-11 22 3C47 40-46 41-22 3C-10-11-17-25 0-25"/>
+          <ellipse cx="-12" cy="10" rx="5" ry="9" fill="#dfee78"/>
+        </g>
+        <g id="orange">
+          <circle cy="3" r="28" fill="#ff9822"/>
+          <path d="M0-22Q-17-19-22-32Q-5-36 0-22" fill="#28794d"/>
+          <path d="M-18-3Q-15-12-7-14" fill="none" stroke="#ffd16c" stroke-width="6" stroke-linecap="round"/>
+          <circle cx="12" cy="15" r="2" fill="#d96a16"/><circle cx="17" cy="9" r="2" fill="#d96a16"/>
+        </g>
+      </defs>
+      <g id="sign">
+        <path d="M0 40H580M0 296H580" stroke="#ffe17b" stroke-width="10" stroke-dasharray="29 12"/>
+        <use href="#apple" x="290" y="128"/>
+        <text x="290" y="217" fill="currentColor">FRESH FRUIT</text>
+      </g>
+      <g id="crate">
+        <rect width="580" height="336" rx="16" fill="#bf7a42"/>
+        <rect x="12" y="12" width="556" height="312" rx="9" fill="#ffedbf" stroke="#844829" stroke-width="4"/>
+        <path d="M14 90H566M14 168H566M14 246H566" stroke="#e2bf88" stroke-width="3"/>
+        <g id="fruit"></g>
+      </g>
+    </svg>
+    <div id="choices"></div>
+    <p role="status">You have 5 seconds to count the apples and pick a number.</p>
+    <button id="action">Start Puzzle</button>
+  </main>
+  <script>
+    const rows = ["PAOAPOP", "AOPPAOA", "OPAOPAP", "POPAOOP"];
+    const types = { A: "apple", O: "orange", P: "pear" };
+    const picture = document.querySelector("svg");
+    const fruit = document.querySelector("#fruit");
+    const action = document.querySelector("#action");
+    const message = document.querySelector("[role=status]");
+    const clock = document.querySelector("#clock");
+    let count = 0;
+    rows.forEach((row, y) => [...row].forEach((item, x) => {
+      const label = item === "A" ? `<g class="number"><circle cy="6" r="17" fill="#172643"/>
+        <text y="14">${++count}</text></g>` : "";
+      fruit.insertAdjacentHTML("beforeend", `
+        <g transform="translate(${56 + x * 78} ${51 + y * 78})" class="${item === "A" ? "target" : "other"}">
+          <ellipse cy="27" rx="24" ry="6" fill="#713812" opacity=".18"/>
+          <use href="#${types[item]}" transform="rotate(${(x * 13 + y * 19) % 31 - 15})"/>
+          ${label}
+        </g>`);
+    }));
+
+    let deadline, selected;
+    const choices = [count - 2, count - 1, count, count + 1].map(value => {
+      const button = document.createElement("button");
+      button.textContent = value;
+      button.disabled = true;
+      button.onclick = () => {
+        if (performance.now() >= deadline) return;
+        selected = value;
+        choices.forEach(choice => choice.setAttribute("aria-pressed", choice === button));
+      };
+      document.querySelector("#choices").append(button);
+      return button;
+    });
+
+    function tick() {
+      const remaining = Math.max(0, deadline - performance.now());
+      clock.textContent = `00:0${Math.ceil(remaining / 1000)}`;
+      if (remaining > 0) {
+        setTimeout(tick, remaining % 1000 || 1000);
+        return;
+      }
+      choices.forEach(button => button.disabled = true);
+      message.textContent = "Time's up!";
+      action.textContent = "Reveal Answer";
+      action.onclick = reveal;
+      action.hidden = false;
+    }
+
+    function reveal() {
+      picture.classList.add("revealed");
+      choices.find(button => Number(button.textContent) === count).classList.add("correct");
+      message.textContent = (selected === count ? "Correct! " : "") +
+        `Meera needs ${count} stickers. Each apple is now numbered.`;
+      action.textContent = "Play Again";
+      action.onclick = start;
+    }
+
+    function start() {
+      selected = null;
+      picture.classList.remove("cover", "revealed");
+      picture.setAttribute("aria-label", rows.map(row => [...row].map(c => types[c]).join(", ")).join("; "));
+      choices.forEach(button => {
+        button.disabled = false;
+        button.classList.remove("correct");
+        button.setAttribute("aria-pressed", "false");
+      });
+      message.textContent = "Pick the number of apples.";
+      action.hidden = true;
+      deadline = performance.now() + 5000;
+      tick();
+    }
+    action.onclick = start;
+  </script>
+</body>
+</html>
