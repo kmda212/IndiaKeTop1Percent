@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-24",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Milk arrives every third day starting on the 2nd. How many deliveries are made in a 30-day month?",
+  "answer": "10",
+  "pattern": [
+    "calendar",
+    "Recurring deliveries"
+  ],
+  "subtype": "Recurring deliveries",
+  "explanation": "The tenth delivery is on 2 + 9 × 3 = 29. The next falls outside the month."
+}

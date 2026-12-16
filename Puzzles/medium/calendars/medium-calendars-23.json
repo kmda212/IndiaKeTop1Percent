@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-23",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "The 15th is Wednesday. What weekday was the 1st?",
+  "answer": "Wednesday",
+  "pattern": [
+    "calendar",
+    "Reverse calendar"
+  ],
+  "subtype": "Reverse calendar",
+  "explanation": "They are exactly two weeks apart."
+}

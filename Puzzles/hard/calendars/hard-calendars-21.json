@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-21",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 31-day month has five Mondays, five Tuesdays and five Wednesdays. Which weekday starts the month?",
+  "answer": "Monday",
+  "pattern": [
+    "calendar",
+    "Deduce the first day"
+  ],
+  "subtype": "Deduce the first day",
+  "explanation": "The three extra days after four weeks must match the first three weekdays of the month."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-31",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A course starts on 1 March with one tablet every other day. What is the day number of the tenth dose?",
+  "answer": "19",
+  "pattern": [
+    "calendar",
+    "Medicine schedule"
+  ],
+  "subtype": "Medicine schedule",
+  "explanation": "Nine two-day gaps after the first dose give 1 + 18."
+}

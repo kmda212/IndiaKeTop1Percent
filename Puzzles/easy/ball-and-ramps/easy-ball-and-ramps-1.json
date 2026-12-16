@@ -4,7 +4,7 @@
   "difficulty": "easy",
   "language": "en",
   "seconds": 60,
-  "question": "A marble starts above basket 9. Each ramp shifts it one basket in the arrow direction. Basket numbers increase to the right. Where does it land?",
+  "question": "Which basket catches the red marble? It starts above 9, rolls downhill on each ramp it touches, then drops straight down. Tap a basket to choose.",
   "answer": "10",
   "pattern": [
     9,
@@ -16,5 +16,10 @@
       -1
     ]
   ],
-  "visual": "← → → → ←"
+  "options": ["8", "9", "10", "11", "12"],
+  "visual": {
+    "start": 9,
+    "steps": [-1, 1, 1, 1, -1],
+    "otherRamps": [[0, 11, 12], [1, 11, 10], [2, 12, 11], [3, 9, 8], [4, 8, 9]]
+  }
 }

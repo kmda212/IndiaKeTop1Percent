@@ -1,0 +1,15 @@
+{
+  "id": "easy-calendars-24",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The day before yesterday was Friday. What day is tomorrow?",
+  "answer": "Monday",
+  "pattern": [
+    "calendar",
+    "Yesterday and tomorrow"
+  ],
+  "subtype": "Yesterday and tomorrow",
+  "explanation": "Yesterday was Saturday, so today is Sunday."
+}

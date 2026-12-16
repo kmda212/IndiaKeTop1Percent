@@ -1,0 +1,20 @@
+{
+  "id": "easy-calendars-38",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A loan instalment is due on the 31st, or the last day of shorter months. When is it due in February 2028?",
+  "answer": "29 February",
+  "pattern": [
+    "calendar",
+    "EMI payments"
+  ],
+  "subtype": "EMI payments",
+  "explanation": "February has 29 days in 2028.",
+  "options": [
+    "28 February",
+    "1 March",
+    "29 February"
+  ]
+}

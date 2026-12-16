@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-37",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Maths is on Monday the 4th. Science must follow with two full days between exams, then English with at least one full day in between. No weekend exams. What is the earliest day number for English?",
+  "answer": "11",
+  "pattern": [
+    "calendar",
+    "Exam timetable"
+  ],
+  "subtype": "Exam timetable",
+  "explanation": "Science is Thursday the 7th. Saturday the 9th is too early in the weekend, so English moves to Monday the 11th."
+}

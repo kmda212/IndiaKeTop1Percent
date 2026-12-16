@@ -79,7 +79,7 @@ easy-balance-scales-17,easy,balance-scales,Balance scales,easy/balance-scales/ea
 easy-balance-scales-18,easy,balance-scales,Balance scales,easy/balance-scales/easy-balance-scales-18.json,87ae7f746e1e3894e941eea48fef648fa74dec2f3a0df64cb7af7733e232573f
 easy-balance-scales-19,easy,balance-scales,Balance scales,easy/balance-scales/easy-balance-scales-19.json,5546d70fa147e143b81e1b74de3337cb0f4462a4acdcd43e38befff70c6562fa
 easy-balance-scales-20,easy,balance-scales,Balance scales,easy/balance-scales/easy-balance-scales-20.json,2f1179e685bb90782151ab18707dc55914c43afd7f9ca296af32a2267b9877af
-easy-ball-and-ramps-1,easy,ball-and-ramps,Ball and ramps,easy/ball-and-ramps/easy-ball-and-ramps-1.json,9fd6e5bfb2d0b4355625282c3ec9c2fc1553e44985b8509b13bfd669203ce9e5
+easy-ball-and-ramps-1,easy,ball-and-ramps,Ball and ramps,easy/ball-and-ramps/easy-ball-and-ramps-1.json,126ce38cdf3e64cd6e0ac0ba6cb153a8ad0e49c14c8710d43a47caed9b810c17
 easy-ball-and-ramps-2,easy,ball-and-ramps,Ball and ramps,easy/ball-and-ramps/easy-ball-and-ramps-2.json,aad89e71438f9bec52ad0ea9508c1f65f67bfc0ff4fd27c2d201f740ee338ccf
 easy-ball-and-ramps-3,easy,ball-and-ramps,Ball and ramps,easy/ball-and-ramps/easy-ball-and-ramps-3.json,a0cbcbb9b8d1a56d34db42056aeecd8f4065bc36e840434101e55278293f32e9
 easy-ball-and-ramps-4,easy,ball-and-ramps,Ball and ramps,easy/ball-and-ramps/easy-ball-and-ramps-4.json,ed87520e0d8252dfca3b05ea81ba0e67e5791acda576743e1a4e508247de9860
@@ -119,6 +119,26 @@ easy-calendars-17,easy,calendars,Calendars,easy/calendars/easy-calendars-17.json
 easy-calendars-18,easy,calendars,Calendars,easy/calendars/easy-calendars-18.json,c919ba1d6051e575931174d99a1b4c99f6c836c5f7a74bfa91fb0443225028d9
 easy-calendars-19,easy,calendars,Calendars,easy/calendars/easy-calendars-19.json,553f47b250d0af6c8b24a2904222d503899e150e99ce9fd841a4682983c9e2eb
 easy-calendars-20,easy,calendars,Calendars,easy/calendars/easy-calendars-20.json,8684c5ad1ec3837cc81b5b799442847d5f79d88188298ddc07bf34f74a2a0211
+easy-calendars-21,easy,calendars,Calendars,easy/calendars/easy-calendars-21.json,c8a486ecaf2e341f4600debc5a2b141ff3d0e8b6e3be8a56675407ef4c7d9568
+easy-calendars-22,easy,calendars,Calendars,easy/calendars/easy-calendars-22.json,6cb13a5c6397df01de1ef26a5b7023fe32d06d0b3957e320c8b3f898aac518e4
+easy-calendars-23,easy,calendars,Calendars,easy/calendars/easy-calendars-23.json,aaaef6b5bb25c2f41c2a1b21441b877049746f4b932f2f33587ef7cb932a9fb4
+easy-calendars-24,easy,calendars,Calendars,easy/calendars/easy-calendars-24.json,c88938a05f50afcc4db949353c83a787fd066710ed35b35b6bc340fc13d3af58
+easy-calendars-25,easy,calendars,Calendars,easy/calendars/easy-calendars-25.json,6f2b58ac2b5b7b6ac3ddfb42719d2e68c20212961476568b7eac502acdc2d48f
+easy-calendars-26,easy,calendars,Calendars,easy/calendars/easy-calendars-26.json,a2df417725924b0fbb0cad78463c3003a8f11a73159e9fbc8093d71b989eb27f
+easy-calendars-27,easy,calendars,Calendars,easy/calendars/easy-calendars-27.json,17bef75a936256b4b56fd000a8951f68e252b8ccbc782decac6b22bc929b99a4
+easy-calendars-28,easy,calendars,Calendars,easy/calendars/easy-calendars-28.json,03f6dddb12dea8eccc9cff8b4c766d656321306d9680ebdfa0321c7b8d3e0679
+easy-calendars-29,easy,calendars,Calendars,easy/calendars/easy-calendars-29.json,520ced501231e3513f6ad106680a7a8bd70d67cd3b19ccffc1e4eec8fb07f8ac
+easy-calendars-30,easy,calendars,Calendars,easy/calendars/easy-calendars-30.json,ca01858539b468ee09a78d785065f1d7d7b8d46dd3510db663dda0e95e13a0f8
+easy-calendars-31,easy,calendars,Calendars,easy/calendars/easy-calendars-31.json,49ab9adfe033716a27a6979d8dca0bc838af229f2ac9876c4e78e099b4ec41f3
+easy-calendars-32,easy,calendars,Calendars,easy/calendars/easy-calendars-32.json,118847f1e2d1047cc3f0312edc569088afc90184fd4c6dd0d9da4f1b98fa5032
+easy-calendars-33,easy,calendars,Calendars,easy/calendars/easy-calendars-33.json,2e343a1a79498f75a208e0697d4cd7c005e81f0615a52e6a08e6404b058f59b8
+easy-calendars-34,easy,calendars,Calendars,easy/calendars/easy-calendars-34.json,01eb2c707af7fdd7c1a45bd5aa70e973001d8ca20815a6bbefb930561379803d
+easy-calendars-35,easy,calendars,Calendars,easy/calendars/easy-calendars-35.json,074ef0f05a861fb3d50fdffa6e28fdd3897d682dbf915c8ae0447efa2ee0f530
+easy-calendars-36,easy,calendars,Calendars,easy/calendars/easy-calendars-36.json,de6f2b3450b6d2c87613df7da40cceed50e8710ff3fbf41c69030eab3f4d26b1
+easy-calendars-37,easy,calendars,Calendars,easy/calendars/easy-calendars-37.json,4fb038f21513aa989135dd3573b73e9043fc19c99fb0da77979d17faf3bf547b
+easy-calendars-38,easy,calendars,Calendars,easy/calendars/easy-calendars-38.json,0dcb5ede6b9e3fa8916ec9ec37a925301199b4ed8a94d3aa752dd6bc0ca17bde
+easy-calendars-39,easy,calendars,Calendars,easy/calendars/easy-calendars-39.json,1aa9ebd6830acea3515dafea766613fe116795efa3efe3fc6c17a57948beaa2e
+easy-calendars-40,easy,calendars,Calendars,easy/calendars/easy-calendars-40.json,4054b8987736a950f5c94ba13cf6bdb1445a0c9fec16e815b2a23b3bda35b4dc
 easy-card-games-1,easy,card-games,Card games,easy/card-games/easy-card-games-1.json,509f7cc6f914e9144cc4e0d4c1923d24c7f234f1b402906a319bb006240ee37b
 easy-card-games-2,easy,card-games,Card games,easy/card-games/easy-card-games-2.json,00414dac545d678a8325c32a72712fbef40eb3aeeab86e6f3ffb3f4f35aa7f33
 easy-card-games-3,easy,card-games,Card games,easy/card-games/easy-card-games-3.json,dbc86ae77dc4dc6557a8b215e23aa18461fce850794cc8bf5c1d76635aaf7d06
@@ -1519,6 +1539,26 @@ medium-calendars-17,medium,calendars,Calendars,medium/calendars/medium-calendars
 medium-calendars-18,medium,calendars,Calendars,medium/calendars/medium-calendars-18.json,3817c4447e206d585acd9644748bc54143293501751d1a3a4af2fb1530bb133d
 medium-calendars-19,medium,calendars,Calendars,medium/calendars/medium-calendars-19.json,ceb6a0dae22b07e0519e73b5908cc6e446092a889ffff5693ea8b12d8a89115d
 medium-calendars-20,medium,calendars,Calendars,medium/calendars/medium-calendars-20.json,b091ae20bfd286c05eb5427db1d3c99b389b296f42f3a61adaacd197ecea9d99
+medium-calendars-21,medium,calendars,Calendars,medium/calendars/medium-calendars-21.json,53c9f03df727da01e36a8b47f185a1bc2649d8aebcab95b09ac259b67fe1e24e
+medium-calendars-22,medium,calendars,Calendars,medium/calendars/medium-calendars-22.json,8c39558f4f8e6ff0c2132da664f99639b147afb5715568372095928b6d50d485
+medium-calendars-23,medium,calendars,Calendars,medium/calendars/medium-calendars-23.json,f34ee1bf66bbd9a7813faf3a434ac9841df244923fcd960ea8df685b4e134821
+medium-calendars-24,medium,calendars,Calendars,medium/calendars/medium-calendars-24.json,33aab84d35da10fbe5a7f5e0fbc92102af19529470d20f04db98f554df45ccab
+medium-calendars-25,medium,calendars,Calendars,medium/calendars/medium-calendars-25.json,89b5b521bdc841eebd7d8c235fff0fc03981be97dc6f3a487f259b4aa270c4dd
+medium-calendars-26,medium,calendars,Calendars,medium/calendars/medium-calendars-26.json,3bc40843d2edd0b08cbc759184dbd6727bf7de65d2d509cb2fcf7df3d867897a
+medium-calendars-27,medium,calendars,Calendars,medium/calendars/medium-calendars-27.json,18d1070ef4d93ed35f09c8c45dc8dc811217a83c03e84c6b0f4cc32c0af38f75
+medium-calendars-28,medium,calendars,Calendars,medium/calendars/medium-calendars-28.json,e46494016383d5d44c2dbd6d5360c110761da9022ac8dcd07122a0e977589522
+medium-calendars-29,medium,calendars,Calendars,medium/calendars/medium-calendars-29.json,ae92a1bf960506fde7d3e12b5bc550a09942a82e1bf8bf21317743c3dc1db255
+medium-calendars-30,medium,calendars,Calendars,medium/calendars/medium-calendars-30.json,85b9712c448fa180816e369fa7e691cab340f922f7c5f4510f32eab126d427d5
+medium-calendars-31,medium,calendars,Calendars,medium/calendars/medium-calendars-31.json,c490ef064e8cf981bf554574277c9391e1e87cc7ea6629cc41d61e376254978d
+medium-calendars-32,medium,calendars,Calendars,medium/calendars/medium-calendars-32.json,af647ff2f2b39ea7b4ebafc500efff0b82bb8fec8a5be12175e1ef0832e6e8d7
+medium-calendars-33,medium,calendars,Calendars,medium/calendars/medium-calendars-33.json,6b56092686216d6054519d054dd9fa8e27a6f1257e5d6429481e4872cfda3bb7
+medium-calendars-34,medium,calendars,Calendars,medium/calendars/medium-calendars-34.json,37815af886851140b61f24471065c5c6aeb04a806e410e8a9e600b2c7b1e785f
+medium-calendars-35,medium,calendars,Calendars,medium/calendars/medium-calendars-35.json,6b732507c5a29e3993bb7d9a20cbc34d016fd31527b9c521837eb02ad7aab868
+medium-calendars-36,medium,calendars,Calendars,medium/calendars/medium-calendars-36.json,bc9202df989c8def3a1af220d91a6fdcde8bbc22953b1b6e07c430be38b5a22c
+medium-calendars-37,medium,calendars,Calendars,medium/calendars/medium-calendars-37.json,b20500ecf6283b8ebc0bd84f8125aef98b178728576a81b64c1ee9dd24b914fa
+medium-calendars-38,medium,calendars,Calendars,medium/calendars/medium-calendars-38.json,f7ff2e820e298db1f43cf3d0f20c903e4e52c155164fd60cc04f340b6005061d
+medium-calendars-39,medium,calendars,Calendars,medium/calendars/medium-calendars-39.json,d19725999093916cba76543272f78914da5e194b2c5d934759b85440eb4afb73
+medium-calendars-40,medium,calendars,Calendars,medium/calendars/medium-calendars-40.json,e4745a510a6731ba5ea748f336f6e3489b4182d21a531c845af1b2e5dacee7f9
 medium-card-games-1,medium,card-games,Card games,medium/card-games/medium-card-games-1.json,e1d6700bf709e392bd467bdccd94d50c6ffed74efbc50425b44e303030622444
 medium-card-games-2,medium,card-games,Card games,medium/card-games/medium-card-games-2.json,1ab44ed0eae4a3793240bb90a11a8b1119579d1be98e65c436d1b16b5d7343b1
 medium-card-games-3,medium,card-games,Card games,medium/card-games/medium-card-games-3.json,305e13e8e275af4eba1a3d65435f89f143227a00b062127df8df4add31f7d479
@@ -2919,6 +2959,26 @@ hard-calendars-17,hard,calendars,Calendars,hard/calendars/hard-calendars-17.json
 hard-calendars-18,hard,calendars,Calendars,hard/calendars/hard-calendars-18.json,f5bf989151a471c3d09c9f9aca700145f9cc45258384294472589e502e7332b6
 hard-calendars-19,hard,calendars,Calendars,hard/calendars/hard-calendars-19.json,3361ad216558f8aaa4350e9d8a3cb70831e289d5a9cc7a233fad0e1b918453fb
 hard-calendars-20,hard,calendars,Calendars,hard/calendars/hard-calendars-20.json,caa2de56bae9aa28b9f7177d78f744ca5b09baced40a999d663827a0ecf1194c
+hard-calendars-21,hard,calendars,Calendars,hard/calendars/hard-calendars-21.json,e04657a96d0ada4acdae7996ac307cc0ff29e3b42e52fbb28c238d34cddc5186
+hard-calendars-22,hard,calendars,Calendars,hard/calendars/hard-calendars-22.json,6fb65901e03a4f482697c80e688fd4e8ead933f4f7200376d978410b1b8c7e68
+hard-calendars-23,hard,calendars,Calendars,hard/calendars/hard-calendars-23.json,1cba3f8c8c173f1e731e2ffddb243d186f3edef09adde634b3b4d2a757653c62
+hard-calendars-24,hard,calendars,Calendars,hard/calendars/hard-calendars-24.json,a08f7862b7995413d5b409e85fcd89ab4ed3f0f1e97fe10e73f47feb373f3352
+hard-calendars-25,hard,calendars,Calendars,hard/calendars/hard-calendars-25.json,b91e8ddd8434334fc1355334c7e5be843c2107f9211519355dd122cdb7b2e071
+hard-calendars-26,hard,calendars,Calendars,hard/calendars/hard-calendars-26.json,dc2b0c0507cc84a21600ae4d90208e1becb62131382ffd9742dfba0b8cdeccce
+hard-calendars-27,hard,calendars,Calendars,hard/calendars/hard-calendars-27.json,a283eea76b47b8e5377da9d219efc8f441a02ce9401e2359462e3d3fa47c7386
+hard-calendars-28,hard,calendars,Calendars,hard/calendars/hard-calendars-28.json,1346bf1ba2c8db9695e6f4517986d7e9615795b1e763c5d4e4c9433ddff5d36e
+hard-calendars-29,hard,calendars,Calendars,hard/calendars/hard-calendars-29.json,4e26d7b130392463b47369827fcbd673bc681b1810c3794f2d94acdd2d2f15b5
+hard-calendars-30,hard,calendars,Calendars,hard/calendars/hard-calendars-30.json,b5ac6bf7c8ff78ed540ad4e5432982aaf64374b5cf49251a7a1bb682a33afb01
+hard-calendars-31,hard,calendars,Calendars,hard/calendars/hard-calendars-31.json,782534d4adc52fd9f8fd7bfa9846007a7c046137b004f4ac2a66e09abfc658cd
+hard-calendars-32,hard,calendars,Calendars,hard/calendars/hard-calendars-32.json,ea3fcf7839842534b35bd0ca206a6998eb08027ba94d349383b6e85a6dbb36b2
+hard-calendars-33,hard,calendars,Calendars,hard/calendars/hard-calendars-33.json,12b6cdceee354129639964bdb493b0208a2192d4fd39082a67cb307b4273c435
+hard-calendars-34,hard,calendars,Calendars,hard/calendars/hard-calendars-34.json,0c3161079bfae301840f8dbba300383cece5d62bdf10680ac82a7c541c8403d2
+hard-calendars-35,hard,calendars,Calendars,hard/calendars/hard-calendars-35.json,3f952a3ae846cc87dec5878afabe66864562e67d69a6df71be7c03abe4b2235f
+hard-calendars-36,hard,calendars,Calendars,hard/calendars/hard-calendars-36.json,36a0d51c8fb7df890147d697c88bff6af5527a11db7b7f34d14d1f38f8448e9f
+hard-calendars-37,hard,calendars,Calendars,hard/calendars/hard-calendars-37.json,9d3f06f5e55ddd0985493c32770909c7518ea980ee225bbef2e36dbddf3591bc
+hard-calendars-38,hard,calendars,Calendars,hard/calendars/hard-calendars-38.json,9c4f6b24ec8543bb3bf60e43f59bb436d3bc030e7c8ca6b5e28934c7b27f26b8
+hard-calendars-39,hard,calendars,Calendars,hard/calendars/hard-calendars-39.json,e837ef156a111bb381b01f4f760dade3e6c198d5202228559e590c93f793887f
+hard-calendars-40,hard,calendars,Calendars,hard/calendars/hard-calendars-40.json,9c73ccf9efaf308980617ce6fb6b8044ffd91c8ade1b4bb77ea23f0e1a445f1a
 hard-card-games-1,hard,card-games,Card games,hard/card-games/hard-card-games-1.json,788db2b6ed0e37ee2f82e5e93e4a3056447682bf42dbb7c046c2fcc2a194253e
 hard-card-games-2,hard,card-games,Card games,hard/card-games/hard-card-games-2.json,e4e11ee29833b3fc4997977e368ae7e4bb10cd2381bbaa5876ccc9e68db8bafd
 hard-card-games-3,hard,card-games,Card games,hard/card-games/hard-card-games-3.json,e9f586015385e757752565dfbce1503938be40fbcdb350a3755b71893592a896

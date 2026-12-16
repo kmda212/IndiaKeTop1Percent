@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-25",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Nine dates in a 3×3 calendar square total 144. What is the centre date?",
+  "answer": "16",
+  "pattern": [
+    "calendar",
+    "Calendar magic"
+  ],
+  "subtype": "Calendar magic",
+  "explanation": "Opposite dates average to the centre. Divide 144 by nine."
+}

@@ -1,0 +1,20 @@
+{
+  "id": "hard-calendars-31",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two months after June have 30 days and are immediately followed by a 31-day month?",
+  "answer": "September and November",
+  "pattern": [
+    "calendar",
+    "Missing month"
+  ],
+  "subtype": "Missing month",
+  "explanation": "September precedes October and November precedes December.",
+  "options": [
+    "July and September",
+    "September and November",
+    "October and November"
+  ]
+}

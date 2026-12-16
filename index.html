@@ -78,6 +78,22 @@
   #feedback.good { background:#d6f9e7; color:#10593f }
   small { color:#50617e }
   @media(max-width:580px) { label { flex-basis:100% } nav button { padding:10px 4px } }
+  #scene.ramps { padding:0; margin:0 auto; max-width:440px; background:#132746; border-radius:16px 16px 0 0 }
+  #scene.ramps svg { width:100%; max-height:none; font:700 15px system-ui }
+  #choices.baskets { display:flex; gap:0; max-width:440px; margin:0 auto 14px; background:#132746; border-radius:0 0 16px 16px; padding-bottom:10px }
+  .baskets button { flex:1; min-width:0; margin:0 1%; padding:9px 0; border-radius:4px 4px 18px 18px; border-top:5px solid #df902c; background:#ffe0a0; color:#482d15; font-size:18px }
+  .baskets button[aria-pressed=true] { background:#2355ce; color:white; border-color:#88cdff }
+  .baskets button.solution { background:#83f4c5; color:#073a32; border-color:#17ad83 }
+  #scene.calendar { padding:8px; font:650 clamp(12px,3vw,17px) system-ui }
+  .calendar table { width:100%; max-width:420px; margin:auto; table-layout:fixed; border-spacing:3px }
+  .calendar table.fragment { max-width:190px }
+  .calendar th { color:#25447c; padding:6px 0 }
+  .calendar td { background:white; padding:9px 0; border-radius:5px }
+  .calendar td:nth-child(n+6) { background:#d6e8ff }
+  .calendar td:empty { background:transparent }
+  .calendar td.marked { background:#ffdc87; color:#522d04; text-decoration:underline }
+  .calendar td.gap { background:#294870; color:white }
+  .calendar .rotated { transform:rotate(180deg) }
 </style>
 <main>
   <header><div><strong>India Ke Top 1%</strong><h1>Puzzle practice</h1></div><span id="count"></span></header>
@@ -353,10 +369,79 @@
     });
   }
 
+  function drawRamps(reveal = false) {
+    const {start,steps,otherRamps} = current.visual;
+    const x = basket => 40 + 80 * current.options.indexOf(String(basket));
+    const bottom = 56 + steps.length * 60;
+    const route = [start];
+    let path = `M${x(start)} 24`;
+    const ramps = [...otherRamps];
+    steps.forEach((step,row) => {
+      const from = route[row], to = from + step;
+      ramps.push([row,from,to]);
+      route.push(to);
+      path += ` V${48+60*row} l${80*step} 30`;
+    });
+    path += ` V${bottom-11}`;
+    const motion = reveal && !matchMedia("(prefers-reduced-motion: reduce)").matches;
+    const ball = reveal ? [x(route.at(-1)),bottom-11] : [x(start),24];
+    scene.className = "ramps";
+    scene.innerHTML = `<svg viewBox="0 0 ${current.options.length*80} ${bottom}" role="img"
+      aria-label="Start above ${start}. Ramps from top to bottom: ${steps.map(s => s<0 ? "left" : "right").join(", ")}. Each moves one basket.">
+      <defs><radialGradient id="marble" cx="30%" cy="25%" r="75%">
+        <stop stop-color="#fff"/><stop offset=".35" stop-color="#ff6554"/><stop offset="1" stop-color="#cd163d"/>
+      </radialGradient></defs>
+      ${current.options.map(n => `<path d="M${x(n)} 45 V${bottom}" stroke="#416085" stroke-dasharray="3 6"/>`).join("")}
+      <text x="${x(start)+22}" y="29" fill="#fff">START</text>
+      ${ramps.map(([row,a,b]) => `<g transform="translate(${x(a)} ${62+row*60}) scale(${b-a} 1)" stroke-linecap="round">
+        <path d="M0 3 L80 33" stroke="#3577ac" stroke-width="9"/>
+        <path d="M0 0 L80 30" stroke="#8ee4ff" stroke-width="6"/>
+        <path d="M33 1 L45 6 L37 11" fill="none" stroke="white" stroke-width="3"/>
+      </g>`).join("")}
+      ${reveal ? `<path d="${path}" fill="none" stroke="#70efbd" stroke-width="3" stroke-dasharray="5 5"/>` : ""}
+      <circle cx="${motion ? 0 : ball[0]}" cy="${motion ? 0 : ball[1]}" r="10" fill="url(#marble)" stroke="#ffe1de">
+        ${motion ? `<animateMotion path="${path}" begin="indefinite" dur="3s" fill="freeze"/>` : ""}
+      </circle></svg>`;
+    if (motion) scene.querySelector("animateMotion").beginElement();
+    if (reveal) feedback.textContent = `Basket ${current.answer}. Follow the marble: ${route.join(" → ")}.`;
+  }
+
+  function drawCalendar({weeks, marked, rotated}) {
+    scene.className = "calendar";
+    const table = document.createElement("table");
+    if (weeks[0].length === 7) {
+      const header = table.createTHead().insertRow();
+      for (const day of ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]) {
+        const th = document.createElement("th");
+        th.scope = "col";
+        th.textContent = day;
+        header.append(th);
+      }
+    } else table.classList.add("fragment");
+    if (rotated) table.classList.add("rotated");
+    const body = table.createTBody();
+    for (const week of weeks) {
+      const row = body.insertRow();
+      for (const day of week) {
+        const cell = row.insertCell();
+        cell.textContent = day ?? "";
+        if (day === "?") cell.className = "gap";
+        if (marked.includes(day)) {
+          cell.className = "marked";
+          cell.setAttribute("aria-label", `${day}, marked`);
+        }
+      }
+    }
+    scene.append(table);
+    if (marked.length) scene.append("Gold = marked dates");
+  }
+
   function display(data) {
     scene.replaceChildren();
     scene.className = "";
     if (data == null) return;
+    if (current.category === "Calendars" && data.weeks) return drawCalendar(data);
+    if (current.category === "Ball and ramps" && data.steps) return drawRamps();
     if (current.category === "Water flow") return;
     if (current.category === "Matchsticks") return drawMatches(data);
     if (current.category === "Mini Sudoku") return drawSudoku(data);
@@ -408,6 +493,8 @@
     entry.hidden = !!current.options;
     const models = current.category === "3D views";
     const tanks = current.category === "Water flow";
+    const baskets = scene.classList.contains("ramps");
+    el("choices").classList.toggle("baskets", baskets);
     el("choices").classList.toggle("tanks", tanks);
     el("choices").classList.remove("revealed");
     el("choices").classList.toggle("models", models);
@@ -416,8 +503,10 @@
       const choice = document.createElement("button");
       choice.type = "button";
       choice.textContent = value;
+      if (baskets) choice.setAttribute("aria-label", `Basket ${value}`);
       colourCards(choice);
       choice.onclick = () => {
+        if (baskets && el("choices").querySelector(".solution")) drawRamps();
         if (tanks && el("choices").classList.contains("revealed")) drawTanks();
         entry.value = value;
         feedback.textContent = "";
@@ -447,11 +536,13 @@
   el("reveal").onclick = () => {
     if (current.category === "Matchsticks") drawMatches(current.visual, current.answer);
     if (current.category === "Mini Sudoku") drawSudoku(current.visual, current.answer);
-    if (current.category === "3D views") {
+    const baskets = scene.classList.contains("ramps");
+    if (current.category === "3D views" || baskets) {
       el("choices").children[current.options.indexOf(current.answer)].classList.add("solution");
     }
     feedback.className = "";
     feedback.textContent = `Answer: ${current.answer}`;
+    if (baskets) drawRamps(true);
     if (current.category === "Water flow") {
       drawTanks(true);
       const {capacity,inlet,extra,blocked,drain} = current.visual[Number(current.answer)-1];

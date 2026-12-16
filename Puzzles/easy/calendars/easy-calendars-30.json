@@ -1,0 +1,15 @@
+{
+  "id": "easy-calendars-30",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "School closes after classes on Friday and reopens on Wednesday morning. How many full days are off?",
+  "answer": "4",
+  "pattern": [
+    "calendar",
+    "School holidays"
+  ],
+  "subtype": "School holidays",
+  "explanation": "Saturday, Sunday, Monday and Tuesday are fully off."
+}

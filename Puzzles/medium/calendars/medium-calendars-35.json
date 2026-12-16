@@ -1,0 +1,65 @@
+{
+  "id": "medium-calendars-35",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Rahul's birthday falls on a weekend after the 10th and before the 25th. Its date is divisible by five. What is the day number?",
+  "answer": "20",
+  "pattern": [
+    "calendar",
+    "Birthday detective"
+  ],
+  "subtype": "Birthday detective",
+  "explanation": "Of 15 and 20, only 20 falls on a weekend.",
+  "visual": {
+    "weeks": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        29,
+        30,
+        31,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "marked": []
+  }
+}

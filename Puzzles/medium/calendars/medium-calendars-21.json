@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-21",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 30-day month starts on Monday. How many working days are there if only Saturdays and Sundays are off?",
+  "answer": "22",
+  "pattern": [
+    "calendar",
+    "Working days"
+  ],
+  "subtype": "Working days",
+  "explanation": "Four complete weeks give 20 workdays, followed by Monday and Tuesday."
+}

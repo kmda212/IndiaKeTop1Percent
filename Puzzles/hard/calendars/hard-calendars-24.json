@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-24",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Four dates in a 2×2 calendar square add up to 72. What is the smallest?",
+  "answer": "14",
+  "pattern": [
+    "calendar",
+    "Calendar square"
+  ],
+  "subtype": "Calendar square",
+  "explanation": "The four offsets from the smallest are 0, 1, 7 and 8. Subtract 16 from 72 and divide by four."
+}

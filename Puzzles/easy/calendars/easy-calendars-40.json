@@ -1,0 +1,15 @@
+{
+  "id": "easy-calendars-40",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "In a 31-day month, how many times is the digit 2 printed in the date numbers? Count both digits in 22.",
+  "answer": "13",
+  "pattern": [
+    "calendar",
+    "Date digit counting"
+  ],
+  "subtype": "Date digit counting",
+  "explanation": "Ten tens digits from 20 to 29 plus three units digits in 2, 12 and 22."
+}

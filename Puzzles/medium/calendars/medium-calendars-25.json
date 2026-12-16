@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-25",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Raju plays cricket every four days and badminton every six days. He plays both today. After how many days will he next play both?",
+  "answer": "12",
+  "pattern": [
+    "calendar",
+    "Overlapping schedules"
+  ],
+  "subtype": "Overlapping schedules",
+  "explanation": "The first shared positive multiple of 4 and 6 is 12."
+}

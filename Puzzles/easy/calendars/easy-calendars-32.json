@@ -1,0 +1,35 @@
+{
+  "id": "easy-calendars-32",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What number belongs in the centre of this calendar fragment?",
+  "answer": "16",
+  "pattern": [
+    "calendar",
+    "Missing calendar square"
+  ],
+  "subtype": "Missing calendar square",
+  "explanation": "Move one week down from 9 or one day right from 15.",
+  "visual": {
+    "weeks": [
+      [
+        8,
+        9,
+        10
+      ],
+      [
+        15,
+        "?",
+        17
+      ],
+      [
+        22,
+        23,
+        24
+      ]
+    ],
+    "marked": []
+  }
+}

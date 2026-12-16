@@ -1,0 +1,15 @@
+{
+  "id": "easy-calendars-25",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Today is 12 August. How many days until Raju's birthday on 20 August?",
+  "answer": "8",
+  "pattern": [
+    "calendar",
+    "Birthday countdown"
+  ],
+  "subtype": "Birthday countdown",
+  "explanation": "Subtract 12 from 20; today is not counted."
+}

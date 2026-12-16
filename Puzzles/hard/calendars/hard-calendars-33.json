@@ -1,0 +1,59 @@
+{
+  "id": "hard-calendars-33",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Weekends and the marked public holidays are off. With two leave days, what is the longest break possible within this month, in days?",
+  "answer": "5",
+  "pattern": [
+    "calendar",
+    "Vacation planning"
+  ],
+  "subtype": "Vacation planning",
+  "explanation": "Take 8 and 9 to connect 6–7 with 10. Every six-day stretch includes at least three workdays.",
+  "visual": {
+    "weeks": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ]
+    ],
+    "marked": [
+      10,
+      19
+    ]
+  }
+}

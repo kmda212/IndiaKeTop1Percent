@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-34",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Riya is free on 3, 5, 8, 12 and 15 May; Kabir on 5, 7, 8 and 14 May; Neha on 3, 7, 8 and 15 May. Which day number suits all three?",
+  "answer": "8",
+  "pattern": [
+    "calendar",
+    "Common availability"
+  ],
+  "subtype": "Common availability",
+  "explanation": "Riya and Kabir share 5 and 8, but Neha is free only on 8 of those two."
+}

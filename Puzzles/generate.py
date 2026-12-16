@@ -8,6 +8,7 @@ import random
 import re
 from pathlib import Path
 
+from calendar_pack import challenge
 from everyday import everyday
 from mixed import mixed
 from visual import visual
@@ -17,8 +18,11 @@ ROOT = Path(__file__).resolve().parent
 LEVELS = ("easy", "medium", "hard")
 
 
+REQUIREMENTS = ROOT.parent / "Requirements" / "GameRequirements.md"
+
+
 def categories():
-    text = (ROOT.parent / "Requirements" / "GameRequirements.md").read_text(encoding="utf8")
+    text = REQUIREMENTS.read_text(encoding="utf8")
     result = {}
     for name in re.findall(r"^\| (?!Category |---)([^|]+?) \|", text, re.M):
         key = re.sub("[^a-z0-9]+", "-", name.lower()).strip("-")
@@ -91,7 +95,9 @@ def build(root, target, category=None, difficulty=None):
                 uid = f"{level}-{key}-{number}"
                 for attempt in range(500):
                     rng = random.Random(f"{uid}:{attempt}")
-                    data = (mixed(key, rank, number, rng, puzzle)
+                    data = (challenge(REQUIREMENTS, level, number, puzzle)
+                            if key == "calendars" and 21 <= number <= 40 else
+                            mixed(key, rank, number, rng, puzzle)
                             or everyday(key, rank, rng, puzzle) or visual(key, rank, rng, puzzle)
                             or reasoning(key, rank, rng, puzzle))
                     if not data:

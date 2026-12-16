@@ -1,0 +1,21 @@
+{
+  "id": "hard-calendars-22",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which of these years is not a leap year?",
+  "answer": "2100",
+  "pattern": [
+    "calendar",
+    "Leap-year exception"
+  ],
+  "subtype": "Leap-year exception",
+  "explanation": "A century year must be divisible by 400. Both 2000 and 2400 qualify, but 2100 does not.",
+  "options": [
+    "2000",
+    "2024",
+    "2100",
+    "2400"
+  ]
+}

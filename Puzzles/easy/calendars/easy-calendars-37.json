@@ -1,0 +1,20 @@
+{
+  "id": "easy-calendars-37",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "On 6 May, dance is 3–4 pm, tuition 3:30–4:30 pm and cricket 5–6 pm. Which activities overlap?",
+  "answer": "Dance and tuition",
+  "pattern": [
+    "calendar",
+    "Appointment conflicts"
+  ],
+  "subtype": "Appointment conflicts",
+  "explanation": "Both run from 3:30 to 4 pm.",
+  "options": [
+    "Dance and cricket",
+    "Dance and tuition",
+    "Tuition and cricket"
+  ]
+}

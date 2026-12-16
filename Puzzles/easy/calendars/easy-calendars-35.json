@@ -1,0 +1,71 @@
+{
+  "id": "easy-calendars-35",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two numbers have traded places on this calendar?",
+  "answer": "9, 23",
+  "pattern": [
+    "calendar",
+    "Swapped dates"
+  ],
+  "subtype": "Swapped dates",
+  "explanation": "The Tuesday column should read 2, 9, 16, 23, 30.",
+  "options": [
+    "9, 16",
+    "9, 23",
+    "16, 23",
+    "9, 30"
+  ],
+  "visual": {
+    "weeks": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        23,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ],
+      [
+        22,
+        9,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        29,
+        30,
+        31,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "marked": []
+  }
+}

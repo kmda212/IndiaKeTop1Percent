@@ -1,0 +1,15 @@
+{
+  "id": "easy-calendars-22",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 31-day month starts on Sunday. How many Sundays does it have?",
+  "answer": "5",
+  "pattern": [
+    "calendar",
+    "Counting Sundays"
+  ],
+  "subtype": "Counting Sundays",
+  "explanation": "They fall on 1, 8, 15, 22 and 29."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "easy-calendars-27",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which date cannot exist?",
+  "answer": "31 April",
+  "pattern": [
+    "calendar",
+    "Impossible date"
+  ],
+  "subtype": "Impossible date",
+  "explanation": "April has only 30 days.",
+  "options": [
+    "31 January",
+    "31 March",
+    "31 April",
+    "31 May"
+  ]
+}

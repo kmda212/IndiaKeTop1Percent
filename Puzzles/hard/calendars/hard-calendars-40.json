@@ -1,0 +1,21 @@
+{
+  "id": "hard-calendars-40",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "In 2025, April began on Tuesday. Which 30-day month began on Monday? Use month lengths of 30, 31, 30, 31, 31, 30, 31 from April through October.",
+  "answer": "September",
+  "pattern": [
+    "calendar",
+    "Mystery month"
+  ],
+  "subtype": "Mystery month",
+  "explanation": "Month starts from April to November are Tue, Thu, Sun, Tue, Fri, Mon, Wed and Sat. Only September fits.",
+  "options": [
+    "April",
+    "June",
+    "September",
+    "November"
+  ]
+}

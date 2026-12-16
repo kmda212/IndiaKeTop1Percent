@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-28",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Thursday is a public holiday and weekends are off. Which single weekday should you take off to get four consecutive days off?",
+  "answer": "Friday",
+  "pattern": [
+    "calendar",
+    "Long weekend"
+  ],
+  "subtype": "Long weekend",
+  "explanation": "Friday bridges Thursday and the weekend."
+}

@@ -1,0 +1,21 @@
+{
+  "id": "easy-calendars-39",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 7-day pass starts on 29 March, counting that as day 1. What is its last valid date?",
+  "answer": "4 April",
+  "pattern": [
+    "calendar",
+    "Subscription expiry"
+  ],
+  "subtype": "Subscription expiry",
+  "explanation": "March covers three days, leaving four in April.",
+  "options": [
+    "3 April",
+    "4 April",
+    "5 April",
+    "6 April"
+  ]
+}

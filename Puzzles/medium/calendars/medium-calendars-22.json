@@ -1,0 +1,21 @@
+{
+  "id": "medium-calendars-22",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A month starts on Thursday. Which dates are the second and fourth Saturdays?",
+  "answer": "10, 24",
+  "pattern": [
+    "calendar",
+    "Bank holidays"
+  ],
+  "subtype": "Bank holidays",
+  "explanation": "The first four Saturdays are 3, 10, 17 and 24.",
+  "options": [
+    "3, 17",
+    "9, 23",
+    "10, 24",
+    "11, 25"
+  ]
+}

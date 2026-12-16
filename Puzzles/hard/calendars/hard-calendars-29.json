@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-29",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Three school clubs meet every 3, 4 and 6 days. All meet on 1 January. Which day of January will they next meet together?",
+  "answer": "13",
+  "pattern": [
+    "calendar",
+    "Three recurring events"
+  ],
+  "subtype": "Three recurring events",
+  "explanation": "The first common interval is 12 days. Add it to day 1."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "easy-calendars-21",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "July starts on Wednesday. On which date is Meera's second Saturday book fair? Give the day number.",
+  "answer": "11",
+  "pattern": [
+    "calendar",
+    "Second Saturday"
+  ],
+  "subtype": "Second Saturday",
+  "explanation": "Saturdays fall on 4, 11, 18 and 25 July."
+}

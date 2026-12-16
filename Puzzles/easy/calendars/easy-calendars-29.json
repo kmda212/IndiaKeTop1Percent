@@ -1,0 +1,15 @@
+{
+  "id": "easy-calendars-29",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 30-day month ends on Wednesday. What is the date of its last Sunday? Give the day number.",
+  "answer": "27",
+  "pattern": [
+    "calendar",
+    "Last weekday"
+  ],
+  "subtype": "Last weekday",
+  "explanation": "Count back three days from Wednesday the 30th."
+}

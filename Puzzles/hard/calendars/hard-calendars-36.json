@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-36",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A team plays on 2 May and needs two full rest days between matches. The ground is closed on Sundays, including 5 May. What is the earliest day number for its fourth match?",
+  "answer": "13",
+  "pattern": [
+    "calendar",
+    "Cricket tournament"
+  ],
+  "subtype": "Cricket tournament",
+  "explanation": "After the 2nd, skip Sunday the 5th and play on 6 and 9. Sunday the 12th shifts the fourth to 13."
+}

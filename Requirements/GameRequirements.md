@@ -46,6 +46,73 @@ Each game has 10 questions, mainly on quantitative aptitude, reasoning, common s
 | Repeating numbers | A digital clock shows 10:30. How many minutes until all four digits are the same? | Today is 1 December. How many days until the day and month numbers match? |
 | Palindromes | Which Indian language has a name that reads the same forwards and backwards in English: Hindi, Malayalam, Tamil or Telugu? | I turned 12 today. How many years until my age next reads the same forwards and backwards? |
 
+#### Calendars — puzzle patterns
+
+Keep the library puzzles (1–20). The rows below supply IDs 21–40 per level, in order. Use Monday-first grids and reveal the reasoning after play.
+
+> | Level | Pattern | Question | Answer | Explanation |
+> | --- | --- | --- | --- | --- |
+> | Easy | Second Saturday | July starts on Wednesday. On which date is Meera's second Saturday book fair? Give the day number. | 11 | Saturdays fall on 4, 11, 18 and 25 July. |
+> | Easy | Counting Sundays | A 31-day month starts on Sunday. How many Sundays does it have? | 5 | They fall on 1, 8, 15, 22 and 29. |
+> | Easy | Month transition | Today is 28 April. What date is four days later? | 2 May | Count 29 April, 30 April, 1 May and 2 May. |
+> | Easy | Yesterday and tomorrow | The day before yesterday was Friday. What day is tomorrow? | Monday | Yesterday was Saturday, so today is Sunday. |
+> | Easy | Birthday countdown | Today is 12 August. How many days until Raju's birthday on 20 August? | 8 | Subtract 12 from 20; today is not counted. |
+> | Easy | Missing calendar date | Which date belongs in the gap in this week? | 15 | The day between 14 and 16 is 15. |
+> | Easy | Impossible date | Which date cannot exist? | 31 April | April has only 30 days. |
+> | Easy | Leap year | What date immediately follows 28 February 2028? | 29 February | 2028 is a leap year, so February has an extra day. |
+> | Easy | Last weekday | A 30-day month ends on Wednesday. What is the date of its last Sunday? Give the day number. | 27 | Count back three days from Wednesday the 30th. |
+> | Easy | School holidays | School closes after classes on Friday and reopens on Wednesday morning. How many full days are off? | 4 | Saturday, Sunday, Monday and Tuesday are fully off. |
+> | Easy | Incorrect date | One date is printed twice. Which weekday column contains the incorrect copy? | Thursday | Wednesday the 17th should be followed by Thursday the 18th, not the 19th. |
+> | Easy | Missing calendar square | What number belongs in the centre of this calendar fragment? | 16 | Move one week down from 9 or one day right from 15. |
+> | Easy | Calendar diagonal | The highlighted dates run diagonally down and right. What replaces the question mark? | 18 | Each step adds a week and a day: 2, 10, 18. |
+> | Easy | Calendar memory | Which dates were marked for appointments? | 4, 13, 22 | The appointments were on Thursday the 4th, Saturday the 13th and Monday the 22nd. |
+> | Easy | Swapped dates | Which two numbers have traded places on this calendar? | 9, 23 | The Tuesday column should read 2, 9, 16, 23, 30. |
+> | Easy | Calendar rotation | This calendar fragment is upside down. What number is missing? | 12 | Turn it upright. The gap lies between 11 and 13. |
+> | Easy | Appointment conflicts | On 6 May, dance is 3–4 pm, tuition 3:30–4:30 pm and cricket 5–6 pm. Which activities overlap? | Dance and tuition | Both run from 3:30 to 4 pm. |
+> | Easy | EMI payments | A loan instalment is due on the 31st, or the last day of shorter months. When is it due in February 2028? | 29 February | February has 29 days in 2028. |
+> | Easy | Subscription expiry | A 7-day pass starts on 29 March, counting that as day 1. What is its last valid date? | 4 April | March covers three days, leaving four in April. |
+> | Easy | Date digit counting | In a 31-day month, how many times is the digit 2 printed in the date numbers? Count both digits in 22. | 13 | Ten tens digits from 20 to 29 plus three units digits in 2, 12 and 22. |
+> | Medium | Working days | A 30-day month starts on Monday. How many working days are there if only Saturdays and Sundays are off? | 22 | Four complete weeks give 20 workdays, followed by Monday and Tuesday. |
+> | Medium | Bank holidays | A month starts on Thursday. Which dates are the second and fourth Saturdays? | 10, 24 | The first four Saturdays are 3, 10, 17 and 24. |
+> | Medium | Reverse calendar | The 15th is Wednesday. What weekday was the 1st? | Wednesday | They are exactly two weeks apart. |
+> | Medium | Recurring deliveries | Milk arrives every third day starting on the 2nd. How many deliveries are made in a 30-day month? | 10 | The tenth delivery is on 2 + 9 × 3 = 29. The next falls outside the month. |
+> | Medium | Overlapping schedules | Raju plays cricket every four days and badminton every six days. He plays both today. After how many days will he next play both? | 12 | The first shared positive multiple of 4 and 6 is 12. |
+> | Medium | Year transition | Today is 27 December. What date is ten days later? | 6 January | Four days take you to 31 December, then six into January. |
+> | Medium | Birthday weekday | Meera's birthday was Monday, 10 June 2024. What weekday was her next birthday? | Tuesday | The leap day was already past. The interval of 365 days shifts the weekday by one. |
+> | Medium | Counting weekends | A 31-day month begins on Friday. How many Saturdays and Sundays are there altogether? | 10 | Four weeks give eight weekend days; the remaining Friday to Sunday add two. |
+> | Medium | Hotel bookings | A family checks in on 28 March and leaves on 3 April. How many nights do they pay for? | 6 | Four nights in March and two in April; checkout day is excluded. |
+> | Medium | Calendar neighbours | The 17th is a Wednesday. Which date is one row down and one column right? | 25 | A week plus one day adds 8 to 17. |
+> | Medium | Medicine schedule | A course starts on 1 March with one tablet every other day. What is the day number of the tenth dose? | 19 | Nine two-day gaps after the first dose give 1 + 18. |
+> | Medium | Salary adjustment | Salary is paid on the last working day. The 31st is Sunday and only weekends are off. On what day number is salary paid? | 29 | Skip Sunday the 31st and Saturday the 30th. |
+> | Medium | Torn calendar | What is the sum of the four dates torn out of this calendar? | 48 | The missing dates are 8, 9, 15 and 16. Their sum is 48. |
+> | Medium | Calendar sum | Which three horizontally consecutive dates in one row add up to 48? | 15, 16, 17 | Their average is 16, so the neighbours are 15 and 17. |
+> | Medium | Birthday detective | Rahul's birthday falls on a weekend after the 10th and before the 25th. Its date is divisible by five. What is the day number? | 20 | Of 15 and 20, only 20 falls on a weekend. |
+> | Medium | Wedding planner | The wedding must be on a Sunday after the 7th but before the 25th. The hall is booked on the 14th. Which date works? | 21 | The eligible Sundays are 14 and 21. Only 21 is free. |
+> | Medium | Calendar puzzle pieces | Which piece fits the gap? Each option lists the top pair first, then the bottom pair. | 10 11 / 17 18 | The gap starts after 9 and the lower pair is seven days later. |
+> | Medium | Calendar bingo | Which weekday column has four dates adding up to 62? | Friday | The Friday dates are 5, 12, 19 and 26. Each successive column adds four to the sum. |
+> | Medium | Rotating work shifts | Asha, Bala and Charu cover one day each in that order, repeating from 1 May with Asha. Who works on 29 May? | Bala | After nine full cycles, Asha covers the 28th and Bala the 29th. |
+> | Medium | Date displacement | Starting on the 5th, move three calendar rows down and two columns right without wrapping. Which date do you reach? | 28 | Add 21 days and then 2 more to 5. |
+> | Hard | Deduce the first day | A 31-day month has five Mondays, five Tuesdays and five Wednesdays. Which weekday starts the month? | Monday | The three extra days after four weeks must match the first three weekdays of the month. |
+> | Hard | Leap-year exception | Which of these years is not a leap year? | 2100 | A century year must be divisible by 400. Both 2000 and 2400 qualify, but 2100 does not. |
+> | Hard | Identical calendars | Which year after 2025 first has exactly the same calendar as 2025? | 2031 | Six years including leap year 2028 shift the start by seven weekdays. Both years are non-leap years. |
+> | Hard | Calendar square | Four dates in a 2×2 calendar square add up to 72. What is the smallest? | 14 | The four offsets from the smallest are 0, 1, 7 and 8. Subtract 16 from 72 and divide by four. |
+> | Hard | Calendar magic | Nine dates in a 3×3 calendar square total 144. What is the centre date? | 16 | Opposite dates average to the centre. Divide 144 by nine. |
+> | Hard | Five weekday mystery | A 30-day month has five Sundays and five Mondays. What weekday is the 20th? | Friday | The month starts on Sunday, so the 15th is Sunday and the 20th is Friday. |
+> | Hard | Date deduction | My birthday is after the 15th and before the 25th. It is even, divisible by three and not the 24th. What is the day number? | 18 | Only 18 and 24 are multiples of six in that interval. Exclude 24. |
+> | Hard | Long weekend | Thursday is a public holiday and weekends are off. Which single weekday should you take off to get four consecutive days off? | Friday | Friday bridges Thursday and the weekend. |
+> | Hard | Three recurring events | Three school clubs meet every 3, 4 and 6 days. All meet on 1 January. Which day of January will they next meet together? | 13 | The first common interval is 12 days. Add it to day 1. |
+> | Hard | Leap-day birthdays | A person born on 29 February 2000 turns 24 in 2024. How many times has 29 February recurred by that birthday, including 2024? | 6 | Count 2004, 2008, 2012, 2016, 2020 and 2024, excluding birth. |
+> | Hard | Missing month | Which two months after June have 30 days and are immediately followed by a 31-day month? | September and November | September precedes October and November precedes December. |
+> | Hard | Reverse weekday calculation | The last day of a 31-day month is Tuesday. What weekday was the first day? | Sunday | Count back 30 days, or four weeks and two days. |
+> | Hard | Vacation planning | Weekends and the marked public holidays are off. With two leave days, what is the longest break possible within this month, in days? | 5 | Take 8 and 9 to connect 6–7 with 10. Every six-day stretch includes at least three workdays. |
+> | Hard | Common availability | Riya is free on 3, 5, 8, 12 and 15 May; Kabir on 5, 7, 8 and 14 May; Neha on 3, 7, 8 and 15 May. Which day number suits all three? | 8 | Riya and Kabir share 5 and 8, but Neha is free only on 8 of those two. |
+> | Hard | Festival shopping | A parcel must arrive by Tuesday the 16th. Shipping takes three delivery days starting the day after ordering. Sundays and the 15th are closed. What is the latest order date number? | 11 | Count delivery days backwards: 16, 13 and 12. Order on the 11th so shipping starts on the 12th. |
+> | Hard | Cricket tournament | A team plays on 2 May and needs two full rest days between matches. The ground is closed on Sundays, including 5 May. What is the earliest day number for its fourth match? | 13 | After the 2nd, skip Sunday the 5th and play on 6 and 9. Sunday the 12th shifts the fourth to 13. |
+> | Hard | Exam timetable | Maths is on Monday the 4th. Science must follow with two full days between exams, then English with at least one full day in between. No weekend exams. What is the earliest day number for English? | 11 | Science is Thursday the 7th. Saturday the 9th is too early in the weekend, so English moves to Monday the 11th. |
+> | Hard | Monthly attendance | A 30-day month starts on Monday. School closes on weekends and on the 10th and 24th. Rani misses three school days. What is her attendance percentage? Enter a number. | 85 | Remove eight weekend days and two Wednesday holidays. She attended 17 of 20 days. |
+> | Hard | Calendar maze | From 2, move one cell right or down each step. Marked cells are blocked. How many routes reach 18? | 2 | Avoid the blocked centre 10. Only right-right-down-down and down-down-right-right work. |
+> | Hard | Mystery month | In 2025, April began on Tuesday. Which 30-day month began on Monday? Use month lengths of 30, 31, 30, 31, 31, 30, 31 from April through October. | September | Month starts from April to November are Tue, Thu, Sun, Tue, Fri, Mon, Wed and Sat. Only September fits. |
+
 #### Card games — puzzle patterns
 
 Mix patterns within each difficulty. Explain the rules on the card table so no prior game knowledge is needed. Use red ♥ ♦ and black ♣ ♠, patterned backs for hidden cards, tap to select, drag to arrange and highlight solutions on reveal.

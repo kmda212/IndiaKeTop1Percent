@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-28",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 31-day month begins on Friday. How many Saturdays and Sundays are there altogether?",
+  "answer": "10",
+  "pattern": [
+    "calendar",
+    "Counting weekends"
+  ],
+  "subtype": "Counting weekends",
+  "explanation": "Four weeks give eight weekend days; the remaining Friday to Sunday add two."
+}

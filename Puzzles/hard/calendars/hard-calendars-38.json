@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-38",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 30-day month starts on Monday. School closes on weekends and on the 10th and 24th. Rani misses three school days. What is her attendance percentage? Enter a number.",
+  "answer": "85",
+  "pattern": [
+    "calendar",
+    "Monthly attendance"
+  ],
+  "subtype": "Monthly attendance",
+  "explanation": "Remove eight weekend days and two Wednesday holidays. She attended 17 of 20 days."
+}

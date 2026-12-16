@@ -1,0 +1,21 @@
+{
+  "id": "medium-calendars-26",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Today is 27 December. What date is ten days later?",
+  "answer": "6 January",
+  "pattern": [
+    "calendar",
+    "Year transition"
+  ],
+  "subtype": "Year transition",
+  "explanation": "Four days take you to 31 December, then six into January.",
+  "options": [
+    "4 January",
+    "5 January",
+    "6 January",
+    "7 January"
+  ]
+}

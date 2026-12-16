@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-26",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 30-day month has five Sundays and five Mondays. What weekday is the 20th?",
+  "answer": "Friday",
+  "pattern": [
+    "calendar",
+    "Five weekday mystery"
+  ],
+  "subtype": "Five weekday mystery",
+  "explanation": "The month starts on Sunday, so the 15th is Sunday and the 20th is Friday."
+}

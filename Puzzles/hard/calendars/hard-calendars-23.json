@@ -1,0 +1,21 @@
+{
+  "id": "hard-calendars-23",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which year after 2025 first has exactly the same calendar as 2025?",
+  "answer": "2031",
+  "pattern": [
+    "calendar",
+    "Identical calendars"
+  ],
+  "subtype": "Identical calendars",
+  "explanation": "Six years including leap year 2028 shift the start by seven weekdays. Both years are non-leap years.",
+  "options": [
+    "2029",
+    "2030",
+    "2031",
+    "2032"
+  ]
+}

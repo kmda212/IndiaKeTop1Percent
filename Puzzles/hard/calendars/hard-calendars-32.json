@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-32",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The last day of a 31-day month is Tuesday. What weekday was the first day?",
+  "answer": "Sunday",
+  "pattern": [
+    "calendar",
+    "Reverse weekday calculation"
+  ],
+  "subtype": "Reverse weekday calculation",
+  "explanation": "Count back 30 days, or four weeks and two days."
+}

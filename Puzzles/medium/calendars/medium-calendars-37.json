@@ -1,0 +1,71 @@
+{
+  "id": "medium-calendars-37",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which piece fits the gap? Each option lists the top pair first, then the bottom pair.",
+  "answer": "10 11 / 17 18",
+  "pattern": [
+    "calendar",
+    "Calendar puzzle pieces"
+  ],
+  "subtype": "Calendar puzzle pieces",
+  "explanation": "The gap starts after 9 and the lower pair is seven days later.",
+  "options": [
+    "10 11 / 16 17",
+    "9 10 / 16 17",
+    "10 11 / 17 18",
+    "10 11 / 18 19"
+  ],
+  "visual": {
+    "weeks": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        "?",
+        "?",
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        "?",
+        "?",
+        19,
+        20,
+        21
+      ],
+      [
+        22,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28
+      ],
+      [
+        29,
+        30,
+        31,
+        null,
+        null,
+        null,
+        null
+      ]
+    ],
+    "marked": []
+  }
+}

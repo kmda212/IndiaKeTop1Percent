@@ -1,0 +1,21 @@
+{
+  "id": "easy-calendars-23",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Today is 28 April. What date is four days later?",
+  "answer": "2 May",
+  "pattern": [
+    "calendar",
+    "Month transition"
+  ],
+  "subtype": "Month transition",
+  "explanation": "Count 29 April, 30 April, 1 May and 2 May.",
+  "options": [
+    "1 May",
+    "2 May",
+    "3 May",
+    "4 May"
+  ]
+}

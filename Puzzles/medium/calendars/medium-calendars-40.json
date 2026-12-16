@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-40",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Starting on the 5th, move three calendar rows down and two columns right without wrapping. Which date do you reach?",
+  "answer": "28",
+  "pattern": [
+    "calendar",
+    "Date displacement"
+  ],
+  "subtype": "Date displacement",
+  "explanation": "Add 21 days and then 2 more to 5."
+}

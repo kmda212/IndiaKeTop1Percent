@@ -8,6 +8,27 @@ from mixed import card_score
 
 
 class BankTests(unittest.TestCase):
+    def test_calendar_pack(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 20, "calendars")
+            original = {p: p.read_bytes() for p in root.rglob("*.json")}
+            build(root, 40, "calendars")
+            self.assertTrue(all(p.read_bytes() == content for p, content in original.items()))
+            new = [json.loads(p.read_text(encoding="utf8")) for p in root.rglob("*.json") if p not in original]
+            self.assertEqual(len(new), 60)
+            pack = {p["subtype"]: p for p in new}
+            self.assertEqual(len(pack), 60)
+            for name in ("Calendar rotation", "Missing calendar square"):
+                item = pack[name]
+                rows = item["visual"]["weeks"]
+                self.assertEqual(rows[1][1], "?")
+                self.assertEqual(int(item["answer"]), rows[0][1] + 7)
+                self.assertEqual(int(item["answer"]), rows[2][1] - 7)
+            torn = pack["Torn calendar"]
+            visible = sum(n for row in torn["visual"]["weeks"] for n in row if isinstance(n, int))
+            self.assertEqual(sum(range(1, 32)) - visible, int(torn["answer"]))
+
     def test_elimination_stall_order(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

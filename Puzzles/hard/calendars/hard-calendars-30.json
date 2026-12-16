@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-30",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A person born on 29 February 2000 turns 24 in 2024. How many times has 29 February recurred by that birthday, including 2024?",
+  "answer": "6",
+  "pattern": [
+    "calendar",
+    "Leap-day birthdays"
+  ],
+  "subtype": "Leap-day birthdays",
+  "explanation": "Count 2004, 2008, 2012, 2016, 2020 and 2024, excluding birth."
+}

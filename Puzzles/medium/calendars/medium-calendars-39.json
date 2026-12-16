@@ -1,0 +1,20 @@
+{
+  "id": "medium-calendars-39",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Asha, Bala and Charu cover one day each in that order, repeating from 1 May with Asha. Who works on 29 May?",
+  "answer": "Bala",
+  "pattern": [
+    "calendar",
+    "Rotating work shifts"
+  ],
+  "subtype": "Rotating work shifts",
+  "explanation": "After nine full cycles, Asha covers the 28th and Bala the 29th.",
+  "options": [
+    "Asha",
+    "Bala",
+    "Charu"
+  ]
+}

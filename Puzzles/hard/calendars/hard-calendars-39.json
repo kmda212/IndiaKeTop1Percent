@@ -1,0 +1,49 @@
+{
+  "id": "hard-calendars-39",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "From 2, move one cell right or down each step. Marked cells are blocked. How many routes reach 18?",
+  "answer": "2",
+  "pattern": [
+    "calendar",
+    "Calendar maze"
+  ],
+  "subtype": "Calendar maze",
+  "explanation": "Avoid the blocked centre 10. Only right-right-down-down and down-down-right-right work.",
+  "visual": {
+    "weeks": [
+      [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      [
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21
+      ]
+    ],
+    "marked": [
+      10
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "id": "easy-calendars-28",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What date immediately follows 28 February 2028?",
+  "answer": "29 February",
+  "pattern": [
+    "calendar",
+    "Leap year"
+  ],
+  "subtype": "Leap year",
+  "explanation": "2028 is a leap year, so February has an extra day.",
+  "options": [
+    "1 March",
+    "29 February",
+    "2 March"
+  ]
+}

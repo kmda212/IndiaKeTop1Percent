@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-29",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A family checks in on 28 March and leaves on 3 April. How many nights do they pay for?",
+  "answer": "6",
+  "pattern": [
+    "calendar",
+    "Hotel bookings"
+  ],
+  "subtype": "Hotel bookings",
+  "explanation": "Four nights in March and two in April; checkout day is excluded."
+}

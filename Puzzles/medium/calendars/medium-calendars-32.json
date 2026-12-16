@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-32",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Salary is paid on the last working day. The 31st is Sunday and only weekends are off. On what day number is salary paid?",
+  "answer": "29",
+  "pattern": [
+    "calendar",
+    "Salary adjustment"
+  ],
+  "subtype": "Salary adjustment",
+  "explanation": "Skip Sunday the 31st and Saturday the 30th."
+}

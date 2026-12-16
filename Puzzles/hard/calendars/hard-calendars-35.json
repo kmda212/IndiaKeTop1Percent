@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-35",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A parcel must arrive by Tuesday the 16th. Shipping takes three delivery days starting the day after ordering. Sundays and the 15th are closed. What is the latest order date number?",
+  "answer": "11",
+  "pattern": [
+    "calendar",
+    "Festival shopping"
+  ],
+  "subtype": "Festival shopping",
+  "explanation": "Count delivery days backwards: 16, 13 and 12. Order on the 11th so shipping starts on the 12th."
+}

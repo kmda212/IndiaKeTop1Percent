@@ -1,0 +1,29 @@
+{
+  "id": "easy-calendars-26",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which date belongs in the gap in this week?",
+  "answer": "15",
+  "pattern": [
+    "calendar",
+    "Missing calendar date"
+  ],
+  "subtype": "Missing calendar date",
+  "explanation": "The day between 14 and 16 is 15.",
+  "visual": {
+    "weeks": [
+      [
+        12,
+        13,
+        14,
+        "?",
+        16,
+        17,
+        18
+      ]
+    ],
+    "marked": []
+  }
+}

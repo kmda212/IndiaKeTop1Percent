@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-27",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Meera's birthday was Monday, 10 June 2024. What weekday was her next birthday?",
+  "answer": "Tuesday",
+  "pattern": [
+    "calendar",
+    "Birthday weekday"
+  ],
+  "subtype": "Birthday weekday",
+  "explanation": "The leap day was already past. The interval of 365 days shifts the weekday by one."
+}

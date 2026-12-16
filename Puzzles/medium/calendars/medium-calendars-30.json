@@ -1,0 +1,15 @@
+{
+  "id": "medium-calendars-30",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "The 17th is a Wednesday. Which date is one row down and one column right?",
+  "answer": "25",
+  "pattern": [
+    "calendar",
+    "Calendar neighbours"
+  ],
+  "subtype": "Calendar neighbours",
+  "explanation": "A week plus one day adds 8 to 17."
+}

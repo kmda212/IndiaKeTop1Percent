@@ -1,0 +1,15 @@
+{
+  "id": "hard-calendars-27",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "My birthday is after the 15th and before the 25th. It is even, divisible by three and not the 24th. What is the day number?",
+  "answer": "18",
+  "pattern": [
+    "calendar",
+    "Date deduction"
+  ],
+  "subtype": "Date deduction",
+  "explanation": "Only 18 and 24 are multiples of six in that interval. Exclude 24."
+}
