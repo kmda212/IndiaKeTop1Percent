@@ -1,0 +1,36 @@
+{
+  "id": "hard-card-games-32",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Deal left to right as shown onto two piles alternately, starting left. Each card goes on top. Put the right pile on the left. Which value is number 7 from the top?",
+  "answer": "5",
+  "pattern": [
+    "Card magic trick",
+    [
+      [
+        9,
+        8,
+        5,
+        6,
+        3,
+        2,
+        4,
+        10
+      ],
+      7
+    ]
+  ],
+  "visual": [
+    9,
+    8,
+    5,
+    6,
+    3,
+    2,
+    4,
+    10
+  ],
+  "subtype": "Card magic trick"
+}

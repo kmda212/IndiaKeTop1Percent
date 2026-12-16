@@ -1,0 +1,13 @@
+{
+  "id": "hard-repeating-numbers-1",
+  "category": "Repeating numbers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 24-hour clock shows 08:02. It runs 7 minutes slow. Your phone shows the correct time. How many minutes until all four digits on your phone are identical?",
+  "answer": "182",
+  "pattern": [
+    "time",
+    482
+  ]
+}

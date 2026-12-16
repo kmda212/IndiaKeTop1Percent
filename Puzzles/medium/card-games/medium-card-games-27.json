@@ -1,0 +1,36 @@
+{
+  "id": "medium-card-games-27",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Top to bottom as shown. Move the top 4 cards to the bottom in order, then reverse the pile. What's second from the top?",
+  "answer": "7",
+  "pattern": [
+    "Card shuffling",
+    [
+      [
+        6,
+        10,
+        7,
+        3,
+        2,
+        9,
+        4,
+        5
+      ],
+      4
+    ]
+  ],
+  "visual": [
+    6,
+    10,
+    7,
+    3,
+    2,
+    9,
+    4,
+    5
+  ],
+  "subtype": "Card shuffling"
+}

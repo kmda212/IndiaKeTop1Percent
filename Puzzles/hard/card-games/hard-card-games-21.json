@@ -1,0 +1,31 @@
+{
+  "id": "hard-card-games-21",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which calculation uses the four cards to make 12?",
+  "answer": "5 × 4 − 10 + 2",
+  "pattern": [
+    "Card arithmetic",
+    [
+      2,
+      4,
+      5,
+      10
+    ]
+  ],
+  "visual": [
+    5,
+    10,
+    4,
+    2
+  ],
+  "options": [
+    "(5 + 10) × (4 − 2)",
+    "5 × 10 + 4 − 2",
+    "(5 + 4) × 10 − 2",
+    "5 × 4 − 10 + 2"
+  ],
+  "subtype": "Card arithmetic"
+}

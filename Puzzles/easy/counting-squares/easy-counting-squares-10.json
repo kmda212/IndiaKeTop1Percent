@@ -4,9 +4,15 @@
   "difficulty": "easy",
   "language": "en",
   "seconds": 60,
-  "question": "Separate windows have these grids of square panes (rows, columns): [[2, 6]]. How many squares of all sizes can you trace in total?",
+  "question": "How many squares of all sizes can you trace along the pane edges in this window?",
   "answer": "17",
   "pattern": [
+    [
+      2,
+      6
+    ]
+  ],
+  "visual": [
     [
       2,
       6

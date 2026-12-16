@@ -1,0 +1,23 @@
+{
+  "id": "hard-card-games-30",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Four cards total 25. Only 7 and 6 remain. The missing values differ by 6. What is the larger missing value?",
+  "answer": "9",
+  "pattern": [
+    "Card deduction",
+    [
+      [
+        6,
+        7
+      ],
+      [
+        3,
+        9
+      ]
+    ]
+  ],
+  "subtype": "Card deduction"
+}

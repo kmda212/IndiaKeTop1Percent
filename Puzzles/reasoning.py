@@ -23,9 +23,20 @@ def reasoning(key, d, r, q):
             rate = r.randint(1,4+d)
             time = r.randint(2,12)
             pipes[time] = [rate*time,rate]
-        return q("Empty tanks start filling together. Each pair shows litres needed and litres per minute. "
-                 f"Which tank fills first? Number from 1. {list(pipes.values())}",
-                 list(pipes).index(min(pipes))+1, sorted(pipes.values()))
+        tanks = []
+        for capacity, rate in pipes.values():
+            drain = r.randint(1, 3) if n >= 4 else 0
+            extra = r.randint(1, rate) if n == 5 else 0
+            blocked = bool(extra and len(tanks) % 2 == 0)
+            inlet = rate + drain - (0 if blocked else extra)
+            tanks.append(dict(capacity=capacity, inlet=inlet, drain=drain, extra=extra, blocked=blocked))
+        question = "All taps turn on together. Which empty tank fills first?"
+        if n >= 4:
+            question += " Each drain removes water at the rate shown from the start."
+        if n == 5:
+            question += " A crossed-out tap supplies no water."
+        return q(question, list(pipes).index(min(pipes))+1, sorted(pipes.values()),
+                 visual=tanks, options=[str(i+1) for i in range(n)])
     if key == "gear-rotation":
         teeth = r.sample(range(10,31,2),n)
         turns = teeth[-1]*r.randint(1,n)
@@ -150,8 +161,8 @@ def reasoning(key, d, r, q):
         if d==2:
             menu.append((limit,"veg","open"))
         r.shuffle(menu)
-        return q(f"Which stall is open, vegetarian and strictly below Rs {limit}? "
-                 f"Number from 1: {menu}", menu.index((winner,"veg","open"))+1, [limit,sorted(menu)])
+        return q(f"Which open stall offers a vegetarian meal for less than ₹{limit}? Enter its stall number.",
+                 menu.index((winner,"veg","open"))+1, [limit,sorted(menu)], visual=menu)
     if key == "emoji-puzzles":
         symbols = r.sample(list(EMOJI),d+1)
         options = {", ".join(EMOJI[s] for s in symbols)}

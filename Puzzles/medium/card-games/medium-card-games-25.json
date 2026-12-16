@@ -1,0 +1,20 @@
+{
+  "id": "medium-card-games-25",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each card adds the two below it. The base is 1, ?, 5 and the peak is 10. Which value is missing?",
+  "answer": "2",
+  "pattern": [
+    "Card pyramid",
+    [
+      [
+        1,
+        5
+      ],
+      2
+    ]
+  ],
+  "subtype": "Card pyramid"
+}

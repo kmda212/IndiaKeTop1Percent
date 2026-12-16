@@ -1,0 +1,13 @@
+{
+  "id": "hard-repeating-numbers-20",
+  "category": "Repeating numbers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Today is 07 June 2028. How many days until the second future date when day and month numbers match?",
+  "answer": "62",
+  "pattern": [
+    "date",
+    "2028-06-07"
+  ]
+}

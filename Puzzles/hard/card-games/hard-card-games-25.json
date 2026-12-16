@@ -1,0 +1,33 @@
+{
+  "id": "hard-card-games-25",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Jai, Joy, Dev, Ali each get one of [3, 5, 6, 9]. Joy beats Jai, Ali beats Dev, and Dev beats Joy. Higher wins. Who holds 6?",
+  "answer": "Dev",
+  "pattern": [
+    "Card distribution",
+    [
+      [
+        3,
+        5,
+        6,
+        9
+      ],
+      [
+        "Jai",
+        "Joy",
+        "Dev",
+        "Ali"
+      ]
+    ]
+  ],
+  "options": [
+    "Joy",
+    "Dev",
+    "Jai",
+    "Ali"
+  ],
+  "subtype": "Card distribution"
+}

@@ -1,0 +1,35 @@
+{
+  "id": "hard-card-games-34",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which listed triple balances the sum of the remaining three cards?",
+  "answer": "2, 8, 9",
+  "pattern": [
+    "Card balancing",
+    [
+      2,
+      3,
+      6,
+      8,
+      9,
+      10
+    ]
+  ],
+  "visual": [
+    8,
+    10,
+    6,
+    2,
+    3,
+    9
+  ],
+  "options": [
+    "10, 2, 3",
+    "8, 10, 9",
+    "10, 6, 2",
+    "2, 8, 9"
+  ],
+  "subtype": "Card balancing"
+}

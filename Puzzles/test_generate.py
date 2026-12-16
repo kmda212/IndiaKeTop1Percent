@@ -3,10 +3,83 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from generate import build, configuration
+from generate import build, configuration, puzzle
+from mixed import card_score
 
 
 class BankTests(unittest.TestCase):
+    def test_elimination_stall_order(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 1, "elimination-puzzles")
+            for path in root.rglob("*.json"):
+                data = json.loads(path.read_text(encoding="utf8"))
+                self.assertNotIn("[", data["question"])
+                limit, stalls = data["pattern"]
+                self.assertEqual(sorted(data["visual"]), stalls)
+                matches = [str(i) for i, (price, food, status) in enumerate(data["visual"], 1)
+                           if price < limit and food == "veg" and status == "open"]
+                self.assertEqual(matches, [data["answer"]])
+
+    def test_water_flow(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 2, "water-flow")
+            for path in root.glob("*/water-flow/*.json"):
+                data = json.loads(path.read_text(encoding="utf8"))
+                times = {}
+                for label, tank in zip(data["options"], data["visual"], strict=True):
+                    rate = tank["inlet"] - tank["drain"]
+                    if not tank["blocked"]:
+                        rate += tank["extra"]
+                    self.assertGreater(rate, 0)
+                    times[label] = tank["capacity"] / rate
+                self.assertEqual([k for k in times if times[k] == min(times.values())], [data["answer"]])
+
+    def test_window_grids(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 1, "counting-squares")
+            for count, level in enumerate(("easy", "medium", "hard"), 1):
+                path = root / level / "counting-squares" / f"{level}-counting-squares-1.json"
+                data = json.loads(path.read_text(encoding="utf8"))
+                self.assertEqual(len(data["visual"]), count)
+                total = sum(min(x, y) for rows, cols in data["visual"]
+                            for x in range(1, cols+1) for y in range(1, rows+1))
+                self.assertEqual(total, int(data["answer"]))
+
+    def test_card_score_in_display_order(self):
+        data = card_score(["10♠", "6♦", "5♣", "8♥", "9♥"], puzzle)
+        self.assertEqual(data["answer"], "18")
+        self.assertEqual(data["explanation"], "10 − 10 + 6 − 5 + 8 + 9 = 18")
+
+    def test_mixed_cards_cover_documented_patterns(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 40, "card-games")
+            types = []
+            for path in root.rglob("*.json"):
+                puzzle = json.loads(path.read_text(encoding="utf8"))
+                if "subtype" in puzzle:
+                    self.assertGreater(int(puzzle["id"].split("-")[-1]), 20)
+                    types.append(puzzle["subtype"])
+            self.assertEqual(len(types), 60)
+            self.assertEqual(len(set(types)), 25)
+
+    def test_next_repeated_time(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 20, "repeating-numbers")
+            for path in root.rglob("*.json"):
+                puzzle = json.loads(path.read_text(encoding="utf8"))
+                kind, start, *_ = puzzle["pattern"]
+                if kind != "time":
+                    continue
+                if puzzle["difficulty"] == "hard":
+                    start += int(puzzle["question"].split("runs ")[1].split()[0])
+                self.assertEqual(int(puzzle["answer"]),
+                                 min((t-start)%1440 or 1440 for t in (0, 671, 1342)))
+
     def test_three_views(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

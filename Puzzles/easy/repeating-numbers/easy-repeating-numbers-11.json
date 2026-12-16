@@ -1,0 +1,13 @@
+{
+  "id": "easy-repeating-numbers-11",
+  "category": "Repeating numbers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Today is 07 November 2028. How many days until the next date when day and month numbers match?",
+  "answer": "4",
+  "pattern": [
+    "date",
+    "2028-11-07"
+  ]
+}

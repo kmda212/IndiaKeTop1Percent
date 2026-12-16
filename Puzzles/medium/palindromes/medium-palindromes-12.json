@@ -1,0 +1,13 @@
+{
+  "id": "medium-palindromes-12",
+  "category": "Palindromes",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 24-hour clock reads 11:30. How many minutes until the next time that reads the same backwards, including leading zeros?",
+  "answer": "51",
+  "pattern": [
+    "clock",
+    690
+  ]
+}

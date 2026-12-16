@@ -1,0 +1,31 @@
+{
+  "id": "medium-card-games-30",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two positions should swap to sort the cards from low to high? Count from 1 and give the smaller position first.",
+  "answer": "2, 3",
+  "pattern": [
+    "Card swapping",
+    [
+      2,
+      4,
+      3,
+      5,
+      6,
+      9,
+      10
+    ]
+  ],
+  "visual": [
+    2,
+    4,
+    3,
+    5,
+    6,
+    9,
+    10
+  ],
+  "subtype": "Card swapping"
+}

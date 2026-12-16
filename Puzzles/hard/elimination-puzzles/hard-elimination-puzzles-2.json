@@ -4,7 +4,7 @@
   "difficulty": "hard",
   "language": "en",
   "seconds": 60,
-  "question": "Which stall is open, vegetarian and strictly below Rs 130? Number from 1: [(130, 'veg', 'open'), (127, 'meat', 'open'), (112, 'veg', 'closed'), (134, 'veg', 'open'), (40, 'veg', 'open')]",
+  "question": "Which open stall offers a vegetarian meal for less than ₹130? Enter its stall number.",
   "answer": "5",
   "pattern": [
     130,
@@ -34,6 +34,33 @@
         "veg",
         "open"
       ]
+    ]
+  ],
+  "visual": [
+    [
+      130,
+      "veg",
+      "open"
+    ],
+    [
+      127,
+      "meat",
+      "open"
+    ],
+    [
+      112,
+      "veg",
+      "closed"
+    ],
+    [
+      134,
+      "veg",
+      "open"
+    ],
+    [
+      40,
+      "veg",
+      "open"
     ]
   ]
 }

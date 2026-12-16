@@ -1,0 +1,13 @@
+{
+  "id": "easy-repeating-numbers-7",
+  "category": "Repeating numbers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 24-hour clock shows 22:04. How many minutes until all four digits on the clock are identical?",
+  "answer": "18",
+  "pattern": [
+    "time",
+    1324
+  ]
+}

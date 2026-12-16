@@ -1,0 +1,14 @@
+{
+  "id": "medium-palindromes-5",
+  "category": "Palindromes",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many ticket numbers from 755 to 823 inclusive read the same backwards?",
+  "answer": "7",
+  "pattern": [
+    "tickets",
+    755,
+    823
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "id": "easy-palindromes-20",
+  "category": "Palindromes",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "I turned 54 today. How many years until my age next reads the same forwards and backwards?",
+  "answer": "1",
+  "pattern": [
+    "age",
+    54
+  ]
+}

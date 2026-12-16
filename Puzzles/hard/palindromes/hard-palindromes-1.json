@@ -1,0 +1,13 @@
+{
+  "id": "hard-palindromes-1",
+  "category": "Palindromes",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The odometer reads 88356 km. How many more whole kilometres until the reading is a palindrome?",
+  "answer": "32",
+  "pattern": [
+    "distance",
+    88356
+  ]
+}

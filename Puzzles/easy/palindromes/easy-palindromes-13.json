@@ -1,0 +1,16 @@
+{
+  "id": "easy-palindromes-13",
+  "category": "Palindromes",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word on the school poster reads the same in both directions?",
+  "answer": "SOLOS",
+  "pattern": "SOLOS",
+  "options": [
+    "BRICK",
+    "PIANO",
+    "SOLOS",
+    "BRUSH"
+  ]
+}

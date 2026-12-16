@@ -9,6 +9,7 @@ import re
 from pathlib import Path
 
 from everyday import everyday
+from mixed import mixed
 from visual import visual
 from reasoning import reasoning
 
@@ -90,7 +91,8 @@ def build(root, target, category=None, difficulty=None):
                 uid = f"{level}-{key}-{number}"
                 for attempt in range(500):
                     rng = random.Random(f"{uid}:{attempt}")
-                    data = (everyday(key, rank, rng, puzzle) or visual(key, rank, rng, puzzle)
+                    data = (mixed(key, rank, number, rng, puzzle)
+                            or everyday(key, rank, rng, puzzle) or visual(key, rank, rng, puzzle)
                             or reasoning(key, rank, rng, puzzle))
                     if not data:
                         raise ValueError(f"Missing generator: {key}")

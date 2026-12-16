@@ -1,0 +1,27 @@
+{
+  "id": "easy-card-games-32",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Pair equal ranks of opposite colours. Which rank is left over?",
+  "answer": "2",
+  "pattern": [
+    "Odd card out",
+    [
+      "10♣",
+      "10♦",
+      "2♣",
+      "6♠",
+      "6♦"
+    ]
+  ],
+  "visual": [
+    "6♠",
+    "2♣",
+    "10♣",
+    "10♦",
+    "6♦"
+  ],
+  "subtype": "Odd card out"
+}

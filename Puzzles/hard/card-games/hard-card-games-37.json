@@ -1,0 +1,33 @@
+{
+  "id": "hard-card-games-37",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Dev, Ali, Noor, Riya each get one of [2, 4, 5, 8]. Ali beats Dev, Riya beats Noor, and Noor beats Ali. Higher wins. Who holds 5?",
+  "answer": "Noor",
+  "pattern": [
+    "Card distribution",
+    [
+      [
+        2,
+        4,
+        5,
+        8
+      ],
+      [
+        "Dev",
+        "Ali",
+        "Noor",
+        "Riya"
+      ]
+    ]
+  ],
+  "options": [
+    "Dev",
+    "Ali",
+    "Riya",
+    "Noor"
+  ],
+  "subtype": "Card distribution"
+}

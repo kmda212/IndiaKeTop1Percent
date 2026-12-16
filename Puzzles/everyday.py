@@ -82,7 +82,7 @@ def everyday(key, d, r, q):
         score = r.choice("23569") + "".join(r.choices("0123456789", k=d+1))
         return q(f"The matchstick scoreboard reads {score}. Using standard seven-segment digits, "
                  "move exactly one match to an empty segment. What is the largest possible score?",
-                 match_score(score), score)
+                 match_score(score), score, visual=score)
     if key == "3d-views":
         return three_views(d, r, q)
     if key == "family-relationships":
@@ -224,8 +224,9 @@ def everyday(key, d, r, q):
         w = r.randint(h,11)
         grids = [[h,w]] + [[r.randint(2,4),r.randint(4,7)] for _ in range(d)]
         total = sum((x-i)*(y-i) for x,y in grids for i in range(min(x,y)))
-        return q(f"Separate windows have these grids of square panes (rows, columns): {grids}. "
-                 "How many squares of all sizes can you trace in total?", total, sorted(grids))
+        subject = "this window" if len(grids) == 1 else "all these windows combined"
+        return q(f"How many squares of all sizes can you trace along the pane edges in {subject}?",
+                 total, sorted(grids), visual=grids)
     if key == "comparing-areas":
         rugs = {}
         while len(rugs)<n:

@@ -1,0 +1,29 @@
+{
+  "id": "medium-card-games-23",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "My card is red (♥ or ♦), even and higher than 2. Which is it?",
+  "answer": "4♥",
+  "pattern": [
+    "Hidden card",
+    [
+      "2♦",
+      "3♣",
+      "3♥",
+      "4♠",
+      "4♥",
+      "9♦"
+    ]
+  ],
+  "options": [
+    "3♣",
+    "4♠",
+    "4♥",
+    "3♥",
+    "2♦",
+    "9♦"
+  ],
+  "subtype": "Hidden card"
+}

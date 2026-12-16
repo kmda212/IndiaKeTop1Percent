@@ -4,7 +4,7 @@
   "difficulty": "medium",
   "language": "en",
   "seconds": 60,
-  "question": "Empty tanks start filling together. Each pair shows litres needed and litres per minute. Which tank fills first? Number from 1. [[20, 4], [6, 2], [50, 5], [45, 5]]",
+  "question": "All taps turn on together. Which empty tank fills first? Each drain removes water at the rate shown from the start.",
   "answer": "2",
   "pattern": [
     [
@@ -23,5 +23,41 @@
       50,
       5
     ]
+  ],
+  "visual": [
+    {
+      "capacity": 20,
+      "inlet": 5,
+      "drain": 1,
+      "extra": 0,
+      "blocked": false
+    },
+    {
+      "capacity": 6,
+      "inlet": 4,
+      "drain": 2,
+      "extra": 0,
+      "blocked": false
+    },
+    {
+      "capacity": 50,
+      "inlet": 8,
+      "drain": 3,
+      "extra": 0,
+      "blocked": false
+    },
+    {
+      "capacity": 45,
+      "inlet": 7,
+      "drain": 2,
+      "extra": 0,
+      "blocked": false
+    }
+  ],
+  "options": [
+    "1",
+    "2",
+    "3",
+    "4"
   ]
 }

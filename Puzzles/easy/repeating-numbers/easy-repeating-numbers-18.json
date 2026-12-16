@@ -1,0 +1,14 @@
+{
+  "id": "easy-repeating-numbers-18",
+  "category": "Repeating numbers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A factory counter reads 502. Each batch adds 1. How many batches until every digit on the counter is the same?",
+  "answer": "53",
+  "pattern": [
+    "counter",
+    502,
+    1
+  ]
+}

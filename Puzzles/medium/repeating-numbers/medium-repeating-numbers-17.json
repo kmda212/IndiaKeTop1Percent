@@ -1,0 +1,13 @@
+{
+  "id": "medium-repeating-numbers-17",
+  "category": "Repeating numbers",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Today is 24 September 2028. How many days until the next date when day and month numbers match?",
+  "answer": "16",
+  "pattern": [
+    "date",
+    "2028-09-24"
+  ]
+}

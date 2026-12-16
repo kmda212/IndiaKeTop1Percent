@@ -43,8 +43,10 @@ Each game has 10 questions, mainly on quantitative aptitude, reasoning, common s
 | Codes and ciphers | A treasure hunt uses A = 1 through Z = 26. Which pet does the clue `3-1-20` name? | For a class game, replace each letter of your team name `DOG` with the next letter of the alphabet. What goes on your badge? |
 | Common sense | At sports day, you pass the runner in second place. What place are you in now? | A milk bill is due on the 28th of every month. How many times a year will you pay it? |
 | Card games | Meera needs three consecutive cards of the same suit. She has the 5 and 7 of hearts. Which card completes her run? | Raju can play a card that matches the number or suit of the 8 of clubs. He holds the 3 of hearts, 8 of diamonds and 6 of spades. Which can he play? |
+| Repeating numbers | A digital clock shows 10:30. How many minutes until all four digits are the same? | Today is 1 December. How many days until the day and month numbers match? |
+| Palindromes | Which Indian language has a name that reads the same forwards and backwards in English: Hindi, Malayalam, Tamil or Telugu? | I turned 12 today. How many years until my age next reads the same forwards and backwards? |
 
-#### Card games — planned puzzle patterns
+#### Card games — puzzle patterns
 
 Mix patterns within each difficulty. Explain the rules on the card table so no prior game knowledge is needed. Use red ♥ ♦ and black ♣ ♠, patterned backs for hidden cards, tap to select, drag to arrange and highlight solutions on reveal.
 
@@ -75,13 +77,6 @@ Mix patterns within each difficulty. Explain the rules on the card table so no p
 > | Card deduction | Hard | Cards numbered 1–9 total 45. Two vanish, leaving 33. One missing value is twice the other. Which two vanished? | A hand totals 26. After two cards disappear, 3 and 8 remain. The missing values differ by 3. What were they? |
 > | Last card standing | Hard | Circle A♥ through 8♥ in order. Keep the ace, remove the next card and keep alternating around the circle. Which survives? | In a circle numbered 1–9, remove every third card, counting 1 first and continuing from the next survivor. Which remains? |
 > | Card magic trick | Hard | Start with 2, 4, 6, 8, 10, Q, K from the top. Move the top two to the bottom in order, reverse the pile, bring the bottom card to the top and discard two from the top. What's on top now? | Deal 1–8 in order face down into alternating left and right piles, starting left. Place the right pile on the left without turning either over. Which card is fifth from the top? |
-
-#### Planned categories
-
-> | Category | Example 1 | Example 2 |
-> | --- | --- | --- |
-> | Repeating numbers | A digital clock shows 10:30. How many minutes until all four digits are the same? | Today is 1 December. How many days until the day and month numbers match? |
-> | Palindromes | Which Indian language has a name that reads the same forwards and backwards in English: Hindi, Malayalam, Tamil or Telugu? | I turned 12 today. How many years until my age next reads the same forwards and backwards? |
 
 ### Grids and dice
 

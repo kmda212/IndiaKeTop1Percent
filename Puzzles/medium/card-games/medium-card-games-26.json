@@ -1,0 +1,17 @@
+{
+  "id": "medium-card-games-26",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A bag holds 7 red and 4 black cards. After removing two red cards, what is the chance of drawing red at random? Give the unreduced fraction.",
+  "answer": "5/9",
+  "pattern": [
+    "Card probability",
+    [
+      7,
+      4
+    ]
+  ],
+  "subtype": "Card probability"
+}

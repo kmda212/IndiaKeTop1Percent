@@ -139,6 +139,26 @@ easy-card-games-17,easy,card-games,Card games,easy/card-games/easy-card-games-17
 easy-card-games-18,easy,card-games,Card games,easy/card-games/easy-card-games-18.json,7baf7dfa6dc9d1c6688299c24e5fec62199ddf7a5334511ff2ac0ffcc6fc724d
 easy-card-games-19,easy,card-games,Card games,easy/card-games/easy-card-games-19.json,7da6e2abc4ca2814f40da73493b29b9628488abe6fe025a154ff5f936f17c430
 easy-card-games-20,easy,card-games,Card games,easy/card-games/easy-card-games-20.json,fd9d080429d89de877cd8d1517e74b4681973e59175d72ec129a3afa5df66b03
+easy-card-games-21,easy,card-games,Card games,easy/card-games/easy-card-games-21.json,01e566b08d604e89d731de2a4c2bdda12c7ae060457671eb3096eed616c5c7ab
+easy-card-games-22,easy,card-games,Card games,easy/card-games/easy-card-games-22.json,526a6a67f7e2edd0b8a13fce212592473173bd8dd5c0b703b0840dc8b5eb7571
+easy-card-games-23,easy,card-games,Card games,easy/card-games/easy-card-games-23.json,0b6024082cc6f5d8185a3bc861e3ebcf2f88d2e04ebaa1b952b2ef07ede93fdc
+easy-card-games-24,easy,card-games,Card games,easy/card-games/easy-card-games-24.json,d90ca8e006aa0b3cd6548c5c4bfb37787b8722081c1bc39b510a11250e8c5eca
+easy-card-games-25,easy,card-games,Card games,easy/card-games/easy-card-games-25.json,2f976006284b182163bdf708423411a579133eba3bfd65333012cec7eafd7e86
+easy-card-games-26,easy,card-games,Card games,easy/card-games/easy-card-games-26.json,5591272bda21e06fc476fbf920c7d403b739c6c3a93403c0c47d61fd87a67831
+easy-card-games-27,easy,card-games,Card games,easy/card-games/easy-card-games-27.json,eb6ceb04d507c4fbf1a6431fd74fe4b2e444424a8a1f529d0fc4e0a8c8f34919
+easy-card-games-28,easy,card-games,Card games,easy/card-games/easy-card-games-28.json,deeff6c734c02776972ce788cd911d8c126be79cf98ed8205d007d81f0ec6838
+easy-card-games-29,easy,card-games,Card games,easy/card-games/easy-card-games-29.json,3a2df37d57bd1f1d7c14c1ebd629ef8672936db708eba3c6497f0ac67c58e04e
+easy-card-games-30,easy,card-games,Card games,easy/card-games/easy-card-games-30.json,8bf2cf1f97903f5cd1a10453c73ab0bd84770b56bbc1d0ff73df846467171913
+easy-card-games-31,easy,card-games,Card games,easy/card-games/easy-card-games-31.json,db6318d33c383051242d63374dd2dd07eade03ff54e7b92e5a4e1695bae146e9
+easy-card-games-32,easy,card-games,Card games,easy/card-games/easy-card-games-32.json,fc44de1efb289a6f8391bd1f312106f0df1207fe909571321895b69bde3fadbf
+easy-card-games-33,easy,card-games,Card games,easy/card-games/easy-card-games-33.json,23486f1035c4277e57cbaa0cbaaecb1e3ae92cf061b313f43fd6695654f4ef69
+easy-card-games-34,easy,card-games,Card games,easy/card-games/easy-card-games-34.json,e9d218f6b22ea82bb0fb4f1c77a5ee0134e3ba2ca7c4f2bc587a60cf4b69d987
+easy-card-games-35,easy,card-games,Card games,easy/card-games/easy-card-games-35.json,bda5315f61c9462eb26a1e1801287e3847fedb7ce8d05d02c1a62e2297d3714c
+easy-card-games-36,easy,card-games,Card games,easy/card-games/easy-card-games-36.json,a6feac4609c7192e5b1086dad6555ad85a0f9b154dc3783beb450fd7c163c7af
+easy-card-games-37,easy,card-games,Card games,easy/card-games/easy-card-games-37.json,1beba5bf102b0e22b9ca06f6c48dad4422c52aa5f0475f73713f4a8688b91f5b
+easy-card-games-38,easy,card-games,Card games,easy/card-games/easy-card-games-38.json,6d5b7b6d8eb47c61c69e22b0836f99d4b6ebb13f7b738fbffc95e96aa562e6a4
+easy-card-games-39,easy,card-games,Card games,easy/card-games/easy-card-games-39.json,218e2716d275a140d892a10014718eb6e33e39e8e34f2b15f372b1aab0d08903
+easy-card-games-40,easy,card-games,Card games,easy/card-games/easy-card-games-40.json,48cb8c30cfa806390e867bcadafce38f99abdc07a872e0184c78e28ed8520bca
 easy-change-detection-1,easy,change-detection,Change detection,easy/change-detection/easy-change-detection-1.json,3596fdb20ece1bdc31f6d10354e0fb628f26739ffc8f1308de64df96423a27f6
 easy-change-detection-2,easy,change-detection,Change detection,easy/change-detection/easy-change-detection-2.json,43ca612649a0e31d2a408b2d85cefb41741abc924e5fd4840198471390556f66
 easy-change-detection-3,easy,change-detection,Change detection,easy/change-detection/easy-change-detection-3.json,98c73bb279f9a8808533788f4a8a346f259b7eab07af0a0bb87ddd83bd83daf8
@@ -299,26 +319,26 @@ easy-container-capacity-17,easy,container-capacity,Container capacity,easy/conta
 easy-container-capacity-18,easy,container-capacity,Container capacity,easy/container-capacity/easy-container-capacity-18.json,e9efc97472803eaa69fc2ef56ccc6d507b25e67377399e0ca4ab76f0e838f538
 easy-container-capacity-19,easy,container-capacity,Container capacity,easy/container-capacity/easy-container-capacity-19.json,5ee2388b82fb557c336938805e083b31db080efc9da7198c6f3a17bcf0f66784
 easy-container-capacity-20,easy,container-capacity,Container capacity,easy/container-capacity/easy-container-capacity-20.json,5b07f4ef0e7b7b05f0eaeda2e03bc1c479295c89f01bd7a1458319787050859b
-easy-counting-squares-1,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-1.json,9292df64340bcf5dc8bc3f956c72f1b8795d257ba4d1781c816989a0446023ae
-easy-counting-squares-2,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-2.json,8e8448d385f9441190ee80353c12ea23b1e7c23df4b92d49834aec99afd4c866
-easy-counting-squares-3,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-3.json,58867781acaed64346c5fd65a60921ba54eb08cb168dfe387ecaa5d7a3d6563e
-easy-counting-squares-4,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-4.json,a6309a7bd1e1428074745161eaa97db263655bef8dab4d27724019a39ee4a7a3
-easy-counting-squares-5,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-5.json,be7f962b5e235ca7cbcf6cb2ab8ecdd01d040b75ea03040f51786559f879440f
-easy-counting-squares-6,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-6.json,440e976175426f3abea67d012713c42b2cc173cb2eedb384f5bdd33ef332e7fe
-easy-counting-squares-7,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-7.json,1ec57f811bd1f0544533d081e8ad80f6f444cd777eeb8b81d55d8945bebd57f5
-easy-counting-squares-8,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-8.json,f7dff875634ae6f40efc31ada4f4392497ed4a90517ab759ed86660e62b95de5
-easy-counting-squares-9,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-9.json,7231e7a990595dd37b21ab679bdcb07567b1b91b3c1bc8a8d4fd27437998b648
-easy-counting-squares-10,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-10.json,cc49ef2b7cd008ab6e9b54244b2648f4ff628abd9ce9026c29497edb61a81f4e
-easy-counting-squares-11,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-11.json,c54d62ab200f4d9cf83461e72fc6f1136361aa6b3f5534e00996104b7e820120
-easy-counting-squares-12,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-12.json,4df33bb3604107a85101b342a41c07e5c234096c6c4f9437f6b8bb5bff016b6b
-easy-counting-squares-13,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-13.json,910be48aa1d62d2de795dcce715183b3b30dccbd6cd74aaf73d8f57279b45ee7
-easy-counting-squares-14,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-14.json,b002f79d56d9409678d7051480fb6d40d0c062f8e9416dce2f5b173e0274970b
-easy-counting-squares-15,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-15.json,ac06de42967306d6cdc7a7fd3446c9e5d28242711658a6f8eadf0f6194b81c4b
-easy-counting-squares-16,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-16.json,72a7519368306cc8b5d91c87e7414b5b37393fecbc8ac651746043c4eaca1600
-easy-counting-squares-17,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-17.json,38f90cfe1be640bf13803866ff467a4a48c8a6c12f64b285dca26b1e6a4166e8
-easy-counting-squares-18,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-18.json,f84a787576b1e3aa031e1b894cc7fd82fafe2793d4cac24cf4bb74209694b1bc
-easy-counting-squares-19,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-19.json,7f1aa5432c572d57e7327139b194755627ec63ac823300429997f6c6728e5e33
-easy-counting-squares-20,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-20.json,d046526ee44bbbd82bb3124a868e09d8f528745cdb98115b22b56eba2ccddeac
+easy-counting-squares-1,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-1.json,5ce657730694001c2e6c678c288a87c6acb046a7e07801024076689676154abe
+easy-counting-squares-2,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-2.json,05f315c7cb7e7e1bdbd9d90391a951216b0124d9dfa8f33a820c5993c8cb7ac8
+easy-counting-squares-3,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-3.json,72835bd95070df274401ac4663dda409d5d30efd63fef9dc8d85548759976464
+easy-counting-squares-4,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-4.json,eb880f6f1fa11ec3d2f86f78374ad97b1d06b7689ef3bfde6d6cd9f608b52a45
+easy-counting-squares-5,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-5.json,8f3b5d146d01f49a616a3e69219e87a7c09597849f4b720f8b936a63ea5218e4
+easy-counting-squares-6,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-6.json,714cba04925c1ab1719ccd065dc8ce270313526de390b4d4ebe38439e3699b89
+easy-counting-squares-7,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-7.json,dfee5bf99dc92f36e615cf73125feff7eac73b975859df79f0ccee299221ccd2
+easy-counting-squares-8,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-8.json,5807d238f9077921347a7a7fa612b4f57b7627e3a24e8706844d56c2901d2f1d
+easy-counting-squares-9,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-9.json,f38c2014184a5535d8151792a4bb3d49f10a8417a6174b68315d8eda262d0d7d
+easy-counting-squares-10,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-10.json,f40a5e44f76ad97255a77e3adb82362a8d8c7dc8c570bbfb7c9f9acea14e4437
+easy-counting-squares-11,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-11.json,e721bb714e19f4765a0d4b1b992bb47bd1cfae9263495ff6642b1c3d2acf3938
+easy-counting-squares-12,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-12.json,1aa69adb4a7d93ffde8684bf731137359fbeb17ffd3d7602a10dcb370a7e43f7
+easy-counting-squares-13,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-13.json,a0657f6074405e0c0699cbabf96d5ce7bfdc17e56fa866e826558382160d4923
+easy-counting-squares-14,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-14.json,858be0006ea713bc708674133f4fd46b0a46f325927d9a000fb26cd7c6f78a61
+easy-counting-squares-15,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-15.json,d5289390e4cff9318e558e6b34a71364d69610faf26a0a8139717bdb1dcff75d
+easy-counting-squares-16,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-16.json,d446ddf8189d284745b7c374f273d6768846f88b01a2799e580b4496eba852d0
+easy-counting-squares-17,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-17.json,dc6a3030beeece5493a6628852515ac02482b131c5d9b0668345517251ceea8e
+easy-counting-squares-18,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-18.json,8bb2ac9940835d524544aa4e0b8f2ae6c4e28b2b773be81f2e05509a3e66f49e
+easy-counting-squares-19,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-19.json,9a425bd773cc8f3e6a07e0ffe7c3970f2f32e5cd4832a4ef3545ac89a1fe80bd
+easy-counting-squares-20,easy,counting-squares,Counting squares,easy/counting-squares/easy-counting-squares-20.json,72a2747c36060544da720a180d3958ee4f5db14df6e992bcfe7907883cd42796
 easy-cube-folding-and-unfolding-1,easy,cube-folding-and-unfolding,Cube folding and unfolding,easy/cube-folding-and-unfolding/easy-cube-folding-and-unfolding-1.json,b12410708dbe35607cc2e58a06d90d022da943d088eb05deb8e52122ef8c08f2
 easy-cube-folding-and-unfolding-2,easy,cube-folding-and-unfolding,Cube folding and unfolding,easy/cube-folding-and-unfolding/easy-cube-folding-and-unfolding-2.json,59558c0e79476c9f32dc89c5fd25adc84df6cf4513910749bb3dc277f793b257
 easy-cube-folding-and-unfolding-3,easy,cube-folding-and-unfolding,Cube folding and unfolding,easy/cube-folding-and-unfolding/easy-cube-folding-and-unfolding-3.json,f0dcfbb54c92fd9f99c8b61fbdfab2b4473a972847fc39b90af7aeddf307de2a
@@ -399,26 +419,26 @@ easy-domino-effect-17,easy,domino-effect,Domino effect,easy/domino-effect/easy-d
 easy-domino-effect-18,easy,domino-effect,Domino effect,easy/domino-effect/easy-domino-effect-18.json,d170a3a1adbc6618bd53bcf60552fd2ebef8508957b36513d45d1a83994a3e33
 easy-domino-effect-19,easy,domino-effect,Domino effect,easy/domino-effect/easy-domino-effect-19.json,c2f146b6edc6e9b331400c989cd3f8c19172c7636c3b597724117e9d088f40b5
 easy-domino-effect-20,easy,domino-effect,Domino effect,easy/domino-effect/easy-domino-effect-20.json,0c782e42621227bfd9da0a37b292e71eeabf6a6641032a204061939527960c5b
-easy-elimination-puzzles-1,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-1.json,0621c0e68955944cec0d873fbad9eaea4721e91ae1549e2a4ae7dbb608768f31
-easy-elimination-puzzles-2,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-2.json,03417c470614a06c90ee0672df04f7a331ec9c36d161663278bad860d59e7f5c
-easy-elimination-puzzles-3,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-3.json,b19bb4b902385d8d7205304f486f56f154c85171801e1eafe1fe2d7beb622a55
-easy-elimination-puzzles-4,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-4.json,e91e1126bd50d7d3749e81bcbb390f163411b85b281b10149a5e312d69f84536
-easy-elimination-puzzles-5,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-5.json,21194b0df3aa3ac5df083aaf3b800767ee50484da4e325a684deecb09f59599b
-easy-elimination-puzzles-6,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-6.json,5ae304a20e24c454c1b7359228baeb17101ef134225dfa8da701c89a5b399b72
-easy-elimination-puzzles-7,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-7.json,63c32fe2b932b8a28f3ced90cbe3346b8b0efa06f89b6a834e9311e4ecf560e1
-easy-elimination-puzzles-8,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-8.json,e4d9ad246617e5ceab8ad5af99e22390181a5488e4a27ef4604606f5b27aef0a
-easy-elimination-puzzles-9,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-9.json,f32536e377575d17ace9be8c526a4ac60773d446f6efe1c60d4b38d2f12c7383
-easy-elimination-puzzles-10,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-10.json,c3dab539f47bb0b9dea878bcd27557cf28a6c8e9424b1d538369caf428b2d07e
-easy-elimination-puzzles-11,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-11.json,a672eb5ee369b6fe3008067966c360f9deb002eb70f3881f0d3c90d3b6c9ee5a
-easy-elimination-puzzles-12,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-12.json,d33fb59fe772b445485819abee120b60881fdbd281d034ef0c36cd20de6cde03
-easy-elimination-puzzles-13,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-13.json,f88c2828743fe7fb5c4c1ade47ddb9fe2312d20dfc6ca1214bb0bd019405252c
-easy-elimination-puzzles-14,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-14.json,e57be074cf4d1ba6dfcdcf2410a3399cc90a1c7f99e7cfd23734c8eb85c33260
-easy-elimination-puzzles-15,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-15.json,c0098cf0dd0ff3774ce4c309dadf2e1224a05138d859c8109d6b9584ac9e75e9
-easy-elimination-puzzles-16,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-16.json,a22590620dcb926bc2edb22cda43cdf5ccf8341aa8420f4660ac508f91c82dbb
-easy-elimination-puzzles-17,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-17.json,8aecc043c753f4f489a440d2caaf9fb515ec93add6d16235fe403939d2b044a8
-easy-elimination-puzzles-18,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-18.json,6789a4bf37a07f3bdeb94017ea63804d4844c29928f563005c11eec5f74f2eed
-easy-elimination-puzzles-19,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-19.json,bebf512588bfbdf3b5469aaae134908ba465accc14e5accc15c797e6e25d3dcd
-easy-elimination-puzzles-20,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-20.json,0f8e588afc674b7d7d232ee9a3d92796e2f6caf5949fd37a7003a37e846c67ef
+easy-elimination-puzzles-1,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-1.json,444cf191f4fdad29824478a15ab14a60872f89ed96f65da01cc18ea3ef422bbc
+easy-elimination-puzzles-2,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-2.json,660e55e1995a64dd4a208f8cc988db8492dd032ca9fd532d5766d171634a5627
+easy-elimination-puzzles-3,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-3.json,da18b1e613d4c29426a332ae8d1c35462ef4a7e6440b8f50f475f7e3285c231e
+easy-elimination-puzzles-4,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-4.json,e1d394643848f2565cf53d745604ff5fc289febd5494b8edaf70716209a79c87
+easy-elimination-puzzles-5,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-5.json,5710d53421c03fbc947fd64fa7c7960316c84a43d2ec65125123688166768c71
+easy-elimination-puzzles-6,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-6.json,8e17a25ddc3e919f5e3414d190a621b082fb5445187d5f6d26074689da3ca2ea
+easy-elimination-puzzles-7,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-7.json,0287aaf7daaf53d742b74ee640e4b82b96c9ef1af1c5e7f9c051fcf8ec384014
+easy-elimination-puzzles-8,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-8.json,4f3c9c7b5eb6b84bc844f13250c343fc25e503e0b37251e7dc193ad216ee8449
+easy-elimination-puzzles-9,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-9.json,c467fc6257f78830d91a4095e102c7220c65b73b1a20e10c29d79b212e5bd5d7
+easy-elimination-puzzles-10,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-10.json,91627a7e201d6b6ec8bc38c249138270152e2c897952678cf1a0957693391f54
+easy-elimination-puzzles-11,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-11.json,8d658a55451f441e732320ba89052e2385c3c96814262c8200df1faa3afdf34c
+easy-elimination-puzzles-12,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-12.json,35210512d3683f8483ebdd3a2bc4a48f01a4767cd1a0d87404620c57bb9b4b4c
+easy-elimination-puzzles-13,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-13.json,12687e404ac6dea46aeec97589a85e671eb0deb539450d8014457c42eb8f084e
+easy-elimination-puzzles-14,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-14.json,0d0672e9d0b9802b33aa210f8d710474e84b2f17217d30b847bc9c5061e3abe4
+easy-elimination-puzzles-15,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-15.json,498c657b56027d9a61f7a56e987ebe5caff01b23549d3ca1a7d65f2aaef42f02
+easy-elimination-puzzles-16,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-16.json,a75bacf8c394d2711f8ce070fef75e4fd1972e7e63788093c49ccd02d4a48bce
+easy-elimination-puzzles-17,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-17.json,272ba4c0ebfa38ee4f1fbaf7cc69d2e059b71fb9f0c538809dda255ddaa69a30
+easy-elimination-puzzles-18,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-18.json,2e96a6dc888f03d5d3b213efa3e5aa99cb81c01d2166403d1f69d3719fa9ebe8
+easy-elimination-puzzles-19,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-19.json,8b7dd44b56ab5bb7401f6fe8e18d0a81f5a4c6b5bde77573f69a62ae174bdbe5
+easy-elimination-puzzles-20,easy,elimination-puzzles,Elimination puzzles,easy/elimination-puzzles/easy-elimination-puzzles-20.json,326fc562aab0f46737935a6e7e88fb5e7b028d2c19e3a8569ddb05ffed8405bc
 easy-emoji-puzzles-1,easy,emoji-puzzles,Emoji puzzles,easy/emoji-puzzles/easy-emoji-puzzles-1.json,4ce70ee2dc7cbbabc14447bf9b78164d68e9821219c453276add4443052c4c85
 easy-emoji-puzzles-2,easy,emoji-puzzles,Emoji puzzles,easy/emoji-puzzles/easy-emoji-puzzles-2.json,544356fff42433dc1c8754d212c82f4bf16ecae90951a6f2656c8728ace89cd7
 easy-emoji-puzzles-3,easy,emoji-puzzles,Emoji puzzles,easy/emoji-puzzles/easy-emoji-puzzles-3.json,0aee3b22cbe17e3df8ce06cf4dac746fdfcc350d23146515e8d86fe0e61100bc
@@ -579,26 +599,26 @@ easy-item-frequency-17,easy,item-frequency,Item frequency,easy/item-frequency/ea
 easy-item-frequency-18,easy,item-frequency,Item frequency,easy/item-frequency/easy-item-frequency-18.json,c6580b782b189132e7bc179a4d0db61f86b5f4dd2275675e9c6d76f83e43c46b
 easy-item-frequency-19,easy,item-frequency,Item frequency,easy/item-frequency/easy-item-frequency-19.json,af1e2f7927e6342131866d4a2cfee724ee092f751c55ed54ddb3c43c46fbf964
 easy-item-frequency-20,easy,item-frequency,Item frequency,easy/item-frequency/easy-item-frequency-20.json,fa97b87c256ee91b1f8a848df24f9b42ebcce74a13b2d77ffe016d1b7622fa89
-easy-matchsticks-1,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-1.json,ebfa07be90cbd79c93bc7cdd62656a32c9e5f77ba6097899ca04777737f487d6
-easy-matchsticks-2,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-2.json,e919f856ab4185bee6c97fbb85535d17d1c0e7a9da3e0953ee5d06fa7ab220b6
-easy-matchsticks-3,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-3.json,1dbc3cde3239aaf1e36c55992460f026490879c41272637b9ed7cb8f2525f858
-easy-matchsticks-4,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-4.json,3cf7f49dc9aa0720bdef54074edfe5825e74186b37aed21c6d57d01a444750c1
-easy-matchsticks-5,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-5.json,7394b2c75bed7c3d8ab7287c57362154640fb58efbd27e7b6701f684ebaa62b8
-easy-matchsticks-6,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-6.json,1d221e51b36c142427b90bdfa4947ee50ecc247b3cc1eb4ea30a4b3935f5b2d8
-easy-matchsticks-7,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-7.json,d02cccec4a5ecbd76055195b85083e54992d5c7b7271078afd00cdb5dfe2fb48
-easy-matchsticks-8,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-8.json,3d6a8af68cae4b6b89eda59402479ac2f59b62c7e7584c6b7a9bdf66d8b9cc5d
-easy-matchsticks-9,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-9.json,5ee40febec5feb043cc123fe10a406612008468c9e7b4bd7d62559171ade812b
-easy-matchsticks-10,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-10.json,9db2d8797f35fd7e82e5d015cdbe88c1b366b800bee3dde3bbeb754c03111859
-easy-matchsticks-11,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-11.json,a5c0bdc59cd18c6a0432936b9d19941a4229d3c832c6c1a8113d364095937d92
-easy-matchsticks-12,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-12.json,6f407b59553739ee460bf2bf1b36a066cf155d144e8ea082f2d3af16047ca272
-easy-matchsticks-13,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-13.json,20d5c510b4f76c56f08d198796b10067e171790ce14563b42e21f7414fac74d1
-easy-matchsticks-14,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-14.json,7a139c205a05dc7a3d0e38aa8f96882cb36bdf4ff9088f7c4a001d72b005781f
-easy-matchsticks-15,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-15.json,9448c9f9c7329d928c3a1c27e12f9eca844cd9e5599c12d8373cf580eb4f3e42
-easy-matchsticks-16,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-16.json,c780a466bd25c5a2fb2c6e0e481f5ca89f9bdac94e8811ee1e1a3d9960f20a8f
-easy-matchsticks-17,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-17.json,e8293e1a68ddb76ff6c32eeaec5d633b2462e749f6b3cb37b83f2cb5d488b28f
-easy-matchsticks-18,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-18.json,3ea5ebf7304ffa78ac23006ff89100703011d2eaf3451e8a7ea4ffc033176cd1
-easy-matchsticks-19,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-19.json,c7e30f67826cceeca36f2d7878769f103a4a7c75cf97be18fc3b78a8acf7a2ec
-easy-matchsticks-20,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-20.json,6e2613e09ae7802756bc45b921febbd9893336406aaf56f1a1aa92636b6cb4fa
+easy-matchsticks-1,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-1.json,7a0bb79f8adc3c5a6d7d2a1b7c7d8794b92323c06dba4867bac190408bc22ed3
+easy-matchsticks-2,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-2.json,f75b003f5fd6a83de2bff8d7aacbeaa730d0d6216886d8ed8512b210eb8ac9c7
+easy-matchsticks-3,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-3.json,f7bcace10a0c9c102fb321c9a0c860b4a5a705b85613bcb903b8a706744f4006
+easy-matchsticks-4,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-4.json,f5ba696b72a4baf03f8fb41a9dbaee955527f25adeef438b186578dbad5e3478
+easy-matchsticks-5,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-5.json,976a701dcd00954c0293681c774e62646f99c1a9d49758a72563e0d3322dcfcd
+easy-matchsticks-6,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-6.json,7da1b61aabc0d36e2bc3786da77d40ad81e6961bea0e0a23e9b1671c7a431be7
+easy-matchsticks-7,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-7.json,43ade0c00ce9b6f944071adfdc821d92b5fe4dc0295b4ba368a317f33f587bcd
+easy-matchsticks-8,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-8.json,a2c6497abe7d4a3286dd19b587dd1076a74cccafa66daf428e4f73798a77f608
+easy-matchsticks-9,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-9.json,31695b68b86c8423b9e48c3ae065257f321135223a95a8ae40830f044258378c
+easy-matchsticks-10,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-10.json,b11a8277e91c3261ac75b8ba2b02ceb54ab4ed0696448b006ad5ebbf1b60d249
+easy-matchsticks-11,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-11.json,8795475d866322bea633857af79c2920f0a63b95e1701adf03d217ae26cf099a
+easy-matchsticks-12,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-12.json,d4fcdac09adff0006e99989c771e0e678ababcea49af2caf23a8a694cb81d60d
+easy-matchsticks-13,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-13.json,780e10f6d3535c25919de98a6bdf8fd67ffc48368fb79f99a4d9b5fc9c01c98b
+easy-matchsticks-14,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-14.json,670dd3270bae9e7fe42b8c9ee4fa89a720d4aedbbe3de0a416c84792e8dd597c
+easy-matchsticks-15,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-15.json,907217e2e542eaf1d89490e2a9093524a92fe430293e4b255c18a8684f57bb82
+easy-matchsticks-16,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-16.json,37393b82e32287ddccdd4ab4a06d511b89ce12109f5a9b2bddcbf96ce6aef84b
+easy-matchsticks-17,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-17.json,6ea59cf795c3c6cca95614dbd1f965588277de2736ed7b932229efbfeee544f5
+easy-matchsticks-18,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-18.json,492fd7d402bac73c64467447db26b3c5f5d054dca46d9b7cb7c95ef3642b030d
+easy-matchsticks-19,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-19.json,19519f178342316c13e1ef36c624f7209e461427a6d15acc15b579c92afb95f9
+easy-matchsticks-20,easy,matchsticks,Matchsticks,easy/matchsticks/easy-matchsticks-20.json,5454f7083ca2cedf8aa9b26e323a3c830c8a34b365173685efeb8291202320b4
 easy-mini-sudoku-1,easy,mini-sudoku,Mini Sudoku,easy/mini-sudoku/easy-mini-sudoku-1.json,f3ad0fa3078ecd887e1494a2dd30323f34f29074f2aa626f38ceffd5ad066cba
 easy-mini-sudoku-2,easy,mini-sudoku,Mini Sudoku,easy/mini-sudoku/easy-mini-sudoku-2.json,dac31431da95ef3583cbb07077d266a5837ae15770d58694b64793d6b87736bf
 easy-mini-sudoku-3,easy,mini-sudoku,Mini Sudoku,easy/mini-sudoku/easy-mini-sudoku-3.json,5066146270d77caaef5aa35c08f3cd16f0a9a4bee1318f9ae93ad3841ace4f29
@@ -799,6 +819,26 @@ easy-overlapping-objects-17,easy,overlapping-objects,Overlapping objects,easy/ov
 easy-overlapping-objects-18,easy,overlapping-objects,Overlapping objects,easy/overlapping-objects/easy-overlapping-objects-18.json,7400aa0c58d67bb0a7b35c915ddec9625935e250b0e800064f10f531fe6a0e78
 easy-overlapping-objects-19,easy,overlapping-objects,Overlapping objects,easy/overlapping-objects/easy-overlapping-objects-19.json,1ed285ea6151f1d19740eb25317c64cc62b39bddd9213208680edc29bbeb0f30
 easy-overlapping-objects-20,easy,overlapping-objects,Overlapping objects,easy/overlapping-objects/easy-overlapping-objects-20.json,a6388a376f163fbd1721b42039403d61f726e7050b9544cd5c02ff010bf24d4a
+easy-palindromes-1,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-1.json,3ee2e5e42f8aeafc9fa56726f11b3451e2b102568a6057e57ca00174ce527e58
+easy-palindromes-2,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-2.json,7784f6e19aefb2c41927257ac319ddde378e364c4e25dee4f26af2faafc78853
+easy-palindromes-3,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-3.json,43896a31266787e89adbc1e11e86a37bb824c40877b367a98a13873e90960f26
+easy-palindromes-4,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-4.json,e0da7ae4031c4a1752dcc2f8994cfc2aa4e4b7142a1afd0eec53828e8f48269e
+easy-palindromes-5,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-5.json,5e8f42a30e3a76a81c07fc0a2827971ec2539c28a1b22f6f599072ddcb8c251f
+easy-palindromes-6,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-6.json,781f1287117639d9e4caef5bffa5113ed941a8396d92ad22817bfa322cd48cf8
+easy-palindromes-7,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-7.json,cec88c2d1f3644d972aad069fb9b267ff2d7c5c837d2bd9ba07a99423d8ad9a8
+easy-palindromes-8,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-8.json,4aa779aa6c8017a09031d0832709274adf96b9ba540120180b1003c06eb5d563
+easy-palindromes-9,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-9.json,6a48f7a18351d856b278666c39a56e9019220c60008da6fdb532bf4e42d21f0b
+easy-palindromes-10,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-10.json,6abd85330620f89799701f16991c1962546a73690e4e77cdac3382d42ff0d439
+easy-palindromes-11,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-11.json,acd088b18f85b46f95bdad63d183191352894ab7a1be7acfa51787eae80d8d9d
+easy-palindromes-12,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-12.json,d632d9fc58e89af8afc826c3cd6f9c9d501047789853488cc42294d3ff25d3ef
+easy-palindromes-13,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-13.json,7c6cd5b303744cf8e75338deddc20c2a35eeabffa8467a75878021c52d8d8a4e
+easy-palindromes-14,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-14.json,4e4ba237685f45eea6541a72f18d644b4c885403edfc951926527be8cac2a324
+easy-palindromes-15,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-15.json,29d507c0f8303cdfe6908d1b068db83728ef5444d7faae1905f482f8bd13e99d
+easy-palindromes-16,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-16.json,0cb23b578d6bf752c97eeabd586e6849d284840d037a1216a8676e6942a578ed
+easy-palindromes-17,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-17.json,a3810798f0b2cc9dbab8085fbcc9cda5dcea33df26e08c96cc2e97bc43c23c94
+easy-palindromes-18,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-18.json,ef3e4e64bc3fc1ab0d8af5af0819c51f63d4555879749143ddc772d9608b1462
+easy-palindromes-19,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-19.json,509ed418e6b0dc71ea8a4c9bfc9671e030f6a76d79b44181ed2727936da40ab5
+easy-palindromes-20,easy,palindromes,Palindromes,easy/palindromes/easy-palindromes-20.json,665d24bfdfc8d8bc908c9a99d7f26d5e76979d92934456242a6e58d14da1b2b7
 easy-paper-folding-1,easy,paper-folding,Paper folding,easy/paper-folding/easy-paper-folding-1.json,15d335be7c5e05c405927d4a72a9eb08db66b6bdd04265f5e017216900c06dde
 easy-paper-folding-2,easy,paper-folding,Paper folding,easy/paper-folding/easy-paper-folding-2.json,d70fff7456bd763522ea38d1029e36b7caa0416f3bc702b47c0d29e705b7f0bc
 easy-paper-folding-3,easy,paper-folding,Paper folding,easy/paper-folding/easy-paper-folding-3.json,a046c366f290b95932c156f3c1f5a49f5b880e2552ca6d8df76d6c2885f9926f
@@ -959,6 +999,26 @@ easy-rebus-puzzles-17,easy,rebus-puzzles,Rebus puzzles,easy/rebus-puzzles/easy-r
 easy-rebus-puzzles-18,easy,rebus-puzzles,Rebus puzzles,easy/rebus-puzzles/easy-rebus-puzzles-18.json,71d00a63b5136b1ad02e7e435dad40f937b28d170dcce8a254d5b5ec86ebada9
 easy-rebus-puzzles-19,easy,rebus-puzzles,Rebus puzzles,easy/rebus-puzzles/easy-rebus-puzzles-19.json,c6b90dcab130cc963531e98fe359c6ce46b97003698b4799bdbf936e263afa04
 easy-rebus-puzzles-20,easy,rebus-puzzles,Rebus puzzles,easy/rebus-puzzles/easy-rebus-puzzles-20.json,de728b48c829516b1c139dde49340b395b5e67294c482a1a163a02f74bfeab71
+easy-repeating-numbers-1,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-1.json,37477747c2a28896bb5a4009f0d424ecfd6453a5788da71fa7bf28e9ae621a25
+easy-repeating-numbers-2,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-2.json,55b6e50d872aa120d84e82412429475a2f43e902fffe48cccdf9b79a77b4f855
+easy-repeating-numbers-3,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-3.json,72deb639c7a94191e872f0a59c948b324916386ef92f5448f604a27c77e193a2
+easy-repeating-numbers-4,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-4.json,5b4f78b83c9bdf792e51da74aec8952c30a4eb70a51991c1c9e8db94c7bf604c
+easy-repeating-numbers-5,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-5.json,2829fc5d38be4e3696271a027bf3d187c77c2ad913b3873279e471a20cef1144
+easy-repeating-numbers-6,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-6.json,8b9789897f288ca0e0110641136a49b7bf4296a79b4fddbca9886f670638dddc
+easy-repeating-numbers-7,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-7.json,c2e166d9bcd4ef25747fc3d04dd8e5b61830bdc2fc69ad94ff0ca3c11f58df6c
+easy-repeating-numbers-8,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-8.json,e4559214d082d9cba928f1ef822ff5764cfd87483475de9a97fb625d6c08ebc9
+easy-repeating-numbers-9,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-9.json,2bc056840f8d765d4e64c41c5de08a8e606020ade8e4ac521507d3ffef1e4171
+easy-repeating-numbers-10,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-10.json,0fbda5776a16e135adc614095872a23dce86d426ea846330d1732ee88bf20997
+easy-repeating-numbers-11,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-11.json,2ae03a247ca665784a0be4fb11827164f05cfbecf1156be4ffa312bcef7d7efd
+easy-repeating-numbers-12,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-12.json,c3ec27af9f1007bb6e5ef2a16963cf83edda333d28db807d07ac5b0cd0d587dd
+easy-repeating-numbers-13,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-13.json,3b146aa5dc5e417b13c26eaa8c5195dd6de3fcf9439e467f467cb859beb018d7
+easy-repeating-numbers-14,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-14.json,0c81680b7b95b49ca45be414f50c441f5af3cd31d925f0fca71d8d8dd0317dbd
+easy-repeating-numbers-15,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-15.json,71bc72552f696d7e65c15a2429727db1ddcf533c2a1ea38961cf5cd0a9f5e4f5
+easy-repeating-numbers-16,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-16.json,7b31462227b8b345fa5c246b44f5fe786caa19306af35c5b30f7f90f7c95061c
+easy-repeating-numbers-17,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-17.json,57801077b93b4f386705999ef76dbf43bcdb71cf78a4815d0bc5531eed6c7c8f
+easy-repeating-numbers-18,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-18.json,c26210bc1dc9559a6a3aa6fee4210f0796de315ad9302bfb45d2379449cd2f41
+easy-repeating-numbers-19,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-19.json,e22ac6c494c206f0481285f415684f9f60549624271418b199643a87bffd8055
+easy-repeating-numbers-20,easy,repeating-numbers,Repeating numbers,easy/repeating-numbers/easy-repeating-numbers-20.json,16d714925424746db954f053a1faebb01ac64f1e67594c47c5f89238f20476be
 easy-rotated-objects-1,easy,rotated-objects,Rotated objects,easy/rotated-objects/easy-rotated-objects-1.json,5c7136baada35821637062fb8f19de15313bd33d0d39782febd807e7a2cea0b0
 easy-rotated-objects-2,easy,rotated-objects,Rotated objects,easy/rotated-objects/easy-rotated-objects-2.json,ea5ebf38a6806ef14fa37563844f4dd836b914c1db3361af70e3a2eb4c83225f
 easy-rotated-objects-3,easy,rotated-objects,Rotated objects,easy/rotated-objects/easy-rotated-objects-3.json,31a63732cbc091b42a478476c6c780bc0d80a27567ece115025bacc66c5bec02
@@ -1239,26 +1299,26 @@ easy-visual-memory-17,easy,visual-memory,Visual memory,easy/visual-memory/easy-v
 easy-visual-memory-18,easy,visual-memory,Visual memory,easy/visual-memory/easy-visual-memory-18.json,556f1c2d28236d96ac45b843a5dddf9b877f83690b624272863893bcd9fd62d7
 easy-visual-memory-19,easy,visual-memory,Visual memory,easy/visual-memory/easy-visual-memory-19.json,f2e985130588cfc8cf9858bb71dd77a9e24e99f5eacd50582594b48e057c9dcc
 easy-visual-memory-20,easy,visual-memory,Visual memory,easy/visual-memory/easy-visual-memory-20.json,cd6f34f84c83db1dd59505946d7989266e8bc3a30d21fada5035e61f542dbe73
-easy-water-flow-1,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-1.json,350b172d6ce2cd90132aea2a2e60532987c863271797deeb30165d26f70d6522
-easy-water-flow-2,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-2.json,5223bdc8667551c0fa3deab9c6fdd65bec85cf6a2c63d4d5aa2ae6b536d219b7
-easy-water-flow-3,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-3.json,b97352095e6189d804d2220fd33b4b884574150a9e1317e50a18eccc7250ffaf
-easy-water-flow-4,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-4.json,a8f541aa84a293d0d58976e6775854c63927d942018a7205855beb49cdf9fe15
-easy-water-flow-5,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-5.json,ee3a0bca087d976137c69b2877538be8e78a9a53c7fdd457b1f87bfdb7854878
-easy-water-flow-6,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-6.json,5364f24caad36f37906c2f2c1fb35453694123cc6c710991be52a1e32d4b34bf
-easy-water-flow-7,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-7.json,4e100b0787d369d27ff9e8c55be4878496ce54d57941934e65a3bade0bc3b275
-easy-water-flow-8,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-8.json,d5175b1f3bf2a580d4521048280d1e092edf7181c680c1ddb851b3e9ca5ff556
-easy-water-flow-9,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-9.json,f44cb25eb94bbadf6a37c2f7fc3d37a44ebbf3a139e2e63cef2811c81ef069b9
-easy-water-flow-10,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-10.json,b9d844776111e6759a6fa9895e43859e7fe086dfff2fff77f9d7dc1434357a07
-easy-water-flow-11,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-11.json,cfe562b3cb1b40b7f9babdadfabecea68894abc41049c59e32b11956aca4ede7
-easy-water-flow-12,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-12.json,e9a8de2263529f13124e7b346c3ab371f6a962e3061c016e349e5fa31097c2b7
-easy-water-flow-13,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-13.json,71ea3095b0460d58032ead448ce5256fce1b65d7c4256ff682de050734a52a67
-easy-water-flow-14,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-14.json,b111f77e068535742b581ab48e2e2809fe5f1375cb04781dde0059fb6b4ff1f9
-easy-water-flow-15,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-15.json,478b6c77a3814d511b7d4e918fbb437c37982b009645ecb759784dacbf46a746
-easy-water-flow-16,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-16.json,b70598081fda7a35dfcd416c9925d9ba6f0b1f473bf21f038db55dbfbb053dba
-easy-water-flow-17,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-17.json,ba73465b23f8672b7d78d6118ad2d1f39db40ef0e4b373743fd9421c6ef4908f
-easy-water-flow-18,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-18.json,7c12fdb5209996bf17984d08aec6b287e6e5fd3966a2fd54639d02722e258ac2
-easy-water-flow-19,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-19.json,525aabf3634e0c67d3ae89d4c2fc68b02ccdf5922d1b5b000177714730c72c3d
-easy-water-flow-20,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-20.json,45bc5be4df43d1aa632263379cb672ee6769c9bd9d99dea18d124209dc3c44ea
+easy-water-flow-1,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-1.json,34d4baf5fbd5329454bb44f0a42a9d0bf2383868fcd874fb3cc785750c7bae50
+easy-water-flow-2,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-2.json,944abb0bd3d36b40f08c2ba9bfc6a17be2087f099e1b7aeac2e230eccaa7562a
+easy-water-flow-3,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-3.json,880692c13b945e7cef7e0086e56f5bcdc20a5640fb0c0f6755333f2527b90320
+easy-water-flow-4,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-4.json,a0a74f89fab837408a8c49626abc6e500c30ba76ef596b56f4bc19390cbe6273
+easy-water-flow-5,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-5.json,f6cec9d4f111eb7943a1e6e7f5abe190d01dca9ce623a5bd1fc1c7ecf4d95b72
+easy-water-flow-6,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-6.json,55165e3f0741a5679d7cf0fa01b10f2bdad8da8ac5db9c033084ab3eddadc35f
+easy-water-flow-7,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-7.json,675b6271050367b88edbd399730b555a41d79fec68311eca13ffe9473fc68951
+easy-water-flow-8,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-8.json,8fc66b6bd22c955df39ab22e40d05eb1188ef8bc43eb71a7ccf2c7fef182fe88
+easy-water-flow-9,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-9.json,eda20b4abc3b718180c3096926a865ee4d8b69c6e0ca7fd9a8c07414b21eee81
+easy-water-flow-10,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-10.json,ce8d35be323ba266e8cd04f5540404e75391aca06af059b21309b06fa1b981f2
+easy-water-flow-11,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-11.json,b8c7438f1a1cbcf92bd8365699375907fb19b86ed38c93767ff3b2233714c903
+easy-water-flow-12,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-12.json,36a5a012680051e6529654f3beb669c2805c909f79bd2099bd65671c53537cb5
+easy-water-flow-13,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-13.json,5827f1b919fe3b3664337880556e9132c0b7fd4c38cea9521afb59d73d2d7dde
+easy-water-flow-14,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-14.json,bbc9e2478d5f468092e0d3499e1f09998540147f8abe66be22aae4d213654214
+easy-water-flow-15,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-15.json,5ed7747dc52e904496bf2500de2d896aba41a75f5154743910fe85b65f0a7529
+easy-water-flow-16,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-16.json,af73b4e299cd950e2adc09e0f897c761d85e009fc9330c8c839aad46181bbd00
+easy-water-flow-17,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-17.json,377c70897772c1b37dcb63d706ab72cd4301008eac48bf449f4dd0f10217c8c3
+easy-water-flow-18,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-18.json,cc6e0c1e202536caf4dfd7c2b2cec02ef2f8037c6eddfdf770feada22754f874
+easy-water-flow-19,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-19.json,8cb03b88656b362366ed2f4d26ec13f436562e58f39bbbda9cefbaab8e47b7f0
+easy-water-flow-20,easy,water-flow,Water flow,easy/water-flow/easy-water-flow-20.json,7e170213888db00b84de9bd0edd516b99d674fc90cc1cccc7b221812a1ec3c63
 easy-who-owns-what-1,easy,who-owns-what,Who owns what?,easy/who-owns-what/easy-who-owns-what-1.json,e8dc6a8bfff30e0cbe5b9df6b02b290c477980b6b87fcfbba1ba914617b20cf9
 easy-who-owns-what-2,easy,who-owns-what,Who owns what?,easy/who-owns-what/easy-who-owns-what-2.json,18564dcda18d27963c14cfc62333fd4aa234d2b26dbd42964f049a4a4ee3c4af
 easy-who-owns-what-3,easy,who-owns-what,Who owns what?,easy/who-owns-what/easy-who-owns-what-3.json,9c1f2f7731af98a133b648cdd16ba7a8ffd0c51176cd5261e4394e38f609840f
@@ -1479,6 +1539,26 @@ medium-card-games-17,medium,card-games,Card games,medium/card-games/medium-card-
 medium-card-games-18,medium,card-games,Card games,medium/card-games/medium-card-games-18.json,65b3546f76f9a73054d5b8ad9073c991b4a41b6d805d3573132333f0810cdeb7
 medium-card-games-19,medium,card-games,Card games,medium/card-games/medium-card-games-19.json,c8f54f5d54c2912e2695c27f077923c0526af1bbefd9a435408ac010b3cf9aca
 medium-card-games-20,medium,card-games,Card games,medium/card-games/medium-card-games-20.json,4cfc6f408f61044c251830a4e5ca2d721bcf26af98a0403f2b592b4e7e9bd60b
+medium-card-games-21,medium,card-games,Card games,medium/card-games/medium-card-games-21.json,4e1552b163271f4b2e1003b68a9e32cc596d52bce10708145d25ef3cb15ededf
+medium-card-games-22,medium,card-games,Card games,medium/card-games/medium-card-games-22.json,128bace72e8a103c65a0e89b4605454722d09abf38e67c016c145045998c30e1
+medium-card-games-23,medium,card-games,Card games,medium/card-games/medium-card-games-23.json,3455d966fa3bf72175e2e6df87a3a11185f4662cfd37c05e354e67dca8164725
+medium-card-games-24,medium,card-games,Card games,medium/card-games/medium-card-games-24.json,be1fc481e9222639d94bdf5e3baaaa1339530168f127483c282da0a7f5b94244
+medium-card-games-25,medium,card-games,Card games,medium/card-games/medium-card-games-25.json,d6f7e7e32d04690e1506fb4b04bf5868b83089b14c3779e2b70959f39a6aee59
+medium-card-games-26,medium,card-games,Card games,medium/card-games/medium-card-games-26.json,796911f7b708e3571c4854e670d06854a7ef8e8f2800cb2b46d5f82e23f42513
+medium-card-games-27,medium,card-games,Card games,medium/card-games/medium-card-games-27.json,add6f04c9ca0dd677156f7a164332d5b474d8f37c910d142dc363cd8231097ab
+medium-card-games-28,medium,card-games,Card games,medium/card-games/medium-card-games-28.json,e2ace3444f19ca0a9e79ac73aecba88e3816532b000a19f209bff41602eff62b
+medium-card-games-29,medium,card-games,Card games,medium/card-games/medium-card-games-29.json,3e83ec7adfc1fe54ead265b5c657031946f0b8dc45518cf436e73d368da306e7
+medium-card-games-30,medium,card-games,Card games,medium/card-games/medium-card-games-30.json,d00731ab012d15079f9309468ab2e2b453e335c6af166df03f5bf4222cca15c7
+medium-card-games-31,medium,card-games,Card games,medium/card-games/medium-card-games-31.json,f9b6665b68d2d33a16f666fa59fa65be915ca823492c5140fd6cb80ee6d9b791
+medium-card-games-32,medium,card-games,Card games,medium/card-games/medium-card-games-32.json,6b3ebd8876227bacaadc2e2cafbc433bfdcf28c4c781a7abe15ee9cb721f50d5
+medium-card-games-33,medium,card-games,Card games,medium/card-games/medium-card-games-33.json,461de9574a52f1a59e747c7dbb0d00b4476c84ece1ac9f1f244955295ef77ac2
+medium-card-games-34,medium,card-games,Card games,medium/card-games/medium-card-games-34.json,cb3c179a349978a17e90368707013caa312eacd1a2c2b7455113044e68408d6e
+medium-card-games-35,medium,card-games,Card games,medium/card-games/medium-card-games-35.json,fba92600be6ecafd36b1510c1e18d0e761c74502fd690287a1962a0845e5d9b6
+medium-card-games-36,medium,card-games,Card games,medium/card-games/medium-card-games-36.json,f0f34bc642b2d59cf97bb5804a4a73b8b592ea3756a9ea7f0725f356b26b6a6c
+medium-card-games-37,medium,card-games,Card games,medium/card-games/medium-card-games-37.json,a3603c4486b06e11f8323305b5cdac2ad178b574e625683c95060f2684a77362
+medium-card-games-38,medium,card-games,Card games,medium/card-games/medium-card-games-38.json,7e4871436b68896009a1f662ac43fcf6ca758b1c2f666e282ad5f245a92c18fc
+medium-card-games-39,medium,card-games,Card games,medium/card-games/medium-card-games-39.json,f4b2d3b770d1173af24a207e82a9d760b3816536ffd6b28cbae9ca17c25fedbe
+medium-card-games-40,medium,card-games,Card games,medium/card-games/medium-card-games-40.json,9e3a93e20cde267929149b4e55bba65b2fdb1b0815e9b4011ad99616035c830e
 medium-change-detection-1,medium,change-detection,Change detection,medium/change-detection/medium-change-detection-1.json,df3e708613d5552bcd62ae2e86e0d2072cf92b87b89f0acf9cc113925ab6f186
 medium-change-detection-2,medium,change-detection,Change detection,medium/change-detection/medium-change-detection-2.json,4ae80feaa145c0a33c2fadf1b9b70de8ec46c3ef84290638c3cba605f65a5e1c
 medium-change-detection-3,medium,change-detection,Change detection,medium/change-detection/medium-change-detection-3.json,a362ead27cb67622645b696271cd6c94d1d1c5468b0b5fc474a0efa27d25fabf
@@ -1639,26 +1719,26 @@ medium-container-capacity-17,medium,container-capacity,Container capacity,medium
 medium-container-capacity-18,medium,container-capacity,Container capacity,medium/container-capacity/medium-container-capacity-18.json,a939f7348d65ea0090c77d4f7ab3e54185774ec57765cfe1f1fbb8347a96a72e
 medium-container-capacity-19,medium,container-capacity,Container capacity,medium/container-capacity/medium-container-capacity-19.json,c31daef476d514ce0c0c947e9dbff02dbd1ca14c678c1c2dffd6f9f9436c031d
 medium-container-capacity-20,medium,container-capacity,Container capacity,medium/container-capacity/medium-container-capacity-20.json,5b5c78fe74acaca3bee31a24cb95c5f63bb8e453557171f04962af2afbf61578
-medium-counting-squares-1,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-1.json,a02dbb98b407b47cf784cc9b3370e781a24078aa5f4bb4ce6c3d5b709f49a2c8
-medium-counting-squares-2,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-2.json,316de25de04aad5a275cfa446745ccead2d4d4b067afb061dda0a9cfffa1cbbe
-medium-counting-squares-3,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-3.json,4cd4d64b7ef59d59364c7e8c6f1f9ea5591378f126b1d9ae37dec9f99c82c2e0
-medium-counting-squares-4,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-4.json,f015847642b6775ecd5969023f9f49118f09751bb11f86637f1e8d28e1d50dd6
-medium-counting-squares-5,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-5.json,a0ea10a3bec5442a21844059e74812dbb4e9293c817a0b6fc849b0e3551d64ad
-medium-counting-squares-6,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-6.json,12ed272ac6e6e124e1b703d95fb72ce1728c1994d1a6577e1f5c25e20214532a
-medium-counting-squares-7,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-7.json,86c5e3f0378e65aabcfe5e91371c052fa01d2562dfee6db6e9f15c39f7ae1e1d
-medium-counting-squares-8,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-8.json,59badc9cce629a60d03edfbd77088434fac903234b0af7ba7b6ed4b75ea4eb61
-medium-counting-squares-9,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-9.json,d2f5c2e8e538db3deb7f917d81943491c483eef38204cc210128355389773669
-medium-counting-squares-10,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-10.json,c6e28b3571ec597af36e7ce1a72999e6afcd50054d269e2eefe51fe1b9c1c92d
-medium-counting-squares-11,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-11.json,7cb708407ab10cd0d6ebe86c9dfce940f517d2ae32453f586247193fcb7b13c8
-medium-counting-squares-12,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-12.json,76783d6a7e218ae0bc477d7ff747270ff22875f9a251a43a31b3b6ef4f712364
-medium-counting-squares-13,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-13.json,dd2f4d2bae60edb9bc768b1e78760b0502a47ad4142c863efb3beb165a8bc1b7
-medium-counting-squares-14,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-14.json,ddc00e145bea02155b50a0b65821dd8718b23cf68a4e4851a59c148e74c16976
-medium-counting-squares-15,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-15.json,b4f5cfaa15e5c6c801f5b13c1a1def80526c6dc55e5c5e51585c34a31f26f35b
-medium-counting-squares-16,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-16.json,5f3b6d223c0c039a1fcffdd493e69adfd7f89a43ee2af458edbd07643a2a233f
-medium-counting-squares-17,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-17.json,0af4d374aa65702e04955fd01fdbe825fab5a499caaa6c51fdae2e95a088fb6b
-medium-counting-squares-18,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-18.json,c0b04679ad146a5ad72542dc7b5030c2a0f8ca54a8cf25489d756943e9b62f88
-medium-counting-squares-19,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-19.json,1977ae075a2d8ab87fef0f2ef86ea03ab03a06a1162e5a6088e36b5964ce5bb8
-medium-counting-squares-20,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-20.json,5c82dadbec9be386434c2b1031a2d23edb8aace9870da3f094c46ebe5860bd8a
+medium-counting-squares-1,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-1.json,cc7c6d03b7963f6aae235947fa7a7847afc7e3804f6f0a5af96d62be63188181
+medium-counting-squares-2,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-2.json,f36a56f22c7926ef6363271479e73262d4a5bb94dc9698abcdf7bb21d745e45d
+medium-counting-squares-3,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-3.json,3edb8a5437a1fd2b475b0d8f4a9628f0f53cc4a37cd0697ff37fd4153f12cb6d
+medium-counting-squares-4,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-4.json,b0de145ae7504d09f5068e13d602904dfc34edd6c0e5d72c84f18159de7d0147
+medium-counting-squares-5,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-5.json,3889ffdac9f95a04238a5bcdedb01cea3793dbafde24bb048adda2118ddab4c5
+medium-counting-squares-6,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-6.json,3fa1734d66283ca0c015e9b8813f3cc101846c635f169b4c32c137ee5267e814
+medium-counting-squares-7,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-7.json,5940c60b1f9b966d83c7721f63a2333a6070957e1ee813b20efd7cd577537c78
+medium-counting-squares-8,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-8.json,2c5656130346119e5a157f3616e2dd653f0bb38d119101952dbfcdd432fa26ac
+medium-counting-squares-9,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-9.json,6aa0d6d288da1c08ab28c9d76735607d353894be647abe4a95941396da57ff30
+medium-counting-squares-10,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-10.json,21cb046ef28bf6d702ece2289fabed48181003e1cd2e9d74c0bce7e0f0079105
+medium-counting-squares-11,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-11.json,524be4d048b612440724cf8eaede756708f7f966710926dfeeedac8816479f20
+medium-counting-squares-12,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-12.json,524fd1ba292f0e2c8e05af9553cb586769e3fc49794ad502f8c349728d2b05a3
+medium-counting-squares-13,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-13.json,3d42d9ae5abd39556c987dc0332740a5650f5967a25e27ea2658f78f04b16a50
+medium-counting-squares-14,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-14.json,7825c13ea9612a3bfc74a977f06bac18856f9c2fd5deab77bf6e48e4bf1b1566
+medium-counting-squares-15,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-15.json,ec15fd830bac90ce9e25e4ee19b89665047698eaf939c0fbd89553669d9d9436
+medium-counting-squares-16,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-16.json,fe5b59f145756320393673609423b324fa500e9f4d8dfef57618d615314c7730
+medium-counting-squares-17,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-17.json,9afd7a4aa77b9f99f95645fbe7b874382dc260482ead79fd536cc6b170c029d8
+medium-counting-squares-18,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-18.json,16e170cf5b75d46b3e36ed7372b751007173b4f7624f41339bd2cfbf8d4d9e1c
+medium-counting-squares-19,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-19.json,22a5f1087e69d78667862647764019f25cb4689a0e97fde7412624e0de65e5e0
+medium-counting-squares-20,medium,counting-squares,Counting squares,medium/counting-squares/medium-counting-squares-20.json,76420b0a47878d0b7b5d3937640cec53653432a88bc157706e0879ef23590f2d
 medium-cube-folding-and-unfolding-1,medium,cube-folding-and-unfolding,Cube folding and unfolding,medium/cube-folding-and-unfolding/medium-cube-folding-and-unfolding-1.json,7d8a6ad4f4e60ab0d56e028159d8ab0167fe3f8a7341b4be10899805b05787cd
 medium-cube-folding-and-unfolding-2,medium,cube-folding-and-unfolding,Cube folding and unfolding,medium/cube-folding-and-unfolding/medium-cube-folding-and-unfolding-2.json,4f463b13c6c531acfffdb5323bd00b2ade9c275b0fb97041e0cb031e02d00a3b
 medium-cube-folding-and-unfolding-3,medium,cube-folding-and-unfolding,Cube folding and unfolding,medium/cube-folding-and-unfolding/medium-cube-folding-and-unfolding-3.json,e0686a18cf87ac705f36dad71feb1cb4f2c00f8ff0290bc60bb2538ec1eb7931
@@ -1739,26 +1819,26 @@ medium-domino-effect-17,medium,domino-effect,Domino effect,medium/domino-effect/
 medium-domino-effect-18,medium,domino-effect,Domino effect,medium/domino-effect/medium-domino-effect-18.json,ba70054df3532f414a6ca54c628dd980edcc39a9c000456602e17767d24b9552
 medium-domino-effect-19,medium,domino-effect,Domino effect,medium/domino-effect/medium-domino-effect-19.json,979eb4e7d3515f6fc4fdea3add05b9ff7506423793ac69346ff1b5425b3287e4
 medium-domino-effect-20,medium,domino-effect,Domino effect,medium/domino-effect/medium-domino-effect-20.json,40d90d700ed4d9b20022457ce46dddfc9207de2c4471c79dca79114bf8e176c2
-medium-elimination-puzzles-1,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-1.json,07fb349ec5a65ac9009c8b26a89c5bbce048b1ae88cec3db64b9bb7eadedf157
-medium-elimination-puzzles-2,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-2.json,cedaa008a901a77914ca7134a7a6e1aa554ecc64a5c69917d6b10b3977cf42bb
-medium-elimination-puzzles-3,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-3.json,dbf82689f4363e0df847db88eab4f71817eb407ef48ead0fb4e6fe98bf745533
-medium-elimination-puzzles-4,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-4.json,2b5696be84e2d7ee9e76a1d5c20f6e4918c3d0bd82b17f8b86fa2f600db21ae0
-medium-elimination-puzzles-5,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-5.json,76e91280a4f2e75ae15b471c2a62c838a298edd709512030b3a66696cd691650
-medium-elimination-puzzles-6,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-6.json,f5c629d01fb15e918e98374fc75cf60ca7c8ca5fc77a96bc9cb10b3383e9bbc6
-medium-elimination-puzzles-7,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-7.json,4bb3d4499805696af11c65595e36f82a91dbf3acd307431f96faa12f28bf6060
-medium-elimination-puzzles-8,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-8.json,ca4b82dee59314d848d11c54d6db0ba3d3198a9b692564da5900e957037fb91c
-medium-elimination-puzzles-9,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-9.json,13181e1bd78c4dafec0988aaf9726210eab53fcfeb2f83ca67a77853a09e52c3
-medium-elimination-puzzles-10,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-10.json,d8e605318d375021bf92909aa13edb63d5c1e57d0ca6c87a81f3b2592a676d7e
-medium-elimination-puzzles-11,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-11.json,fc55dad8cf6a153d43e6c611a08cdcc0e91a2757d210a26fb4da26fdce84e33b
-medium-elimination-puzzles-12,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-12.json,7cc4e49d459e819bbe8816d0634b93be0609f685a67bed7493473b767f525f45
-medium-elimination-puzzles-13,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-13.json,0ccd216663739035277925ae7eb2fb48766279e4dd3c5ffc7226e9c5add9c719
-medium-elimination-puzzles-14,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-14.json,7e6659d6c59090c127aa2d875d7fd9fca4de53946b7f6e88179d524c4dcffece
-medium-elimination-puzzles-15,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-15.json,d91d0869848abd78aaf30b746895e05c150a8fc36d32bb8faba09bbea5a23cca
-medium-elimination-puzzles-16,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-16.json,b192d62119166d09d8b7e5e6e92f9d9fd53b00fc620473b2b5979131a188cd3f
-medium-elimination-puzzles-17,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-17.json,93e757f48bbb3d7cbad5a6df8d3fa53ebac3441381d8ceec05c5e9abcddac3e3
-medium-elimination-puzzles-18,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-18.json,e7fcf5c6d887702ddbc0c7746b403b2385f82b40266f7b7ea3d780e34eb0c1f7
-medium-elimination-puzzles-19,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-19.json,8644ed62774aed7adacf8f99cb848e17d86315be93af3ce321e090c0976faf51
-medium-elimination-puzzles-20,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-20.json,b0360cf3534784771284366368d4b947653caabdba470eecac9a1d81207de9d3
+medium-elimination-puzzles-1,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-1.json,afdab9419f3b8e58e3da88822897e0405630ee8e1a2b71df3ac3eadeac8de099
+medium-elimination-puzzles-2,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-2.json,ecb722d690ef68b865951a3a67aa3a63b4d8e258f9052bbea60a3914b2840ad7
+medium-elimination-puzzles-3,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-3.json,6262b0998c0878e78dea683e3631771fd83ab72efe14bb6c3eae9d6064c16ef0
+medium-elimination-puzzles-4,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-4.json,bdcc862bbd4031d5e4d5d3fd58fa0ff9ffde8caf78c6db4b8341a2b54d4a7028
+medium-elimination-puzzles-5,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-5.json,8d66ca02836cdcd41a15db2c4277fbdc44fd278616191a9109fc1a836f23721b
+medium-elimination-puzzles-6,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-6.json,ea3557c66ca57c0176f66230c17a3aeb230dbfe095281888ee614d9a73065de0
+medium-elimination-puzzles-7,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-7.json,1b04028fb00e71a375f0055667e0ffb41a95627e6277c3c7e9817c5a889c51db
+medium-elimination-puzzles-8,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-8.json,f7b9c7ea6b08cc15bda88ac1d7f44b48a51cdf6438740a3256d5e5e464bee8a8
+medium-elimination-puzzles-9,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-9.json,66edbad617a864c0dd76b03200f6a080b56fcf4c2d68702bfc493c8923e199b2
+medium-elimination-puzzles-10,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-10.json,d00af0e2fe3f4dde3698983b9c9061af7e21fd2bab8d93ef9e67eb357d20d9f5
+medium-elimination-puzzles-11,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-11.json,54674f424d96c6942d98046a6d98383bfd60a6da3819d26506c4df040327e9f5
+medium-elimination-puzzles-12,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-12.json,41d09298aa96f1d86b25fa6dbe2c9732a9a3d18c7b00377c86b8180b608f135c
+medium-elimination-puzzles-13,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-13.json,04b021c1c33bb01ec656277821edf6a0979007bdde43b0eb8397062a58703df1
+medium-elimination-puzzles-14,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-14.json,1d592686d139056a9d9069b6c4a2cd7b01f3183e4986d97922797480cdfefda0
+medium-elimination-puzzles-15,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-15.json,4dd3e24af95939b3d02166d34e579598ea27c5d5bbbfc70f024b5b2aaf58778a
+medium-elimination-puzzles-16,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-16.json,8cdccd510ec7bf4ec08076aad5ca408c1a6f37c34dde22baada8bc0ee9f06842
+medium-elimination-puzzles-17,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-17.json,546de72ddbf2705f907eb66ddfa0fccd6005b9a1700ce65a341e86d8755e3332
+medium-elimination-puzzles-18,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-18.json,38e69d9a139b10cbffcf7465dcd70c3f2169e730bae4e87da38f1ede297116fb
+medium-elimination-puzzles-19,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-19.json,c276e3144e54b42172fdb8324d0d7fae8c76f08487047516a40015c23a95ec6d
+medium-elimination-puzzles-20,medium,elimination-puzzles,Elimination puzzles,medium/elimination-puzzles/medium-elimination-puzzles-20.json,6822d32c788ac9843ccde053dfc2ba97fb3d4d6d7e79cb2a9b45ad5924b4c4e9
 medium-emoji-puzzles-1,medium,emoji-puzzles,Emoji puzzles,medium/emoji-puzzles/medium-emoji-puzzles-1.json,d816f21c3fb4b18f7ec111a1c7eac261b4e30a7c634dd2dfe088cea1d1d46a01
 medium-emoji-puzzles-2,medium,emoji-puzzles,Emoji puzzles,medium/emoji-puzzles/medium-emoji-puzzles-2.json,238205da1bd7aae9d6ebf97ee1ca1d6653d56f3eddffd8d5a02ebd25e2289b4d
 medium-emoji-puzzles-3,medium,emoji-puzzles,Emoji puzzles,medium/emoji-puzzles/medium-emoji-puzzles-3.json,65a9104e79fb91afa2fd3e17fcc6ce357f6cfa5fbcb0f562de2269102910d8a6
@@ -1919,26 +1999,26 @@ medium-item-frequency-17,medium,item-frequency,Item frequency,medium/item-freque
 medium-item-frequency-18,medium,item-frequency,Item frequency,medium/item-frequency/medium-item-frequency-18.json,bf25bb37ff85a441c1bc9b832daf82c67930b1243a9233e172b52601242f5dbd
 medium-item-frequency-19,medium,item-frequency,Item frequency,medium/item-frequency/medium-item-frequency-19.json,2f180da0c3b13deb6fb2183c84bb4eb4f26f427ea55f353f52a403a920ad9ea5
 medium-item-frequency-20,medium,item-frequency,Item frequency,medium/item-frequency/medium-item-frequency-20.json,220142d8a0c9c61c4fce68c4309a0d45c0ba1aad3bb723ea58b69e6ae435db58
-medium-matchsticks-1,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-1.json,2926df2b5f3da529daa39bd5790292ebd03c000836ef22a43d344fe6797db355
-medium-matchsticks-2,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-2.json,5bdac7d5d50b33834b3c0c7cb9456f30b759845b4f74b1146488e02afef12fe5
-medium-matchsticks-3,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-3.json,de204700fcceb23f82d5c8350ab347565da159654fab3f53a7a933aeabbeafda
-medium-matchsticks-4,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-4.json,2a26ac1d40d906886d51cbb10956b344dbdc5e6ce712f5c61c7992b8b4d28ce3
-medium-matchsticks-5,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-5.json,6a5b62a19557f2ae0b3b5691be075019c49d1c6ebb6044fee1052af9802c8f28
-medium-matchsticks-6,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-6.json,6314b3cc1da1d1ac23c1ff6e01d5c9292b4a3c26025672faf216ac7e732d1447
-medium-matchsticks-7,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-7.json,83f97a73c591e0cd8546e7ada9a505c28e6411be8915181b1b88e5074be35957
-medium-matchsticks-8,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-8.json,c0ae49ace82684d47989d1081e8bfae8ed2479e62867a68fffd0d987f9df575f
-medium-matchsticks-9,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-9.json,8b41ada37dbb21fb19b1736144ef73c7a2b095e74c8a1664b7142b815a9daae2
-medium-matchsticks-10,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-10.json,057425c6c29118f7c14443a55d91a6b0d7144f7e42881ac450f02b388b8cef78
-medium-matchsticks-11,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-11.json,22179e6ab3c2557ea3467ec76410651b51cc3532e2a8928b477e999214017821
-medium-matchsticks-12,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-12.json,e4642bc3b88e50bcd58125903673d0edfe5d577951b33013aec97906f466e54a
-medium-matchsticks-13,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-13.json,72c1751b2ef432686d81af231135c43975b55ba371a4b8ece2517e869291d4d8
-medium-matchsticks-14,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-14.json,b0e83a6d6756af91b5c398199c001b99f28bdc0a6a99267a62711a3ee65a3151
-medium-matchsticks-15,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-15.json,648effbd3cd863ea4be83b64aa41647cd48f9e68226df4fff92f967de5e26411
-medium-matchsticks-16,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-16.json,4d89841d2f1d43df7f663ff5c7626093d6aeb944aff101e6b14a8977bdbaa54b
-medium-matchsticks-17,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-17.json,4ce9e5f526347e32174e7128dc507fd76badad88e46fd38a3f31db28a83b7797
-medium-matchsticks-18,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-18.json,3beb3d49d325506720052bfa591f25c49d46fbf02c2b39c96b10562d0187e5c9
-medium-matchsticks-19,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-19.json,b875b1c2a17b5336f1197a2264592ba75bfa2cfc1bf61e05993a9d296f570df8
-medium-matchsticks-20,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-20.json,40a04d1f9d336013452c5491e117ea711ba2e6b395facc57ab602ff24801bac8
+medium-matchsticks-1,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-1.json,160d5a246d3b9f0bbea21c59bb3fe80269215c0959c0bd53c8e0717e688cdfc6
+medium-matchsticks-2,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-2.json,5520000758a82c2a6e1ac8ed4147cc9c4ae30e7bdadeb4447ed402043b313890
+medium-matchsticks-3,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-3.json,fe07d541fca7c623a5b9663abed5294ef6138260721001efdb5bea301807a59d
+medium-matchsticks-4,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-4.json,a61fa61d3a9075df37565ffd34d20eff5f341a46fe8de23a5bb861e7ab3e77ef
+medium-matchsticks-5,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-5.json,4579bf1e3df4dbadb804aa5b38ff1042929ea10b6bfa1f8903402d6dc4c962d8
+medium-matchsticks-6,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-6.json,f1bf84ef9e783e75a96d6f3d8934d8c055600643d23759b431d44a54772b3b69
+medium-matchsticks-7,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-7.json,586637ac01f6076c1e3f2fc478e41decb74c76b7a3e08f22136c9e40856f17ad
+medium-matchsticks-8,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-8.json,5ce2103cd3f943d88b175c31a5944a8effc38ae3dcaacc8c0b6dec3e11d7a8fd
+medium-matchsticks-9,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-9.json,1149762b67047418c73443808db9cdad4be998ecbfb0e84da6cd6c9bb6cfdd4a
+medium-matchsticks-10,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-10.json,a3fd45d3cd633f1aa217d90ab36ac495866a12899fcfa274827871afbfeaca41
+medium-matchsticks-11,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-11.json,97e515b6a08310c4fa5412bf80d33e991771eed35d6a3caf261f0e8cb469e84e
+medium-matchsticks-12,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-12.json,6e101037dc77816e41b931abb1d7d6513b5e7f11f88300c689990756493e54e4
+medium-matchsticks-13,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-13.json,5145e09e28b56a50bfa9b476e1056980918c31b339d6c0eb4bc504b65fa0e48c
+medium-matchsticks-14,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-14.json,b81793ccdf3580e226f008bd4a98d2bcc09ec3809b8eb1e22f8f9677e4fc09d1
+medium-matchsticks-15,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-15.json,8085dc162a780cd523c93bd96a8129a70cf8b90af965f7b7e445acfa6d4886cc
+medium-matchsticks-16,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-16.json,40b2ef5d9d22b3578888ee9e20aea8fc37d4b9ce02a2b26b29e0146b9fef82a1
+medium-matchsticks-17,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-17.json,8242d95fb6e36b7efafab81472fd2d5cbe2d63f3a37ebbe3dc9401d4e3bcac52
+medium-matchsticks-18,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-18.json,51f72900b491f79cb665dff302b3e0877179cfe00c795420e9fabe995dea1453
+medium-matchsticks-19,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-19.json,b59b2e792a9f2b063faa15786f08ffab78db9016146aca83cfe9d80a93d3231c
+medium-matchsticks-20,medium,matchsticks,Matchsticks,medium/matchsticks/medium-matchsticks-20.json,636ace4f53b24c6efd95e0d4fa059d205f87c67fbbbc714d350a5ae8b831a1f3
 medium-mini-sudoku-1,medium,mini-sudoku,Mini Sudoku,medium/mini-sudoku/medium-mini-sudoku-1.json,16b854ec95bd88451c58949541bd1ba9f2cc78a58f7eb23c55da5a72d3e0d2a2
 medium-mini-sudoku-2,medium,mini-sudoku,Mini Sudoku,medium/mini-sudoku/medium-mini-sudoku-2.json,7013777528df24655be8b097c60c47fc77e72791195cf98b0a897aab2d40b50e
 medium-mini-sudoku-3,medium,mini-sudoku,Mini Sudoku,medium/mini-sudoku/medium-mini-sudoku-3.json,7ea37856d3561cbde3436e2b589e580d5a44d8caa1b9a6ec9003a7cb1d611e0b
@@ -2139,6 +2219,26 @@ medium-overlapping-objects-17,medium,overlapping-objects,Overlapping objects,med
 medium-overlapping-objects-18,medium,overlapping-objects,Overlapping objects,medium/overlapping-objects/medium-overlapping-objects-18.json,943de1fc902a62446eb618c9aa8429614f8709e7935bd31c646cd9b76ec80981
 medium-overlapping-objects-19,medium,overlapping-objects,Overlapping objects,medium/overlapping-objects/medium-overlapping-objects-19.json,964d6f6972faa972b3de03a46f68747da3f9321070f28574ee4ecdd642d89a98
 medium-overlapping-objects-20,medium,overlapping-objects,Overlapping objects,medium/overlapping-objects/medium-overlapping-objects-20.json,1fa343d1303ed91f582fa89f3fc486ad6487fc6ecad49cda54773e9faaaa9aa3
+medium-palindromes-1,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-1.json,3d82bca0aa11e809bc539f79fd0b8796743d1b6da6c0f131e8bb952572f59831
+medium-palindromes-2,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-2.json,62ec29e85eb8ff348cd17273ee7c1b0a7bea3ed55a52988cbca695d65aea7e0b
+medium-palindromes-3,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-3.json,4f0ed7192bb2ed6cd7baed2cb93dcfb2321d295e21e86bb02191a8f816250794
+medium-palindromes-4,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-4.json,7ddcc70e0a78968fa59bcfc8d2ed3754b21773abe119aea2785da18e403003d1
+medium-palindromes-5,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-5.json,ce2ba47c499fa43e68b1ad5e5338f1759180dd4058267ead98849050e255a1f3
+medium-palindromes-6,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-6.json,d029f076b88ee7390828a903250b43662315311e8cb84cc0f7afe872eb6fbd7b
+medium-palindromes-7,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-7.json,c94c638c82e4875c78dd9f34d03082dec7e8ecb9871b0df7fa2ea0cbee991b91
+medium-palindromes-8,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-8.json,3747809d5f31b648f20402c98a54885283a8c214dc3956e6d13c991419e48b4e
+medium-palindromes-9,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-9.json,29eb714a2c0542ba9988d0d30fa6722a19ec43a08430e7d6ac14e454ce2bcff6
+medium-palindromes-10,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-10.json,9b4a1462b289732ed81fb151dd569b3015b3a87abb72ac20663101b2d8da5067
+medium-palindromes-11,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-11.json,356145c3fc3a3db0768c80eb09c769f7d764d61c7583b21bc2f10612b40be7a2
+medium-palindromes-12,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-12.json,59c3449c985dd564b72972a4e575b8b7114f24c089b70a439c416fe32881a9d9
+medium-palindromes-13,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-13.json,93dff0ccd7a534752ecec90a026485ce49b2f83dd445859a47c8469a548d1c5c
+medium-palindromes-14,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-14.json,7fbcec40d9e9ea88eacd37fed7ced8c071fb16a3f54b7df2175b5f08e6a5c06f
+medium-palindromes-15,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-15.json,11c351d71c679f454f9a6e271f9f1094e4c7060ec4ce07d235e7d68356650de9
+medium-palindromes-16,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-16.json,49683d71b2a4dbd87354f69e0f9d0a97e0d1a90bc7205f6f4b855d716d0ea5e8
+medium-palindromes-17,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-17.json,76fdec3944906e51e3c715e503f8ecee7393f4e7298543d7d77394ce0eba1c7a
+medium-palindromes-18,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-18.json,0875142ca4e5b0a4351cc4f21153b4a269300df6c2536a586c43bfa95efc31f7
+medium-palindromes-19,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-19.json,49ca6329353edaa5ab30972625801af9177886637385ae17b31785bc565301c8
+medium-palindromes-20,medium,palindromes,Palindromes,medium/palindromes/medium-palindromes-20.json,6343de160f9c2150819458430d6b79cfbbb1d4b8226a4e1c308fb8bcf391403f
 medium-paper-folding-1,medium,paper-folding,Paper folding,medium/paper-folding/medium-paper-folding-1.json,7a3034df5398f7dcce3ad949e13c4f14d53e803d3cc3fd69c739ed24dd89973d
 medium-paper-folding-2,medium,paper-folding,Paper folding,medium/paper-folding/medium-paper-folding-2.json,65458c900e2ed817f05c19825b1fa9daa5a38c7c3ac39eca1357edcdb8e42d68
 medium-paper-folding-3,medium,paper-folding,Paper folding,medium/paper-folding/medium-paper-folding-3.json,8e18c29247516fdbcc71ba543819fb7033db04c162357b918ba71be9fdcf9dae
@@ -2299,6 +2399,26 @@ medium-rebus-puzzles-17,medium,rebus-puzzles,Rebus puzzles,medium/rebus-puzzles/
 medium-rebus-puzzles-18,medium,rebus-puzzles,Rebus puzzles,medium/rebus-puzzles/medium-rebus-puzzles-18.json,fe2b42913d1f0045f9b37b7f0074e1c68d3a5aef06314ff0d14b47a1b11c10eb
 medium-rebus-puzzles-19,medium,rebus-puzzles,Rebus puzzles,medium/rebus-puzzles/medium-rebus-puzzles-19.json,7b1540d325a33b4248969f40565afd8e95ce6aad725011e60a07dec6c0115435
 medium-rebus-puzzles-20,medium,rebus-puzzles,Rebus puzzles,medium/rebus-puzzles/medium-rebus-puzzles-20.json,9e3b70f7897b6d0120c47c3e5d76892b5d7707f9f8a9d5fbbf0a9517bd8149d8
+medium-repeating-numbers-1,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-1.json,832942e753d5f2b5608b3336485fa344a134752ac0963429081663c6c3984724
+medium-repeating-numbers-2,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-2.json,776b077b779d28a86201f30046a62feff3b8a9ff98827815c2dcedada9fe3468
+medium-repeating-numbers-3,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-3.json,6fb3b76d215ad7af720dcb6763a4996f8ec76cfd0f27e27c5c457444b73d4e18
+medium-repeating-numbers-4,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-4.json,704b8f4a2e50c192a46c26baa02928c2285212552a073805e0176c68bbcc67aa
+medium-repeating-numbers-5,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-5.json,01b3cf95028b4c77312ffeea98739e82ca5cfa8864813024711d8c5ef28c0ab4
+medium-repeating-numbers-6,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-6.json,f64c38350c76234dd2411d4ecc6a5e02c7fd2219467f2fc7a05c54704b59e21a
+medium-repeating-numbers-7,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-7.json,b590f139326985835dfb0ceeffcc49f561b1a3646f87995c129c594d6545a9ab
+medium-repeating-numbers-8,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-8.json,19fbf30bf550684c6c54a734b3c82f2359ab69bd1a97e27c1c5a839a81f56a35
+medium-repeating-numbers-9,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-9.json,758ebe98f6e1c095dd544a9e552c0e0ba2bcae1fb2553b7cf7ca3eda094da2ad
+medium-repeating-numbers-10,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-10.json,520a7706de944547e039f7f335d53d37d6d577d30efb9b900cca0f0506c9a8e0
+medium-repeating-numbers-11,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-11.json,9fa6c2394b819570381b049ddc7c9b1e87562171fa07383e70e20683119a9da8
+medium-repeating-numbers-12,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-12.json,efeb169035c087e7370cacf5535fde053e269b81802db82d3eb595029135bb57
+medium-repeating-numbers-13,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-13.json,9e22a5ea1d6f9b8436117b48dcae117db84df8357463869f630a59ea51ba7ac8
+medium-repeating-numbers-14,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-14.json,7e923316d98eee6347f093bc6139416ec348a6a922c0d43c59af5c0cf911dfbe
+medium-repeating-numbers-15,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-15.json,cd257073f8bbda5823cacfe9883786789b65862321e9ed51c6489a15eab5556d
+medium-repeating-numbers-16,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-16.json,0137194f35e540718a88ce9c86baf8818c1ccfc9de0b27e51d879ebed454dbff
+medium-repeating-numbers-17,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-17.json,c0dd3778673b22da012d15a4c827fe6dca4bb1c780db7f189190efa41827409e
+medium-repeating-numbers-18,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-18.json,ea8904d1cd2f223a40367f9043fb61baada16a378ab6bb5e93f4ae012d808b98
+medium-repeating-numbers-19,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-19.json,eb1747b505a52325dac1c2478ed145aa738fda38fec96e3a7cfcc19f8f0563ab
+medium-repeating-numbers-20,medium,repeating-numbers,Repeating numbers,medium/repeating-numbers/medium-repeating-numbers-20.json,e6833626cb1ade3507bdea5b45543075fb3138003c00390668c4fcc760f7b788
 medium-rotated-objects-1,medium,rotated-objects,Rotated objects,medium/rotated-objects/medium-rotated-objects-1.json,c05ce54cf91ed33c12e5d041286fcc023c7767d4228bd703912b9ab16e516e64
 medium-rotated-objects-2,medium,rotated-objects,Rotated objects,medium/rotated-objects/medium-rotated-objects-2.json,321a7f40b62648fe3f820a37bc8d89f7bd68468a1af674d791d0b1340a138bfb
 medium-rotated-objects-3,medium,rotated-objects,Rotated objects,medium/rotated-objects/medium-rotated-objects-3.json,0d5be52bcee0c9ab473cc99279ec79f071b35b35a4a1c3c672c6dde87b351a77
@@ -2579,26 +2699,26 @@ medium-visual-memory-17,medium,visual-memory,Visual memory,medium/visual-memory/
 medium-visual-memory-18,medium,visual-memory,Visual memory,medium/visual-memory/medium-visual-memory-18.json,024f598ec7cf737ab57013149ce6ec9da113c2cc559a4a3426fa2896d1e45178
 medium-visual-memory-19,medium,visual-memory,Visual memory,medium/visual-memory/medium-visual-memory-19.json,55d539e682547f7ac8b9dabb7d2b675d82b7ad5aca37578fe13275e8ece1a80f
 medium-visual-memory-20,medium,visual-memory,Visual memory,medium/visual-memory/medium-visual-memory-20.json,ea9aeb85e7891a4fc604dd1077bae3e09a23a890280fb3f279ad3dcd897cca66
-medium-water-flow-1,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-1.json,5cf30ff0bea7bde909619e0945e7e3bbe69a9423e35be1b15de05073f91dc8db
-medium-water-flow-2,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-2.json,e2513f8ab819def3b280a7e1cf0c12d8420293437241550813fd8f0892e5ae54
-medium-water-flow-3,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-3.json,ba75ee4fb75d14765d90c155545d53545bd432b1692ee7f8caa7b22ec19d14b1
-medium-water-flow-4,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-4.json,2cbea722526104de55dd3e72f2f6f9822e29ff3b2b997f236337f32e1cc03c20
-medium-water-flow-5,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-5.json,da0dbc6da56fe5363c2eafc36f342fd401c6abc9adcea25a244475b9c8082ff2
-medium-water-flow-6,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-6.json,74bc9abecb1481a6be63d99c6369c6d5945e03fd8cc87193803e9eb4a7e950cb
-medium-water-flow-7,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-7.json,887f8a87a7c7f38e5ef69903690a21a1ca5b92d4c1dabc66575c48aa1fc146a7
-medium-water-flow-8,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-8.json,187969e1a976256a6b2a8af7218997f391f607c2ffc4f55520c503e759050595
-medium-water-flow-9,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-9.json,ff309b4868013f176cc036508fcb1db5eb0661d35028502ed939ce4dff44f67b
-medium-water-flow-10,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-10.json,c7e0d81802e2ddc0b9121fcc2af877f056f0bee618e7cbb7535bd0ff4fe9a527
-medium-water-flow-11,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-11.json,57eb4160c3b7e8b08c3e8f6bbe2b78815bf97938086cd711c3db3cb0d97cbd53
-medium-water-flow-12,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-12.json,4d3f4a533199fdec7ba3d4b8bfb9e6fbfc21fdd3752ed22ec47aa566de8a6f47
-medium-water-flow-13,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-13.json,190dd2fdee9f65c06f2bec35bc16f4e17fae518480db1ae110ed01f13a664fed
-medium-water-flow-14,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-14.json,6e3f97fcdbff14e745a0dd080136078eaa8ec98e99dfb00e04199c09381157e8
-medium-water-flow-15,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-15.json,dea0f7f81a9c7c7a30da366f1c8ef8c388520d0ff73a42db7142ac88a63e4c4e
-medium-water-flow-16,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-16.json,9802b1dccc6879f19af6686b8fa3e3f582a6db9a2cbf2ef58c7803679cec3b82
-medium-water-flow-17,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-17.json,81df54e1ddcb8e5c5f0bc469fd0e9326cfd01b5cd8441479a1ca97ea862a6361
-medium-water-flow-18,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-18.json,c7bccf401d6431c78bedf727f169dadb15140f5de2a5932bf0674e7e8f4e21cc
-medium-water-flow-19,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-19.json,53d8aaa062a6e492c34539908212dcbf726333b130bc3ef29d4d7d35938aa1eb
-medium-water-flow-20,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-20.json,adf1b34ca0a21696b593b6aa80a7a91bf5a6ea0a54584af6cbb5aa62c6273fd0
+medium-water-flow-1,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-1.json,ede0f310c1d56b72c749fa7858f7ff8661346e9300976fa64e93791823d963a1
+medium-water-flow-2,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-2.json,33cde012eba064bca7394e031925ad0d5f7c09f8bc1479dfe0466877f8fe0061
+medium-water-flow-3,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-3.json,c32b0403edece0af6d7ef95513ca914a1c8cbe7ca66b5721ed0a6fea12804285
+medium-water-flow-4,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-4.json,4b059a96f27be870ba3802266ebbb7e84d354178db209d982cf9388cff6a49bd
+medium-water-flow-5,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-5.json,8f396fd29a0569062e333725f761be277a72d0447b981653aacf66fd79d4090a
+medium-water-flow-6,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-6.json,1d27b4c814978a20d5b401b7428b59fdb297ee093b0c25f6fabb26b511db1ced
+medium-water-flow-7,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-7.json,8342dd5552d045fc41862272979f2dc8978714fbeadc9c56ee34e7c2a87ee62e
+medium-water-flow-8,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-8.json,0165323484ba7f4d0646a7c825427e80c6cfcfba166fa3db17fd3e1d3f030d4b
+medium-water-flow-9,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-9.json,ce364902de14696464541b457def4ec414609f2e68aac4db1983b7310f642edc
+medium-water-flow-10,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-10.json,94649b87861f89386f4c9ddd4e45c615d872d2c8c2a77bc934d9b7dbc56ae1e6
+medium-water-flow-11,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-11.json,87c024bbdb46d851bb6ec5a9c552478e28f1fa011ef6527a1e222d686f977f40
+medium-water-flow-12,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-12.json,cfaa82431285daa03562d509e6f6b7f1c9bf36714d5220646f7931e47c457c8d
+medium-water-flow-13,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-13.json,785e3d4d7cc772779b9505bdca7c7f9af0581d103963c413683318afb0c8ea14
+medium-water-flow-14,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-14.json,3b81352df9805da1436853250089540c59b467ed3ccfadd08e751c9c31c071e1
+medium-water-flow-15,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-15.json,87fdc4211a84d3cfc1a45de2af6c6c182bd0afede096553d182bc70ed91b0903
+medium-water-flow-16,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-16.json,54497716703694a225a269f60d1801668b6fb722bce919742734ff2502648950
+medium-water-flow-17,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-17.json,bc697887c984a7cfc40c222591ed184950bf2dcad3e8161aed85e9c71848cae6
+medium-water-flow-18,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-18.json,98a6ad0192e7d4c21acfe4ccadd7f11a5e668c85051d68d178ac815a4091fcab
+medium-water-flow-19,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-19.json,f1968672d8164c3aeb105c30e9648da0da5ea4bceef1613ad4fcce0d69826c23
+medium-water-flow-20,medium,water-flow,Water flow,medium/water-flow/medium-water-flow-20.json,bfcd57797af5bef8361afe6ee5b81fc377c266d1f231dc3b4f9363b2729727e7
 medium-who-owns-what-1,medium,who-owns-what,Who owns what?,medium/who-owns-what/medium-who-owns-what-1.json,890b0cc074d8f7ac05105ada55f89991c5e48518dd916cf3e4fd0a0643895727
 medium-who-owns-what-2,medium,who-owns-what,Who owns what?,medium/who-owns-what/medium-who-owns-what-2.json,405978337ab9c2557efc98f935cbac104005889bad0d8b6a5a8796e4caaa144e
 medium-who-owns-what-3,medium,who-owns-what,Who owns what?,medium/who-owns-what/medium-who-owns-what-3.json,01e61643a600ddfeeee25380402d66321cabda7e57eb3eb6f14f67afcfc5a65c
@@ -2819,6 +2939,26 @@ hard-card-games-17,hard,card-games,Card games,hard/card-games/hard-card-games-17
 hard-card-games-18,hard,card-games,Card games,hard/card-games/hard-card-games-18.json,c5dd7a76bc27863b5d3cccb7388c7abcf12d5e0874dc02d15e0303fb051a0df1
 hard-card-games-19,hard,card-games,Card games,hard/card-games/hard-card-games-19.json,7bab2c2c9558b0608418242898eed95ac581ee0e233c7b17bb85849bda63dc86
 hard-card-games-20,hard,card-games,Card games,hard/card-games/hard-card-games-20.json,a3741237a87778c18c743626845233894fd4637b992d0ccfa0a3becc69aa37e7
+hard-card-games-21,hard,card-games,Card games,hard/card-games/hard-card-games-21.json,e8c2c577b74bf8160be79840111f0fb9a86968c9ba180cdadce648ead8461842
+hard-card-games-22,hard,card-games,Card games,hard/card-games/hard-card-games-22.json,bed2fb018f1c198f16fea9bab3e87b0a5494791abae21c0145452083a41c8780
+hard-card-games-23,hard,card-games,Card games,hard/card-games/hard-card-games-23.json,9bd486ae1073abe7faec6290ad90f92ff82166a8d7e72dfae43aba492c729617
+hard-card-games-24,hard,card-games,Card games,hard/card-games/hard-card-games-24.json,e4ee0651deb7a9329d360209c22ed38dd8b2d4c5cf515d0da60c93a6308ea7fc
+hard-card-games-25,hard,card-games,Card games,hard/card-games/hard-card-games-25.json,5183f670a30fa350a9e26d2f3a67a07e15cabc37a30cfe69c0ac5fe52346e93d
+hard-card-games-26,hard,card-games,Card games,hard/card-games/hard-card-games-26.json,7741befa81d58dae68399aae7499cfb91de807aba4fdb255877f20290203cc10
+hard-card-games-27,hard,card-games,Card games,hard/card-games/hard-card-games-27.json,9a58bdc68112e1bc238b7f6142904b1c4a58795c7b93bfcb7fb285412c8f8d44
+hard-card-games-28,hard,card-games,Card games,hard/card-games/hard-card-games-28.json,60d77c768d4ed1cc112f59c4358e31cbc4f4d2f48a8e36a451f11a22fcb403b2
+hard-card-games-29,hard,card-games,Card games,hard/card-games/hard-card-games-29.json,750a6f5f1ef22550b3e164047cc3f3c49e208c039296d579ee9797f31f075ac6
+hard-card-games-30,hard,card-games,Card games,hard/card-games/hard-card-games-30.json,fe6c7eedd957f59919e539670b3b3eadb59a1ecd97c58a7fc8bf755d056df248
+hard-card-games-31,hard,card-games,Card games,hard/card-games/hard-card-games-31.json,bb121cbba538a6bb5dbf7d8965d903837d5c6782cec0b09f8e9138ca5c9d33ef
+hard-card-games-32,hard,card-games,Card games,hard/card-games/hard-card-games-32.json,da90f3537635d5179f476635dfd8cf5e4677847f2e702cc976da54aefbb50182
+hard-card-games-33,hard,card-games,Card games,hard/card-games/hard-card-games-33.json,2739cc56d4a21d98b79c3a2264a79259c6f037a79c7d7847beeaa80310f822dc
+hard-card-games-34,hard,card-games,Card games,hard/card-games/hard-card-games-34.json,a5c81c827a060bfc80a17dd1f9524a4f0d6f28fd7b36d1db24b38fd2335ac594
+hard-card-games-35,hard,card-games,Card games,hard/card-games/hard-card-games-35.json,b60a02c6f3d23b9e418b8fe3137b5acb4a321824879c085ee5a824a118236a93
+hard-card-games-36,hard,card-games,Card games,hard/card-games/hard-card-games-36.json,06e622a98382310b0f377ebfeba34a6a0cfb88c598afc7cafe4a5806bc7fbee3
+hard-card-games-37,hard,card-games,Card games,hard/card-games/hard-card-games-37.json,66e29da3d10a6d2ca1f3536ddf14ccf7de95f465e70fc019c3f25b3fb19ef847
+hard-card-games-38,hard,card-games,Card games,hard/card-games/hard-card-games-38.json,a27283f33315c27cd1456b1c9be79b39fcb7d2ce79f050897da7ceaf9005ba69
+hard-card-games-39,hard,card-games,Card games,hard/card-games/hard-card-games-39.json,a7097fb5d9c4159c79b13c13568a6d2d16460d6fb34475c016a74b60f5cd6d22
+hard-card-games-40,hard,card-games,Card games,hard/card-games/hard-card-games-40.json,983758d32513952af6808749f444b9fb03479b1334e1317f63e30d59a2c2c031
 hard-change-detection-1,hard,change-detection,Change detection,hard/change-detection/hard-change-detection-1.json,374a830d7b03a82deda237bce2e97dc9847954cb9a11c33da08795433747feab
 hard-change-detection-2,hard,change-detection,Change detection,hard/change-detection/hard-change-detection-2.json,348bc5abedeeffb9b486f14c5f0a3bd1c4eb4e43f7d4277f4ecd88a99111038e
 hard-change-detection-3,hard,change-detection,Change detection,hard/change-detection/hard-change-detection-3.json,9ec66241d7ad29520b534f545a920434e49b6e1d1676eb9cdbc0f7dc90e3ed47
@@ -2979,26 +3119,26 @@ hard-container-capacity-17,hard,container-capacity,Container capacity,hard/conta
 hard-container-capacity-18,hard,container-capacity,Container capacity,hard/container-capacity/hard-container-capacity-18.json,4701895436391610ff86b6d0f18de3c885c0a0aeee8aa0d4b772c4969900673e
 hard-container-capacity-19,hard,container-capacity,Container capacity,hard/container-capacity/hard-container-capacity-19.json,993358829a7007a7bd9f55f390a16240b1239d91963e68a86154c74b95bc2ae4
 hard-container-capacity-20,hard,container-capacity,Container capacity,hard/container-capacity/hard-container-capacity-20.json,6c5fcbf375a88008005e3073ac9570eaefb43c88ad7f46a4681689396cb71b95
-hard-counting-squares-1,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-1.json,a20584b4653c63fc95f01fd436d7b38802312a9ac19eba76133a098f7ee3ba40
-hard-counting-squares-2,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-2.json,67f7704ef5ff8b4356a92e0db21b39913895e5c976518e6e8f0f34fa15f208da
-hard-counting-squares-3,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-3.json,0dd0219eff08a477c2a6b4748cfd33c2af9fa6c99826e1e26138e7ca4cbeffae
-hard-counting-squares-4,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-4.json,3d5044fa8c55ffcbccb01c92c45fa3e46e29d621dc46726ffb209321f14b93f5
-hard-counting-squares-5,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-5.json,65c5722a45fb5ec44618f98e72f06d3ee9bb051f6b70867a895230b519ae5dd6
-hard-counting-squares-6,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-6.json,1f5e77ff18bb9de5842c9d785721137df6ed8220faac3bd89ee617aaabf1e0a8
-hard-counting-squares-7,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-7.json,95a310628e50a24301f34e4c284042506648af8cc142eae1f1f779a4e9e90f53
-hard-counting-squares-8,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-8.json,b9be5f0c29c2f6d7a59282ef40529652e1558356fc5a17963d64fc80f870740b
-hard-counting-squares-9,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-9.json,fccacdb7d1ce9d6ce1845d7ce3445563c25c380204840ca3cc2979e80146f5eb
-hard-counting-squares-10,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-10.json,90801ed119a201fd7fe8c657dd914f82380a550a4517f285e6d7a74d2b2baa46
-hard-counting-squares-11,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-11.json,6905aea490aabb551cda783a021586e9bde496a8d976659fb775a0082f3e1262
-hard-counting-squares-12,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-12.json,d3e92334d4b0dfa157bb6a4dcab63988ac5ade1cd0395aed15a4e1be5c72bd9a
-hard-counting-squares-13,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-13.json,b70918769deb3337f3506362fef51928d84654abf97ffd1916109d44a0175406
-hard-counting-squares-14,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-14.json,09cdf15f1b8bf3634ded3af130826eb50f7b287fb082bade19384e2aae9d0d89
-hard-counting-squares-15,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-15.json,e517a888880e641c7e1a9e5ac058a8278a41570c6108511949f5330135fc0783
-hard-counting-squares-16,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-16.json,b7c91730b6216da2e37f4612278ed29c08584211cb73ed0c3601aa5a220b13f4
-hard-counting-squares-17,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-17.json,400db14be69b70309da7ae33b17679186f84a8fbc4f5378537e2b5cc10da1cc9
-hard-counting-squares-18,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-18.json,e1b1ab8377169604a93a61c2a4dda521c8a8ab390ebf76bb530f4b7551b8ee92
-hard-counting-squares-19,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-19.json,086aea96e058b3cdc1bf945e5a778fab9863d04dcdf1f98f98195c61ffdc5aa2
-hard-counting-squares-20,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-20.json,0240591733346475c1c8640c8fda0e748aaed63e1be06bc14396c9d413dd9b74
+hard-counting-squares-1,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-1.json,4bf1792c8e6a6263cce664f516c9effe74eb0ce15a3af59ece8a0a8fb97d0ae8
+hard-counting-squares-2,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-2.json,243e377fd8db4a9c30e1bfff4a6f95881aa4d9d12096744a79b02ce1813ed135
+hard-counting-squares-3,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-3.json,65e7422b9f3186e6f2dae3267ee24556d2e6575191fd13ad8952730d876fadd3
+hard-counting-squares-4,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-4.json,1f375beb7cd5adca2426c30f607ba20081644796cd9e3b4ef2400c69fa0254e9
+hard-counting-squares-5,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-5.json,4764f15bef8f63f51e358da9a6a78d87cbea84229c9febf360c09b63895869d5
+hard-counting-squares-6,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-6.json,bdb7ff487d2cd5f1f2452a0b9872f0f22ec91370c95814d74e147640a830adfe
+hard-counting-squares-7,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-7.json,5c3d00daf1a2744f7c2c749100c19f9e6edb8b6fc026c09efbc852ee0f5d5174
+hard-counting-squares-8,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-8.json,cb7e3b0cd7ae1bcd0c3e168a9204b8abed1f194a93b7e2f4d632bf704622241c
+hard-counting-squares-9,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-9.json,0b9bc1572d5e8b422dfc4ea1e1e83f4877cd8118d80e126167699c749dd6afc7
+hard-counting-squares-10,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-10.json,5de4d73ea0a1581e1dc31657e335d4d4fdf144da98aeacb6f6e6b3e667107361
+hard-counting-squares-11,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-11.json,5099bc0a27b4013dabd3e425696f5908dd296667868d17b9669ae96f0aa512ae
+hard-counting-squares-12,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-12.json,d2291e9c2eea6f402044f8a3f9c0e005dacec16bc951527d9f848e187752c1d0
+hard-counting-squares-13,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-13.json,e2df910beb218d6a2019292908a3acc33d67d53793b425d704b8092f3c039bb3
+hard-counting-squares-14,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-14.json,b2f6a30870f62417021edee3b359ec7a2e45777989026c7575d05dd255ed58a6
+hard-counting-squares-15,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-15.json,556fb3b290dc7e75fcf950cf88ebb4a23649264d98e8b523e777c9059d4c8db5
+hard-counting-squares-16,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-16.json,9e8579fdd59d96bd5169a61da9de97dd6b8701f181b60b0dc5b39c6b8e2a978a
+hard-counting-squares-17,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-17.json,76b1aeb2150b427db3a7c38940085d54d90d4df49ef646a5a8176835211d4d30
+hard-counting-squares-18,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-18.json,bcf2e637e08360f2e969805fc845650636acbc0b5a6fe01e925f8f3f6286e4ec
+hard-counting-squares-19,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-19.json,8b72210589f0fc89995a94ce4dc4cf6cc9bdbcbc1529ab653ec23f4285098073
+hard-counting-squares-20,hard,counting-squares,Counting squares,hard/counting-squares/hard-counting-squares-20.json,4dcdfb81d0c3fcb52ff36b19844d9acd5ecceee5749f225cd36c9894e491a0ae
 hard-cube-folding-and-unfolding-1,hard,cube-folding-and-unfolding,Cube folding and unfolding,hard/cube-folding-and-unfolding/hard-cube-folding-and-unfolding-1.json,ed7b4c9e049623082b27d895f194b937bc6ea7a111301512b1fc414a76d4fff6
 hard-cube-folding-and-unfolding-2,hard,cube-folding-and-unfolding,Cube folding and unfolding,hard/cube-folding-and-unfolding/hard-cube-folding-and-unfolding-2.json,b024e1c833796b53f4ab7a865099678cad24eae8f6e61497f7d483cd4e75fb69
 hard-cube-folding-and-unfolding-3,hard,cube-folding-and-unfolding,Cube folding and unfolding,hard/cube-folding-and-unfolding/hard-cube-folding-and-unfolding-3.json,0c9ae5a364d621537b2557847d9c88c26ea42c0b042e19d99573a39777cf7772
@@ -3079,26 +3219,26 @@ hard-domino-effect-17,hard,domino-effect,Domino effect,hard/domino-effect/hard-d
 hard-domino-effect-18,hard,domino-effect,Domino effect,hard/domino-effect/hard-domino-effect-18.json,2e8e2822ccf27dc589abfe496e02bfef0442a9a249eba0a31e368e851d3d26f3
 hard-domino-effect-19,hard,domino-effect,Domino effect,hard/domino-effect/hard-domino-effect-19.json,3b357c665103b6c91efe5874ad3cb5e7449c8d48a2a1cfbf713c15db24cf908a
 hard-domino-effect-20,hard,domino-effect,Domino effect,hard/domino-effect/hard-domino-effect-20.json,871eccc53cb0d8506b2e57b7d78a601888798b96451c4e9b1f4a8a4a5beee969
-hard-elimination-puzzles-1,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-1.json,fba41735e051efc3485bb38ddaf19ca81b9d7037f3ff04d245bbdc0c135ca5cf
-hard-elimination-puzzles-2,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-2.json,7b7bcee3f31d4ec28b7d9ff04a089544aafbf1b19928ecf8f6cae9339f2d8bc2
-hard-elimination-puzzles-3,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-3.json,637df9aefd79aee89bae746c9a0e514fdf3fd2548e8300484874e1f9ac307608
-hard-elimination-puzzles-4,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-4.json,5aa0a70109d3dcdfae5ed0b64726f0b4797d1f677a14d63d7f9322fb4bd22990
-hard-elimination-puzzles-5,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-5.json,4bcce59a51d8561961f795f7f50bc40d9c6bc01fa2ed2d9cb8445943156d78ac
-hard-elimination-puzzles-6,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-6.json,1998fe751b6d0e5d2430abe23dbef68407df1b3435e60a92119042196280b149
-hard-elimination-puzzles-7,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-7.json,01d44b863497ed04705bb62a0b12c2bfe01dd86bcc0e35b1a00c8094fbec6745
-hard-elimination-puzzles-8,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-8.json,5e043ce44d8cdd0245d2f144c61f2ff58f1c03cb7791daf33c166172b35de240
-hard-elimination-puzzles-9,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-9.json,080e0647421537343b03cad7b426bb23a3be2ebfb4cb75b48ffd7886d489e947
-hard-elimination-puzzles-10,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-10.json,b6ee882286b88f1d1d54e1a4075012bd0a46d9643e03c660ad7113c288276136
-hard-elimination-puzzles-11,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-11.json,f02bf4b37be8f86984ff20e4dbd8868f2737132c6b37a56e880eaec922c7efbb
-hard-elimination-puzzles-12,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-12.json,3fdd0cb54b4b6e1becc7bdf795e33a8b1ec9b3e928c2606670c9d96baf126b9d
-hard-elimination-puzzles-13,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-13.json,683329761d5c8660375baab238b871718458a1c85644ff41fa0e0b5fc7d1f858
-hard-elimination-puzzles-14,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-14.json,dfeac29cd3f28a7e386970ee7279f6a49822757dc087587e4c50bcf3e956fe0a
-hard-elimination-puzzles-15,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-15.json,40cd30d3139a3cb3fbc5abf18f7ea7f42c2ebec6909af0b2914b511aa4e6364a
-hard-elimination-puzzles-16,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-16.json,0db71c3bbaefc12bccd7827966bf69f489220a1717a41baace1c045042b57779
-hard-elimination-puzzles-17,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-17.json,a8d63b351993f0899893d614eae15e6cbd09485be03792c7c4fb094ade32b396
-hard-elimination-puzzles-18,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-18.json,d8004c0f678f2c73c45d4912259c8f0145198cfb2e1138a2f78e16380dccf116
-hard-elimination-puzzles-19,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-19.json,6b02add7e4148ee21b90b7c7d933044c7c7aaf3470eb04c62d09ced15a597ef2
-hard-elimination-puzzles-20,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-20.json,c8d7561b27eb014de21f2a5636f4f03b05e17e57386cf3f25085dd454ea8dec0
+hard-elimination-puzzles-1,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-1.json,3a27b44dfee5181195a6bf660114d5237a308934905036802acc93095873c698
+hard-elimination-puzzles-2,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-2.json,a7927abeb685702db97623308dc8aea28e73d592f83050d38edc9e22aaede391
+hard-elimination-puzzles-3,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-3.json,5d77feb9e332ebb9bb21936539524fbe2acdd584fd30b63d20f924ac28b8ccc0
+hard-elimination-puzzles-4,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-4.json,f7c674627b9e4624434c7c9df9665ee57667654a593c587fe32407a038e78ca7
+hard-elimination-puzzles-5,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-5.json,dd20e6bc45060a4b0f8e64c54847c82ae13516c859089e4e110a02ef5c6dafc3
+hard-elimination-puzzles-6,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-6.json,3702c52f4dc5712f085f0d7b567a05cded4217479a40d25c128e01eb140866d0
+hard-elimination-puzzles-7,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-7.json,b8a63c44db2afe12da1619ba9e2c69eb761ba84ba1572acca2d0f832ca31ee2c
+hard-elimination-puzzles-8,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-8.json,60a908f55e95db3ddf681500fb2e5b80c602978ab24b0913be6edc45a11d0b3d
+hard-elimination-puzzles-9,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-9.json,48b667dca5815cfec6508146680003a5a51f6da502dce63da1c4cd434031c779
+hard-elimination-puzzles-10,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-10.json,80544650123bdbc6ba84486a53d663317cf53dfac213cc5efa3abb4d79d24c59
+hard-elimination-puzzles-11,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-11.json,70a5606ae47a9c8f83c7803502a06de64a77524955a8c924ba8d6724f97e1027
+hard-elimination-puzzles-12,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-12.json,ac47bdcb36a0ffbc9a1f720a0a9d173d5ec5ff6fe62780a0c8cd31196ec3ef59
+hard-elimination-puzzles-13,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-13.json,71c8e34065c1596c6ffdf36e9eba41306bec8e6ff9c2347a0f5596ae693c3405
+hard-elimination-puzzles-14,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-14.json,298bc69d0fcca8653c32b094307d1c465ecee2eed4e051f1eed25c61b0ef1fc4
+hard-elimination-puzzles-15,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-15.json,c825b3c661f62abea9e3d47734266c55da7a7582cbd9877994039d49e8375537
+hard-elimination-puzzles-16,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-16.json,ad3e03811ace6152268e975f0037546536cf4dd7b918176dd0201e99456f45d7
+hard-elimination-puzzles-17,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-17.json,427d7c318fd328b26f5ff05a8d03beebfaeef6d1c7b60bb0608886fd8276891b
+hard-elimination-puzzles-18,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-18.json,d9c77fdb84308e10b707b6c5547b26ff7c9dad82bdacc3a631268c4ccc4e47c2
+hard-elimination-puzzles-19,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-19.json,9bea2970751ed65b8a03a722d193add7799085642edeb5b602f5d2b52eee8459
+hard-elimination-puzzles-20,hard,elimination-puzzles,Elimination puzzles,hard/elimination-puzzles/hard-elimination-puzzles-20.json,95f96cd0aeea868dda7ce6d5726edb3a4d43244f39e06a215269871fed31d08f
 hard-emoji-puzzles-1,hard,emoji-puzzles,Emoji puzzles,hard/emoji-puzzles/hard-emoji-puzzles-1.json,bb7bad955f97ca101ab1d32c04d71b8fd0199f1fdaaf0e57e5678293043090fb
 hard-emoji-puzzles-2,hard,emoji-puzzles,Emoji puzzles,hard/emoji-puzzles/hard-emoji-puzzles-2.json,0ecfee517a037239510e7b190618c6548e3d43ec788f5434f2f5896ed1152c6c
 hard-emoji-puzzles-3,hard,emoji-puzzles,Emoji puzzles,hard/emoji-puzzles/hard-emoji-puzzles-3.json,6bd8e2559963160cf7a8f0c9b7f5c617dfe740d7b785e98e23e231ebc16f446d
@@ -3259,26 +3399,26 @@ hard-item-frequency-17,hard,item-frequency,Item frequency,hard/item-frequency/ha
 hard-item-frequency-18,hard,item-frequency,Item frequency,hard/item-frequency/hard-item-frequency-18.json,bcf0a764e037cb6af984214e29e9c7a948f998445afeea2da435f5cec74a5b21
 hard-item-frequency-19,hard,item-frequency,Item frequency,hard/item-frequency/hard-item-frequency-19.json,4d7a285a7029fd31e3175c19017ea706f40efdd3eb1f454430d74133ff32a272
 hard-item-frequency-20,hard,item-frequency,Item frequency,hard/item-frequency/hard-item-frequency-20.json,299f95aeeb13a0b6e42d189d7585ccd276f9a3d4e8b10c06576b5af8aab99580
-hard-matchsticks-1,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-1.json,5a15bb4f8fc3c9153e76e466be8eb5d01d6d57b9abeb20bd742f8b96a772d58c
-hard-matchsticks-2,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-2.json,c2e9c08d608f841749698f9b03fa24a88dcff28b18edf0e3e0dfd4168fa10240
-hard-matchsticks-3,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-3.json,aa2c3d392e170a66a7f93d3d7e530ddc9edd0aa347b75d9f8748a65f06a6ec1b
-hard-matchsticks-4,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-4.json,e1d6a87cc707107172d3cb799b367cf058204c41e04576d9b425552ecce03e75
-hard-matchsticks-5,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-5.json,9dd342a3ac6c68d083c36b5112c675ab1f8ed4a377dd8a5acd47b0be4bb4d93a
-hard-matchsticks-6,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-6.json,b1d11a6bee292f1f0f5f31e0d4c0212ffb1105baebe5dfd6bb7220fbc3047b2e
-hard-matchsticks-7,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-7.json,e00fb7392fb47d27bdb7226764547e2709c0a4c5c8f00fc90b529cefcaf735c7
-hard-matchsticks-8,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-8.json,be717ebf6337c693a8eec9bca8890447d267da8abfc24506df77c1dee6d2c02c
-hard-matchsticks-9,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-9.json,6065d7bac83d847f7ffb27b423ae941990a3cfe048c592a79cedbaae44cd9a1c
-hard-matchsticks-10,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-10.json,cba937d6944181f5d7f6108d3c370585ec637b5e8e8c10434ae597c15ea914b5
-hard-matchsticks-11,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-11.json,6b2167b6eaeed7b39a574b2d2acbd3fb907cacb8e7cffb63e22280c1b6859b74
-hard-matchsticks-12,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-12.json,28e681d4e441c3da099671ce26402b8bc1cf2f48c995114300a865c45d46fa39
-hard-matchsticks-13,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-13.json,457b683ccbe56f744784dd2154fe09d47b7ed8dab96994451aad4c22faf3ba76
-hard-matchsticks-14,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-14.json,ad343a0f85551c0e83a5a890d2ffff3f2c6462b64094f01dd7024861189a8417
-hard-matchsticks-15,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-15.json,bf67a39700a33135be7340f70759c956fe5dfaf9e4c316d0cbaeaecb339171fc
-hard-matchsticks-16,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-16.json,f988747e0824f90e7a36bf3584a6890ff9c2aa8109eaf79d9e419df010d0dd2e
-hard-matchsticks-17,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-17.json,96df7c23f937586af284fa5549a2b973379b869b6c35fb57620497bdaa702397
-hard-matchsticks-18,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-18.json,04434c7a521b825926eb761db1dcd290ef4dcbfd9fddf5fa6d86d76ae79b8948
-hard-matchsticks-19,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-19.json,95be15fc389aff8388b98785d50cb24ef69a6d50e7f3cd43c0bae13707da3b4f
-hard-matchsticks-20,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-20.json,459a8057326635b1e91c4ed8f78526e8d92961cf5ecbef4ad306420c25f661a3
+hard-matchsticks-1,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-1.json,f62402840a28dc165787d02ad2b2cf07c9b1e0ab5fdcac17e6aad1674f985fcf
+hard-matchsticks-2,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-2.json,39c704171fa507c0c5549d5181c221b2903abb99d4e77af8896c5d6f8fbad73d
+hard-matchsticks-3,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-3.json,128ff60c5822465f76f359ed3ceca1e70f9eff717030355b42680b8ba939308e
+hard-matchsticks-4,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-4.json,db28d00d026edc3ff5a1266ae254fa82bcbefea37b8e4e347f3d6411569f3bea
+hard-matchsticks-5,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-5.json,41dc13e6ee8509405208075f31b7ac4de54ae39d8372883bc04b46affc504445
+hard-matchsticks-6,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-6.json,984d63c9a8e0030c837c6aea281603507898455e6256d495eed3ee3cef54c949
+hard-matchsticks-7,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-7.json,50a148cf5c038ac0cea72bd904d3a62da175c65f4950cc9abdf7a6cc8c477793
+hard-matchsticks-8,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-8.json,91be0932087aec6186142ecf17c31aa85fc9e056d437e526ce458f9919a9b51e
+hard-matchsticks-9,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-9.json,e73cb16160cecca7288206d87016aaa76fb4d2db9792e807d920778fb5eb6b71
+hard-matchsticks-10,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-10.json,739d4cccf2a7ce9ece458abf45c5d05a3942dbbd0893eaa489cecdd3b1c43b51
+hard-matchsticks-11,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-11.json,f9d3a85db8acfc6131da97c76d8c00aec26e18369a0e8c52afe9af15449e88ed
+hard-matchsticks-12,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-12.json,3fcfabd3bbcf652fab2dad24562a0244a92e5ac40a8c3c5b724c61814f0875a4
+hard-matchsticks-13,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-13.json,07beb830b14b08153fbd4af674bbd326d5b3c9fd3159aa9c916b223b3ec78fdd
+hard-matchsticks-14,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-14.json,4f36b5e52efa9ce9fbbfe2872a82e6490894eaf98f70947b9b6ea3dd4aa632f7
+hard-matchsticks-15,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-15.json,3edd361b97e2b544a4711f9da17c18cf5e1901aad857d91d640f4cfc80afec6e
+hard-matchsticks-16,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-16.json,6395e44a2f3699053b18bc9eb68214ce4982ebd8d41464ce6d6328add24c329e
+hard-matchsticks-17,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-17.json,86b4b5af592e7f4fe23f0811a35f3cf0c1843a32f88344b8a95352ca5dc5b3c0
+hard-matchsticks-18,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-18.json,5390d789387aebbd4919f0c9e126a123da001877452ae4808c66de094843549a
+hard-matchsticks-19,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-19.json,b97c111f1ee713e5f7d656b528465cdcdef0b0557c07a252a3a84d87803c31b2
+hard-matchsticks-20,hard,matchsticks,Matchsticks,hard/matchsticks/hard-matchsticks-20.json,dd9875995e853dc4764e1bc40a910bdd247705e6acfbe111b221c6b6e0c1e2f0
 hard-mini-sudoku-1,hard,mini-sudoku,Mini Sudoku,hard/mini-sudoku/hard-mini-sudoku-1.json,02153e07705be687e8b3b9bc37c846eb075b644384643ebb8dd7f8b02cb58b5e
 hard-mini-sudoku-2,hard,mini-sudoku,Mini Sudoku,hard/mini-sudoku/hard-mini-sudoku-2.json,090c0b07017420095ad580bcac7cacce7c26c0670bd64bcef1d454713e9e5aae
 hard-mini-sudoku-3,hard,mini-sudoku,Mini Sudoku,hard/mini-sudoku/hard-mini-sudoku-3.json,95303800ce994c2aa06bcf88fbb99fbbe79647ffa2b60c0875cf15812d906d3d
@@ -3479,6 +3619,26 @@ hard-overlapping-objects-17,hard,overlapping-objects,Overlapping objects,hard/ov
 hard-overlapping-objects-18,hard,overlapping-objects,Overlapping objects,hard/overlapping-objects/hard-overlapping-objects-18.json,f147e411a43b5089eb9385197d4e466e5a54637576c9d2c8dd2eeb7650ab4014
 hard-overlapping-objects-19,hard,overlapping-objects,Overlapping objects,hard/overlapping-objects/hard-overlapping-objects-19.json,1a6cb42c1b17090bffd082a74a11e9160c73de8abc4af75b48083a03d9ac5c4e
 hard-overlapping-objects-20,hard,overlapping-objects,Overlapping objects,hard/overlapping-objects/hard-overlapping-objects-20.json,bd47bda990451b123d343b5fbc7e0c08d59f1952bf72a53d670744d439d69463
+hard-palindromes-1,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-1.json,36ac4684dc8323ced373c9b0b074039b7e1423003efdc5e3d36e134d1ddaf74b
+hard-palindromes-2,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-2.json,f227e57c12d74406e48b91a66547e9d77d0f3a15f60ff86be4525c44b6dfd9f0
+hard-palindromes-3,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-3.json,c48543b55d84b62bbbeb3e167de27b6e8b055356895d0fee32d207e06145418d
+hard-palindromes-4,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-4.json,28c8fd970f4cabcc6c0b33241b5604daeb0a5ec7227d3c8fd90a0702bbee1e71
+hard-palindromes-5,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-5.json,8bb7178f097f3bcc0b85e43e62e8e74e5abc6e3f116331c1baaa5feab0389f01
+hard-palindromes-6,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-6.json,cc077d33e7bd6ddfd3a8a55c53918679710f2bdc20eafee44534ce89e9eea39c
+hard-palindromes-7,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-7.json,8910e7187bc3418fc943a58558609efa36f036eedb9ecb0407401a4f404aeb6b
+hard-palindromes-8,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-8.json,69a5d92e4b11266f9b8c8b4af95910118b344cd88526007e9df5fd44d326b0db
+hard-palindromes-9,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-9.json,aa8ca052151050f8cc5e3b3a00517264f015b0f0001ae9754032568dd328926c
+hard-palindromes-10,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-10.json,3de5a38631824ef8d58d1b8107c6a39464c9323d2c64894c7e58f6d88811b367
+hard-palindromes-11,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-11.json,b30915d2a3a6cfbcd92a30bec729cbcbcfec64289066b10449b0e1393dcd9df1
+hard-palindromes-12,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-12.json,89d11a7b05cd87d85826c1ba0c6a3ab61568bedb5a0a297c90a473fc5023fa20
+hard-palindromes-13,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-13.json,e151d233fb8d94096bfadae62feeb00b0521013351862ed46fe527842031677f
+hard-palindromes-14,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-14.json,51f88c87f536ec0829e64d91c5cd779b03cd7d79b6988bf84b2023efd4266d5d
+hard-palindromes-15,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-15.json,5036b153a8b2fdd3aa726c19d25e9dfceb4b1df606c5616ad507ac026e3caf3b
+hard-palindromes-16,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-16.json,588506b91ac19b98130f3817592b9d2ea3850a70b0501b674f93798145850bd1
+hard-palindromes-17,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-17.json,4272ea12d104689cc368b1d508d43a4b65103eeeea494a6625700d3d14e5d438
+hard-palindromes-18,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-18.json,63af597529804cdc77a9a7bc6f75cfe0f70d0f08c66f1195b259f8a4b406302e
+hard-palindromes-19,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-19.json,883984b74b6a69735f1607e4b5ccb33cfb382320525d075548278cd3f3be1c78
+hard-palindromes-20,hard,palindromes,Palindromes,hard/palindromes/hard-palindromes-20.json,3e3c12193be3909e7f05fb397b3e54d10c4d6c4216262687f45bc15de39874c7
 hard-paper-folding-1,hard,paper-folding,Paper folding,hard/paper-folding/hard-paper-folding-1.json,1452c443e65e3e07503c7e9a4a0763018ad4316e017e2ec376281ef83d17a878
 hard-paper-folding-2,hard,paper-folding,Paper folding,hard/paper-folding/hard-paper-folding-2.json,91c2c8d1327f8b2b3cc5d29c2cbd0169c7ca8b3fe08af6c0c13a2e7ce822d672
 hard-paper-folding-3,hard,paper-folding,Paper folding,hard/paper-folding/hard-paper-folding-3.json,432bab3f2624f9058f0a534e438ae08ed975886ea8246cdfbfd083742c62a7e4
@@ -3639,6 +3799,26 @@ hard-rebus-puzzles-17,hard,rebus-puzzles,Rebus puzzles,hard/rebus-puzzles/hard-r
 hard-rebus-puzzles-18,hard,rebus-puzzles,Rebus puzzles,hard/rebus-puzzles/hard-rebus-puzzles-18.json,db7ad3b709babca33451cbebb3458617e856f5934647ac3cfc214c1923b49d73
 hard-rebus-puzzles-19,hard,rebus-puzzles,Rebus puzzles,hard/rebus-puzzles/hard-rebus-puzzles-19.json,f1c225878a2a73b4f34edfed861a7018b4bc853167f5052ddb48d1ed0b999e2f
 hard-rebus-puzzles-20,hard,rebus-puzzles,Rebus puzzles,hard/rebus-puzzles/hard-rebus-puzzles-20.json,9c670c456d753b88b79e48275acdb851899702054c33d20a475258da0a5c7ea3
+hard-repeating-numbers-1,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-1.json,04c504f341f9f1c48dd7be838036ef8878d11759a7ede1031324db0e6b9028e9
+hard-repeating-numbers-2,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-2.json,57b04eccfa86b902c69aba41decc8ebf1ac0cda6bde27d58d7301dcefb9d5ed9
+hard-repeating-numbers-3,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-3.json,26f4d91f6da652a517709bbe72c929777347d22458273d669513b59e91f5a82c
+hard-repeating-numbers-4,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-4.json,92a1190503a3e0bdc7a13c6d009c822a34ccdc76523d42eb072067ee04a29d36
+hard-repeating-numbers-5,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-5.json,54354a9faab385f7c07cf85a465d7ca82cd9bb8bd016ff1ac489c46e14e6a719
+hard-repeating-numbers-6,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-6.json,e3182e9d38e9decef6730fdacbb6f1d9199c7dfb8ec5ff799217c7f785574164
+hard-repeating-numbers-7,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-7.json,af8817d77e400986d909f14f21ea140f8b1fd3655c36aaf340abc4dbe2dc6f90
+hard-repeating-numbers-8,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-8.json,3edc90639786fe08d33712e44658636636d814e31020d2a58a8aa1a183775a08
+hard-repeating-numbers-9,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-9.json,662f0c3b3d6f288b0e5e9e747fe11f9e1582ae3bc39ecbd4254ec5ff57ad3f0c
+hard-repeating-numbers-10,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-10.json,ce4f8e785ff7f8cf3e71e6bd5e3bdb8cf2da2f2dc465ac1e8c79b84a23857017
+hard-repeating-numbers-11,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-11.json,1df8b64cd8f169522a35a4b94d69d0386f9dd0a2d9f3485595fb254daefb6d32
+hard-repeating-numbers-12,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-12.json,8c5cae1c503c37ea03b18975e1f0a3a0a527371375aac964d58a5ff2ee25698b
+hard-repeating-numbers-13,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-13.json,7a646283281482a42405aee08c23faae939cd231a5a05b8bd07a53f65c8dc1ff
+hard-repeating-numbers-14,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-14.json,206cb65a355284ea87e2e45714599c772d71d44f2c0e14f59fbf3dcfa93e4c1d
+hard-repeating-numbers-15,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-15.json,053c8fb5a7c52ed487870b97483dbbbe90234f5beb4e206245cceaca0a37e7d1
+hard-repeating-numbers-16,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-16.json,17322776d13fbc44f8d1de489fd98e1f05a6c57c0fa3b9a7a8f7959bdc68243d
+hard-repeating-numbers-17,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-17.json,92a886088dd9f647cbd76dfb797ca08c0c4d36c2f36e150be533c8ee284d21f7
+hard-repeating-numbers-18,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-18.json,b867d5905d6c7a1987f82467da869bb7d7fa9dc60c8c8611c735fb49d7ad663c
+hard-repeating-numbers-19,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-19.json,25d09cb2751429f91b9a5236a9128421a8ac574f3d23a7f039f626c8552b3042
+hard-repeating-numbers-20,hard,repeating-numbers,Repeating numbers,hard/repeating-numbers/hard-repeating-numbers-20.json,a12eba7ce5da15d381de6b6a32f83ad11e99ddd3edd12ad91ab121610bc6bcd2
 hard-rotated-objects-1,hard,rotated-objects,Rotated objects,hard/rotated-objects/hard-rotated-objects-1.json,608472bc8d39ea40730c1f0393957dccdf2ff68d5be88afcff56e961c1358261
 hard-rotated-objects-2,hard,rotated-objects,Rotated objects,hard/rotated-objects/hard-rotated-objects-2.json,12cb510c604fa83e035a1bc14b63baf327ecf05306f290b8667ad603ab62f55a
 hard-rotated-objects-3,hard,rotated-objects,Rotated objects,hard/rotated-objects/hard-rotated-objects-3.json,03984a821384fbf2dfdf48bdee39cf7a27eaa86ce8ff30f35733a0f3f4add29a
@@ -3919,26 +4099,26 @@ hard-visual-memory-17,hard,visual-memory,Visual memory,hard/visual-memory/hard-v
 hard-visual-memory-18,hard,visual-memory,Visual memory,hard/visual-memory/hard-visual-memory-18.json,9a09ed1d7aaf4f5497c919f0fe003833527c33b41ca2068dce7fedfc9eaec2ea
 hard-visual-memory-19,hard,visual-memory,Visual memory,hard/visual-memory/hard-visual-memory-19.json,8ed6c4793f428b46c7a9335d1b4da1c25b26ad791e5201925a61cb7d69361d51
 hard-visual-memory-20,hard,visual-memory,Visual memory,hard/visual-memory/hard-visual-memory-20.json,acaa660895f04ad0717d16b71116abe149315ea900cd9ec6c60be0745734f6c5
-hard-water-flow-1,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-1.json,de526112c800e424a0821705ef2ed8ce28e85712f89c114c41b9c98da84e9754
-hard-water-flow-2,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-2.json,2924c177ba37ac53a47bbb3935c6b18e1d476a724ca16a63f2edba6d66e3713e
-hard-water-flow-3,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-3.json,91407168628d0a7610aab1c224a726376fc429acfe06f8a3f457b12fbede1e76
-hard-water-flow-4,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-4.json,9809823e5467cbc6d5a44f157cc58b455e84be0ffb77de5e0ce1beee5455e05c
-hard-water-flow-5,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-5.json,ef44448da1b260cd79244492ab54f4e9a06096994d3ac9e4f8530aeb08055856
-hard-water-flow-6,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-6.json,819a9eee530025209f3e1ee8e31464ae79500e8bc424a912051dc9878c3fc99b
-hard-water-flow-7,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-7.json,63c84db3fc9c793568695f27666a70050def7486cec08eb0e2a58372e7df4a7a
-hard-water-flow-8,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-8.json,a7d0e739a3671957a5fd9380dfeca0bc75c1d0a2feaebbfd6f180d9b6e638851
-hard-water-flow-9,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-9.json,3f174e87ea8133c8f0af0b53f267773dab527682706b77a8de8a41172e77adbf
-hard-water-flow-10,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-10.json,50478198995a19e9a2484a29a9f2798c99fd04f171c58b24dc998f15405bfe75
-hard-water-flow-11,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-11.json,9c8d511b3d8082259ab2f8279805164699bf07d85319f2bcb8357ef739d50888
-hard-water-flow-12,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-12.json,5d32cbee29402e6929f14331b5ce7c19d3a4478d53853b3bbf16bbd6e417dca5
-hard-water-flow-13,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-13.json,8cb9cbef38dbf7b0c43377c14541f0af0c755587f1cd62df731dd10eac50db0f
-hard-water-flow-14,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-14.json,5a046c447c3745aa46fb49ce2ff1bd645361b8c3a2dcc10cb85ad09e2e48b985
-hard-water-flow-15,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-15.json,e09c8b669f7fd1d889e3f73559919887c7ecffc9257d09e4370d328a88d94814
-hard-water-flow-16,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-16.json,50ca502cdd47cdaaa7b7cf6993dd27be0255e4609e9a20920014d8b6a796ca52
-hard-water-flow-17,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-17.json,89e6b7d9984adc113fef7162b0314e067f18b1ba955767d0c98650526d686338
-hard-water-flow-18,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-18.json,1754031c563a2154c1bdf85cc632dc0cb7422c9b9438c9d8ef3bfffbefe1d6ce
-hard-water-flow-19,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-19.json,4540389eae983b6622cfdee9e8672e85cd2b2e6d3382e6a4a4ef241f9eaa5a85
-hard-water-flow-20,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-20.json,fdb1b6c673a6351f1e958ad1617871b8065708553dac79dba22f85769e15bde9
+hard-water-flow-1,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-1.json,3ce4c364762b12cc4a71f9808f293437310c509852597ca384eaf91b1dbb0023
+hard-water-flow-2,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-2.json,b69166b17085814013a21ac91ac534b7bd5740ab6e21427c68508efb66e9127a
+hard-water-flow-3,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-3.json,5397bca9a6d224aced433044db972771dc3d4f0a4fa22da572fd44be4ebd7998
+hard-water-flow-4,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-4.json,bfea6463d37d4a0f7eeba853f68b804469df4c8f1f84d4af6aee2f785af3a664
+hard-water-flow-5,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-5.json,49369d700079d49cea1ca577a5ac4de53a9a1de770bdce6a341843f4f67594e3
+hard-water-flow-6,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-6.json,5dcf161f81986c904ee62f9258b877ad9a7c18990bf0345f7852b6e6782f1669
+hard-water-flow-7,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-7.json,b513784ec1300dbab8ae026da2207097d664ce241f2628c1cc94cc7ee3fdcc2d
+hard-water-flow-8,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-8.json,e655d81d4aeefbe59c5fef7a0c6fdce18fde2ad24c2fbe5b09cd85bcd6940449
+hard-water-flow-9,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-9.json,fa64b0c54fa7d106d6c2f3f1e4fdc8ce919cf5903e2255d8608070cbc3c15d72
+hard-water-flow-10,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-10.json,d1a7d25c1fdab01571a0cb6f8b915a73308e8ad5f71bff73b14c452e5586d49c
+hard-water-flow-11,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-11.json,48b51e9029813e7e19facb4c6778869f4b7685283b76dbbf3d7e8768dd00b925
+hard-water-flow-12,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-12.json,225f698a679a184b0498c38f773976603e16a41b4dd5b5100ec6d551ccafae6b
+hard-water-flow-13,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-13.json,f0e9468018b47450b55e222cdf8a3c82f26aa288dcc88818ced11ba5fbbc7161
+hard-water-flow-14,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-14.json,2338a411010cd32c1b151556387fefd78c2713164631b30554b85b7e333c9399
+hard-water-flow-15,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-15.json,5ba4b4caebb09c090f192acbfe9e4dd516e0ecd7e404d19cc6a2672ce5d62083
+hard-water-flow-16,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-16.json,9f43262513a9c03b351dca0b54d9fe786fcd01e29e991a02cdc0831bfbdbb902
+hard-water-flow-17,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-17.json,4fa6b4e5acb82a796bc4fb6c642f7885aeece4e99d58b4e3b6e400ea7a645d66
+hard-water-flow-18,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-18.json,7457578ffb43eaa17194f14a985915c0fee5c9d76afe6d27f35c5cc619a92a97
+hard-water-flow-19,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-19.json,49f1213207513eb55ee238e1fcc088b208e74b0fada40695ee4e3468009068f9
+hard-water-flow-20,hard,water-flow,Water flow,hard/water-flow/hard-water-flow-20.json,bdeb349ab35c74a383f222d0ac5d01ef4950a215dd10881b2232c8e7fd8745a9
 hard-who-owns-what-1,hard,who-owns-what,Who owns what?,hard/who-owns-what/hard-who-owns-what-1.json,46d227eba43fcd9ac154ea080c3737ddc7a3757459bfefc6b01947efbd42a772
 hard-who-owns-what-2,hard,who-owns-what,Who owns what?,hard/who-owns-what/hard-who-owns-what-2.json,e3d985ef71ac7c6a863b2bca1171436b17237415a14f501cb48d69090367c3b0
 hard-who-owns-what-3,hard,who-owns-what,Who owns what?,hard/who-owns-what/hard-who-owns-what-3.json,9cf0cf70d9962dc3f3a506a55fd731e122839fc82f65585f14e2f4ff9553c8fb

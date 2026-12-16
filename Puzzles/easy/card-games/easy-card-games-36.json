@@ -1,0 +1,28 @@
+{
+  "id": "easy-card-games-36",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which card completes all four suits of this rank?",
+  "answer": "10♦",
+  "pattern": [
+    "Missing card",
+    [
+      10,
+      "♦"
+    ]
+  ],
+  "visual": [
+    "10♥",
+    "10♠",
+    "10♣"
+  ],
+  "options": [
+    "10♥",
+    "10♦",
+    "10♣",
+    "10♠"
+  ],
+  "subtype": "Missing card"
+}

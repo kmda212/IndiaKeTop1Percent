@@ -25,6 +25,37 @@
   #scene svg { width:min(100%,300px); display:block; margin:auto; max-height:210px }
   #scene span { display:inline-block; margin:6px 12px }
   #scene.dice { font-size:42px }
+  #scene.matches { background:#172643; color:white; padding:16px 6px; font:500 15px system-ui; container-type:inline-size }
+  .match-board { display:flex; justify-content:center; gap:.12em; margin:0 0 12px; font-size:min(128px,calc(88cqw / var(--digits))) }
+  .match-digit { position:relative; width:1em; height:1.7em }
+  .stick { position:absolute; width:.66em; height:.32em; padding:0; border:none; background:transparent; transform:translate(-50%,-50%); font-size:inherit }
+  .stick.vertical { transform:translate(-50%,-50%) rotate(90deg) }
+  .stick::before { content:""; display:block; height:.09em; border-radius:.04em; background:linear-gradient(#ffdf9d,#d59551); box-shadow:0 3px 4px #0006 }
+  .stick:not(.empty)::after { content:""; position:absolute; right:0; top:.09em; width:.17em; height:.14em; border-radius:50%; background:radial-gradient(at 40% 30%,#ff9e78,#e14135 65%) }
+  .stick.empty::before { background:none; box-shadow:none; outline:2px dashed #98aac7 }
+  .stick.highlight::before { background:#78ffce; box-shadow:0 0 12px #78ffce }
+  .stick.removed::before { outline-color:#ff977e }
+  .stick:disabled { opacity:1 }
+  .stick:enabled:hover,.stick:focus-visible { outline:2px solid white }
+  .sudoku { border-collapse:collapse; margin:auto; border:3px solid #172643; background:white }
+  .sudoku td { width:clamp(40px,13vw,58px); height:clamp(40px,13vw,58px); padding:0; border:1px solid #8290ac; font-size:26px }
+  .sudoku tr:nth-child(2) td { border-bottom:3px solid #172643 }
+  .sudoku td:nth-child(2) { border-right:3px solid #172643 }
+  .sudoku .missing { background:#ffdf76 }
+  .sudoku .solved { background:#d6f9e7; color:#10593f }
+  #scene.stalls { padding:0; border-radius:10px }
+  .stalls table { width:100%; border-collapse:collapse; font:500 clamp(13px,3vw,17px)/1.4 system-ui; white-space:normal }
+  .stalls th,.stalls td { padding:10px 4px }
+  .stalls thead { background:#172643; color:white }
+  .stalls tbody tr:nth-child(even) { background:#e1ebff }
+  #scene.emoji { font-size:clamp(36px,7vw,56px); line-height:1.4; word-break:keep-all }
+  #scene.windows { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:20px }
+  .windows figure { margin:0; max-width:100%; font:600 14px system-ui }
+  .windows figcaption { margin-top:6px }
+  .panes { display:grid; border:2px solid #172643; background:#172643 }
+  .panes div { aspect-ratio:1; border:1px solid #172643; background:#c5e7ff }
+  .red-suit { color:#bc1838 }
+  [aria-pressed=true] .red-suit { color:#ffdfdf }
   #choices { display:grid; gap:8px; margin-bottom:12px }
   #scene.views { display:flex; justify-content:space-evenly; padding:8px; gap:6px; font:600 15px system-ui }
   #scene.views figure { width:30%; max-width:120px; margin:0 }
@@ -32,7 +63,14 @@
   #choices.models { grid-template-columns:repeat(4,minmax(0,1fr)) }
   .models button { padding:6px }
   .models svg { display:block; width:100%; height:145px }
-  .models .solution { background:#d6f9e7; border:2px solid #108157; color:#10593f }
+  #choices.tanks { grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr)) }
+  .tanks button { padding:8px 2px; font-size:15px; text-align:center }
+  .tanks svg { display:block; width:min(100%,160px); margin:6px auto; background:#eef8ff; border-radius:10px }
+  .tanks .water { transform-box:fill-box; transform-origin:bottom; transform:scaleY(0) }
+  .tanks.revealed .water { transform:scaleY(1); animation:fillTank var(--duration) linear }
+  @keyframes fillTank { from { transform:scaleY(0) } }
+  @media(prefers-reduced-motion:reduce) { .tanks.revealed .water { animation:none } }
+  .models .solution, .tanks .solution { background:#d6f9e7; border:2px solid #108157; color:#10593f }
   #rotate { margin-bottom:10px; font-size:14px; padding:6px 10px }
   @media(max-width:640px) { #choices.models { grid-template-columns:repeat(2,minmax(0,1fr)) } .models svg { height:120px } }
   #choices:empty,#feedback:empty { display:none }
@@ -139,12 +177,194 @@
     el("rotate").onclick = () => drawModels(!reverse);
   }
 
+  function colourCards(node) {
+    if (current.category !== "Card games" || !/[♥♦]/.test(node.textContent)) return;
+    const parts = node.textContent.split(/(\d*[♥♦])/);
+    node.replaceChildren(...parts.map((text,i) => {
+      if (i % 2 === 0) return text;
+      const red = document.createElement("b");
+      red.className = "red-suit";
+      red.textContent = text;
+      return red;
+    }));
+  }
+
+  function drawWindows(grids) {
+    scene.className = "windows";
+    for (const [rows,cols] of grids) {
+      const figure = document.createElement("figure");
+      figure.style.width = `${cols*28+4}px`;
+      const panes = document.createElement("div");
+      panes.className = "panes";
+      panes.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
+      for (let i=0; i<rows*cols; i++) panes.append(document.createElement("div"));
+      const caption = document.createElement("figcaption");
+      caption.textContent = `${rows} rows × ${cols} columns`;
+      figure.append(panes, caption);
+      scene.append(figure);
+    }
+  }
+
+  function drawTanks(reveal = false) {
+    const choices = el("choices");
+    choices.classList.toggle("revealed", reveal);
+    function tap(x, rate, blocked = false) {
+      return `<g transform="translate(${x},0)">
+        <text y="17" font-size="13">${rate} L/min</text>
+        <path d="M-22 35H0V43" fill="none" stroke="#486782" stroke-width="9"/>
+        <path d="M-18 25H-6M-12 25V33" stroke="#1370be" stroke-width="4"/>
+        ${blocked ? '<path d="M-24 23L6 49M6 23L-24 49" stroke="#c82138" stroke-width="5"/>'
+          : '<path d="M0 49Q-9 61 0 62Q9 61 0 49" fill="#0284c7"/>'}
+      </g>`;
+    }
+    current.visual.forEach(({capacity,inlet,extra,blocked,drain}, i) => {
+      const button = choices.children[i];
+      const rate = inlet + (blocked ? 0 : extra) - drain;
+      const minutes = capacity / rate;
+      const result = reveal ? `${rate} L/min net · ${minutes} min` : "";
+      button.classList.toggle("solution", reveal && String(i+1) === current.answer);
+      button.setAttribute("aria-label", `Tank ${i+1}, ${capacity} litres, ${inlet} litres per minute in`
+        + (extra ? `, second tap ${extra} litres per minute ${blocked ? "blocked" : "open"}` : "")
+        + (drain ? `, ${drain} litres per minute out` : "") + ` ${result}`);
+      button.innerHTML = `Tank ${i+1}
+        <svg aria-hidden="true" viewBox="0 0 140 ${drain ? 203 : 165}" text-anchor="middle" fill="#172643">
+          ${tap(extra ? 35 : 70,inlet)}${extra ? tap(105,extra,blocked) : ""}
+          <rect class="water" style="--duration:${minutes*0.35}s" x="18" y="70" width="104" height="80" fill="#65cefa"/>
+          <path d="M18 66V150H122V66" stroke="#254666" stroke-width="4" fill="none"/>
+          <path d="M20 86h10M20 110h10M20 134h10" stroke="#486782" stroke-width="2"/>
+          <text x="70" y="118" font-size="22">${capacity} L</text>
+          ${drain ? `<path d="M70 150v22m-7-7 7 7 7-7" stroke="#a63614" stroke-width="4" fill="none"/>
+            <text x="70" y="193" fill="#a63614" font-size="15">Out: ${drain} L/min</text>` : ""}
+        </svg>${result}`;
+    });
+  }
+
+  function drawSudoku(grid, answer = "") {
+    const table = document.createElement("table");
+    table.className = "sudoku";
+    table.setAttribute("aria-label", "Mini Sudoku");
+    const body = table.createTBody();
+    let index = 0;
+    for (const digits of grid) {
+      const row = body.insertRow();
+      for (const digit of digits) {
+        const cell = row.insertCell();
+        if (digit === ".") {
+          cell.className = answer ? "solved" : "missing";
+          cell.textContent = answer[index++] || "?";
+        } else cell.textContent = digit;
+      }
+    }
+    scene.replaceChildren(table);
+  }
+
+  function drawStalls(menu) {
+    scene.className = "stalls";
+    const table = document.createElement("table");
+    table.setAttribute("aria-label", "Food stalls");
+    const header = table.createTHead().insertRow();
+    for (const title of ["Stall", "Price", "Food type", "Status"]) {
+      const cell = document.createElement("th");
+      cell.scope = "col";
+      cell.textContent = title;
+      header.append(cell);
+    }
+    const body = table.createTBody();
+    menu.forEach(([price,food,status],i) => {
+      const row = body.insertRow();
+      const number = document.createElement("th");
+      number.scope = "row";
+      number.textContent = i+1;
+      row.append(number);
+      row.insertCell().textContent = `₹${price}`;
+      row.insertCell().textContent = food === "veg" ? "Vegetarian" : "Non-vegetarian";
+      row.insertCell().textContent = status === "open" ? "Open" : "Closed";
+    });
+    scene.append(table);
+  }
+
+  // Same a-g order as the generator: top, upper pair, middle, lower pair, bottom.
+  const segments = ["abcefg","cf","acdeg","acdfg","bcdf","abdfg","abdefg","acf","abcdefg","abcdfg"];
+  const positions = [["top",50,15],["upper left",15,50],["upper right",85,50],
+    ["middle",50,85],["lower left",15,120],["lower right",85,120],["bottom",50,155]];
+
+  function drawMatches(start, solution) {
+    scene.className = "matches";
+    const board = document.createElement("div");
+    board.className = "match-board";
+    board.style.setProperty("--digits",start.length);
+    const hint = document.createElement("div");
+    hint.setAttribute("role","status");
+    hint.textContent = solution ? "Coral marks the original position. Green marks the new one."
+      : "Tap a match, then a dashed space, or type your answer below.";
+    scene.replaceChildren(board,hint);
+    let selected;
+
+    function choose(slot) {
+      if (!slot.classList.contains("empty")) {
+        selected?.classList.remove("highlight");
+        selected = slot;
+        slot.classList.add("highlight");
+        hint.textContent = "Tap a dashed space to place the match.";
+        return;
+      }
+      if (!selected) {
+        hint.textContent = "Select a match first.";
+        return;
+      }
+      const result = [...board.children].map(digit => {
+        const mask = [...digit.children].filter(s => s === slot || (s !== selected && !s.classList.contains("empty")))
+          .map(s => s.dataset.segment).join("");
+        return segments.indexOf(mask);
+      });
+      if (result.includes(-1)) {
+        hint.textContent = "That move leaves an invalid digit. Try another position.";
+        return;
+      }
+      entry.value = result.join("");
+      feedback.textContent = "";
+      drawMatches(start,entry.value);
+      entry.readOnly = true;
+      scene.lastElementChild.textContent = `Your score: ${entry.value}. Check your answer or retry.`;
+    }
+
+    [...start].forEach((value,i) => {
+      const digit = document.createElement("div");
+      digit.className = "match-digit";
+      board.append(digit);
+      positions.forEach(([name,x,y],j) => {
+        const slot = document.createElement("button");
+        const segment = "abcdefg"[j];
+        const wasPresent = segments[value].includes(segment);
+        const present = segments[solution ? solution[i] : value].includes(segment);
+        slot.type = "button";
+        slot.dataset.segment = segment;
+        slot.className = x === 50 ? "stick" : "stick vertical";
+        slot.style.left = `${x/100}em`;
+        slot.style.top = `${y/100}em`;
+        slot.classList.toggle("empty",!present);
+        slot.classList.toggle("highlight",present && !wasPresent);
+        slot.classList.toggle("removed",!present && wasPresent);
+        slot.setAttribute("aria-label",`Digit ${i+1}, ${name}, ${present ? "match" : "empty"}`);
+        slot.disabled = !!solution;
+        slot.onclick = () => choose(slot);
+        digit.append(slot);
+      });
+    });
+  }
+
   function display(data) {
     scene.replaceChildren();
     scene.className = "";
     if (data == null) return;
+    if (current.category === "Water flow") return;
+    if (current.category === "Matchsticks") return drawMatches(data);
+    if (current.category === "Mini Sudoku") return drawSudoku(data);
+    if (current.category === "Counting squares") return drawWindows(data);
+    if (current.category === "Elimination puzzles") return drawStalls(data);
     if (current.category === "3D views") return projections(data);
     if (current.category === "Numbered dice") scene.className = "dice";
+    if (current.category === "Emoji puzzles") scene.className = "emoji";
     if (current.category === "Colour and word matching") {
       for (const [word,ink] of data) {
         const label = document.createElement("span");
@@ -154,9 +374,10 @@
         scene.append(label);
       }
     } else if (Array.isArray(data)) {
-      const grid = /Sudoku|Word search|Hidden objects|Shadow matching|Rotated objects|Visual counting|Cube folding/.test(current.category);
+      const grid = /Word search|Hidden objects|Shadow matching|Rotated objects|Visual counting|Cube folding/.test(current.category);
       scene.textContent = data.map(row => Array.isArray(row) ? row.join(" – ") : row)
         .join(grid || Array.isArray(data[0]) ? "\n" : "   ");
+      colourCards(scene);
     } else if (typeof data === "object") {
       scene.textContent = Object.entries(data).map(([item,colour]) => `${item}: ${colour}`).join("\n");
     } else scene.textContent = data;
@@ -165,10 +386,11 @@
   function show(index) {
     picker.selectedIndex = index;
     current = list[index];
-    el("position").textContent = `${current.category} · ${index+1} of ${list.length}`;
+    el("position").textContent = `${current.subtype || current.category} · ${index+1} of ${list.length}`;
     el("prev").disabled = index === 0;
     el("next").disabled = index === list.length-1;
     feedback.textContent = entry.value = "";
+    entry.readOnly = false;
     el("choices").replaceChildren();
     if (current.preview != null) {
       el("play").hidden = true;
@@ -185,13 +407,18 @@
     display(current.visual);
     entry.hidden = !!current.options;
     const models = current.category === "3D views";
+    const tanks = current.category === "Water flow";
+    el("choices").classList.toggle("tanks", tanks);
+    el("choices").classList.remove("revealed");
     el("choices").classList.toggle("models", models);
     el("rotate").hidden = !models;
     for (const value of current.options || []) {
       const choice = document.createElement("button");
       choice.type = "button";
       choice.textContent = value;
+      colourCards(choice);
       choice.onclick = () => {
+        if (tanks && el("choices").classList.contains("revealed")) drawTanks();
         entry.value = value;
         feedback.textContent = "";
         for (const b of el("choices").children) {
@@ -202,6 +429,7 @@
       el("choices").append(choice);
     }
     if (models) drawModels(false);
+    if (tanks) drawTanks();
   }
 
   function normalize(value) {
@@ -217,11 +445,24 @@
     feedback.textContent = !answer ? "Give an answer first." : correct ? "Correct!" : "Not a match. Try again or reveal the saved answer.";
   };
   el("reveal").onclick = () => {
+    if (current.category === "Matchsticks") drawMatches(current.visual, current.answer);
+    if (current.category === "Mini Sudoku") drawSudoku(current.visual, current.answer);
     if (current.category === "3D views") {
       el("choices").children[current.options.indexOf(current.answer)].classList.add("solution");
     }
     feedback.className = "";
     feedback.textContent = `Answer: ${current.answer}`;
+    if (current.category === "Water flow") {
+      drawTanks(true);
+      const {capacity,inlet,extra,blocked,drain} = current.visual[Number(current.answer)-1];
+      const net = inlet + (blocked ? 0 : extra) - drain;
+      const calculation = `${inlet}${extra && !blocked ? ` + ${extra}` : ""}${drain ? ` − ${drain}` : ""}`;
+      feedback.textContent = `Tank ${current.answer} fills first. `
+        + (blocked ? "Ignore the blocked tap. " : "")
+        + (drain ? `Net flow: ${calculation} = ${net} L/min. ` : "")
+        + `${capacity} L ÷ ${net} L/min = ${capacity/net} minutes.`;
+    }
+    if (current.explanation) feedback.append(document.createElement("br"), current.explanation);
   };
   entry.oninput = () => feedback.textContent = "";
   levels.forEach(b => b.onclick = () => selectLevel(b.value));

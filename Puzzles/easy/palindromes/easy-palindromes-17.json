@@ -1,0 +1,16 @@
+{
+  "id": "easy-palindromes-17",
+  "category": "Palindromes",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word on the school poster reads the same in both directions?",
+  "answer": "LEVEL",
+  "pattern": "LEVEL",
+  "options": [
+    "WATER",
+    "CLOCK",
+    "PIANO",
+    "LEVEL"
+  ]
+}

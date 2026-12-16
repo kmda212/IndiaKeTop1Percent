@@ -1,0 +1,14 @@
+{
+  "id": "hard-palindromes-14",
+  "category": "Palindromes",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many ticket numbers from 5021 to 5481 inclusive read the same backwards?",
+  "answer": "4",
+  "pattern": [
+    "tickets",
+    5021,
+    5481
+  ]
+}

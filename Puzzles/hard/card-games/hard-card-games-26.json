@@ -1,0 +1,35 @@
+{
+  "id": "hard-card-games-26",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each move flips three consecutive cards. How few moves make every arrow point up?",
+  "answer": "4",
+  "pattern": [
+    "Card flipping",
+    [
+      "↑",
+      "↓",
+      "↓",
+      "↑",
+      "↑",
+      "↓",
+      "↑",
+      "↓",
+      "↑"
+    ]
+  ],
+  "visual": [
+    "↑",
+    "↓",
+    "↓",
+    "↑",
+    "↑",
+    "↓",
+    "↑",
+    "↓",
+    "↑"
+  ],
+  "subtype": "Card flipping"
+}

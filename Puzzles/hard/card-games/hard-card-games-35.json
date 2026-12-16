@@ -1,0 +1,31 @@
+{
+  "id": "hard-card-games-35",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Discard one card to leave three equal ranks and a three-card run of one suit. Which card?",
+  "answer": "6♠",
+  "pattern": [
+    "Rummy-style grouping",
+    [
+      "10♠",
+      "10♣",
+      "10♦",
+      "3♥",
+      "4♥",
+      "5♥",
+      "6♠"
+    ]
+  ],
+  "options": [
+    "3♥",
+    "10♣",
+    "4♥",
+    "5♥",
+    "10♠",
+    "6♠",
+    "10♦"
+  ],
+  "subtype": "Rummy-style grouping"
+}

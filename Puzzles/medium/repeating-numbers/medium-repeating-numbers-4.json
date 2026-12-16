@@ -1,0 +1,13 @@
+{
+  "id": "medium-repeating-numbers-4",
+  "category": "Repeating numbers",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 24-hour clock shows 09:02. How many minutes until all four digits on the clock are identical?",
+  "answer": "129",
+  "pattern": [
+    "time",
+    542
+  ]
+}

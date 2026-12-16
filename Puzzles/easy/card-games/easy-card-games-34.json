@@ -1,0 +1,29 @@
+{
+  "id": "easy-card-games-34",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "How far apart are the highest and lowest cards?",
+  "answer": "8",
+  "pattern": [
+    "Highest and lowest",
+    [
+      2,
+      4,
+      5,
+      7,
+      8,
+      10
+    ]
+  ],
+  "visual": [
+    10,
+    8,
+    5,
+    7,
+    2,
+    4
+  ],
+  "subtype": "Highest and lowest"
+}

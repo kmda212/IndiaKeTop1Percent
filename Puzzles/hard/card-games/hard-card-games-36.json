@@ -1,0 +1,27 @@
+{
+  "id": "hard-card-games-36",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which row has no neighbours of the same colour or rank?",
+  "answer": "7♥ 8♠ 2♥ 7♠ 8♥ 2♠",
+  "pattern": [
+    "Card arrangement",
+    [
+      "2♠",
+      "2♥",
+      "7♠",
+      "7♥",
+      "8♠",
+      "8♥"
+    ]
+  ],
+  "options": [
+    "2♠ 7♥ 8♠ 7♠ 8♥ 2♥",
+    "2♠ 8♠ 8♥ 7♥ 7♠ 2♥",
+    "7♥ 8♥ 2♠ 2♥ 7♠ 8♠",
+    "7♥ 8♠ 2♥ 7♠ 8♥ 2♠"
+  ],
+  "subtype": "Card arrangement"
+}

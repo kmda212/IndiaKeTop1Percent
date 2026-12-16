@@ -1,0 +1,41 @@
+{
+  "id": "medium-card-games-37",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which card was number 5 from the right?",
+  "answer": "4♣",
+  "pattern": [
+    "Card memory",
+    [
+      "4♥",
+      "6♦",
+      "6♣",
+      "8♦",
+      "4♣",
+      "9♥",
+      "10♥",
+      "6♠",
+      "2♦"
+    ]
+  ],
+  "preview": [
+    "4♥",
+    "6♦",
+    "6♣",
+    "8♦",
+    "4♣",
+    "9♥",
+    "10♥",
+    "6♠",
+    "2♦"
+  ],
+  "options": [
+    "4♥",
+    "6♦",
+    "4♣",
+    "6♣"
+  ],
+  "subtype": "Card memory"
+}

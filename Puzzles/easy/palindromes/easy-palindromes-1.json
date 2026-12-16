@@ -1,0 +1,16 @@
+{
+  "id": "easy-palindromes-1",
+  "category": "Palindromes",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which language name reads the same forwards and backwards in English?",
+  "answer": "Malayalam",
+  "pattern": "language",
+  "options": [
+    "Hindi",
+    "Malayalam",
+    "Tamil",
+    "Telugu"
+  ]
+}

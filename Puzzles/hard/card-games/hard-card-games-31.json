@@ -1,0 +1,17 @@
+{
+  "id": "hard-card-games-31",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Cards 1 to 10 form a circle in order. Count from 1, remove card number 3 in the count, then restart counting at the next survivor. Repeat. Which card remains?",
+  "answer": "4",
+  "pattern": [
+    "Last card standing",
+    [
+      10,
+      3
+    ]
+  ],
+  "subtype": "Last card standing"
+}

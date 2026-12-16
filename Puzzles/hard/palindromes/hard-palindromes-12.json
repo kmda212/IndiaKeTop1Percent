@@ -1,0 +1,13 @@
+{
+  "id": "hard-palindromes-12",
+  "category": "Palindromes",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A 24-hour clock reads 19:30. How many minutes until the second future time that reads the same backwards, including leading zeros?",
+  "answer": "102",
+  "pattern": [
+    "clock",
+    1170
+  ]
+}

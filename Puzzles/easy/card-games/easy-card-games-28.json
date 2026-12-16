@@ -1,0 +1,37 @@
+{
+  "id": "easy-card-games-28",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many cards show ♣?",
+  "answer": "2",
+  "pattern": [
+    "Suit counting",
+    [
+      "10♠",
+      "3♠",
+      "3♣",
+      "4♦",
+      "6♠",
+      "6♣",
+      "8♥",
+      "9♠",
+      "9♥",
+      "9♦"
+    ]
+  ],
+  "visual": [
+    "6♣",
+    "6♠",
+    "3♠",
+    "9♥",
+    "3♣",
+    "9♦",
+    "8♥",
+    "10♠",
+    "4♦",
+    "9♠"
+  ],
+  "subtype": "Suit counting"
+}

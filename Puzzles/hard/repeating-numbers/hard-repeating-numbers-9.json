@@ -1,0 +1,14 @@
+{
+  "id": "hard-repeating-numbers-9",
+  "category": "Repeating numbers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A factory counter reads 19382. Each batch adds 5. How many batches until every digit on the counter is the same?",
+  "answer": "568",
+  "pattern": [
+    "counter",
+    19382,
+    5
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hard-card-games-40",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Remove 10 hearts from a standard deck of 52. How many blind draws without replacement guarantee 5 cards of one suit?",
+  "answer": "16",
+  "pattern": [
+    "Card counting (guarantees)",
+    [
+      5,
+      10
+    ]
+  ],
+  "subtype": "Card counting (guarantees)"
+}

@@ -1,0 +1,28 @@
+{
+  "id": "easy-card-games-30",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "You start with 10 points. Add the number on each red card (♥ or ♦) and subtract the number on each black card (♣ or ♠). What is your final score after all five cards?",
+  "answer": "19",
+  "pattern": [
+    "Simple card arithmetic",
+    [
+      "2♥",
+      "4♣",
+      "5♠",
+      "7♦",
+      "9♥"
+    ]
+  ],
+  "visual": [
+    "2♥",
+    "9♥",
+    "7♦",
+    "5♠",
+    "4♣"
+  ],
+  "subtype": "Simple card arithmetic",
+  "explanation": "10 + 2 + 9 + 7 − 5 − 4 = 19"
+}

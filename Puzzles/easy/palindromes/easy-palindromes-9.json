@@ -1,0 +1,16 @@
+{
+  "id": "easy-palindromes-9",
+  "category": "Palindromes",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word on the school poster reads the same in both directions?",
+  "answer": "TENET",
+  "pattern": "TENET",
+  "options": [
+    "PLANT",
+    "GLASS",
+    "TENET",
+    "WATER"
+  ]
+}

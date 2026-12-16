@@ -1,0 +1,31 @@
+{
+  "id": "medium-card-games-24",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Remove pairs adding to 13 until none remain. Which value survives?",
+  "answer": "2",
+  "pattern": [
+    "Card elimination",
+    [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ]
+  ],
+  "visual": [
+    7,
+    9,
+    5,
+    2,
+    6,
+    8,
+    4
+  ],
+  "subtype": "Card elimination"
+}

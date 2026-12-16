@@ -1,0 +1,71 @@
+{
+  "id": "hard-card-games-39",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each row and column needs each suit once. Fill the gaps from top to bottom.",
+  "answer": "♦♠♠♥",
+  "pattern": [
+    "Card matrix (Sudoku)",
+    [
+      [
+        "?",
+        "♣",
+        "♥",
+        "♠"
+      ],
+      [
+        "♥",
+        "?",
+        "♦",
+        "♣"
+      ],
+      [
+        "♣",
+        "♥",
+        "?",
+        "♦"
+      ],
+      [
+        "♠",
+        "♦",
+        "♣",
+        "?"
+      ]
+    ]
+  ],
+  "visual": [
+    [
+      "?",
+      "♣",
+      "♥",
+      "♠"
+    ],
+    [
+      "♥",
+      "?",
+      "♦",
+      "♣"
+    ],
+    [
+      "♣",
+      "♥",
+      "?",
+      "♦"
+    ],
+    [
+      "♠",
+      "♦",
+      "♣",
+      "?"
+    ]
+  ],
+  "options": [
+    "♠♠♠♥",
+    "♦♠♠♣",
+    "♦♠♠♥",
+    "♦♠♣♥"
+  ],
+  "subtype": "Card matrix (Sudoku)"
+}

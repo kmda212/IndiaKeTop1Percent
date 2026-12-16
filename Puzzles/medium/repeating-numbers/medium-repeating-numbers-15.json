@@ -1,0 +1,14 @@
+{
+  "id": "medium-repeating-numbers-15",
+  "category": "Repeating numbers",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A factory counter reads 9492. Each batch adds 1. How many batches until every digit on the counter is the same?",
+  "answer": "507",
+  "pattern": [
+    "counter",
+    9492,
+    1
+  ]
+}

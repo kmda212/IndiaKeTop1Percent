@@ -1,0 +1,14 @@
+{
+  "id": "medium-palindromes-2",
+  "category": "Palindromes",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many ticket numbers from 428 to 480 inclusive read the same backwards?",
+  "answer": "5",
+  "pattern": [
+    "tickets",
+    428,
+    480
+  ]
+}

@@ -1,0 +1,47 @@
+{
+  "id": "hard-card-games-29",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Move right or down one card, matching rank or suit. How many paths run from top left to bottom right?",
+  "answer": "1",
+  "pattern": [
+    "Card path",
+    [
+      [
+        "6♦",
+        "6♣",
+        "9♣"
+      ],
+      [
+        "3♦",
+        "3♣",
+        "9♠"
+      ],
+      [
+        "6♠",
+        "3♠",
+        "9♦"
+      ]
+    ]
+  ],
+  "visual": [
+    [
+      "6♦",
+      "6♣",
+      "9♣"
+    ],
+    [
+      "3♦",
+      "3♣",
+      "9♠"
+    ],
+    [
+      "6♠",
+      "3♠",
+      "9♦"
+    ]
+  ],
+  "subtype": "Card path"
+}

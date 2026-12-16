@@ -6,5 +6,6 @@
   "seconds": 60,
   "question": "The matchstick scoreboard reads 386. Using standard seven-segment digits, move exactly one match to an empty segment. What is the largest possible score?",
   "answer": "996",
-  "pattern": "386"
+  "pattern": "386",
+  "visual": "386"
 }
