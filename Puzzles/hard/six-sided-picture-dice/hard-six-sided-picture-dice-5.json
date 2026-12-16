@@ -1,0 +1,29 @@
+{
+  "id": "hard-six-sided-picture-dice-5",
+  "category": "Six-sided picture dice",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A die starts with these faces: top, front, right, bottom, back, left. Roll one quarter turn each: right, right, left (front faces you). What ends on top?",
+  "answer": "☘",
+  "pattern": [
+    [
+      "  ☀",
+      "☘ ▲ ◆ ●",
+      "  ♫"
+    ],
+    [
+      "right",
+      "right",
+      "left"
+    ]
+  ],
+  "visual": [
+    "☀",
+    "▲",
+    "◆",
+    "♫",
+    "●",
+    "☘"
+  ]
+}

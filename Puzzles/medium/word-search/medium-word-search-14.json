@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-14",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['HOUSE', 'CHAIR', 'LEMON', 'BRICK', 'PIANO', 'MANGO']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BRICK, HOUSE, PIANO",
+  "pattern": [
+    "BRICK",
+    "HOUSE",
+    "PIANO"
+  ],
+  "visual": [
+    "KCIRB",
+    "QXZZQ",
+    "PIANO",
+    "QXQZZ",
+    "HOUSE",
+    "XXZZX",
+    "ZZQQZ"
+  ]
+}

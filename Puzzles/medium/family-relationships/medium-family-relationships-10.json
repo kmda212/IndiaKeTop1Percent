@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-10",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Mira is Ram's mother. Ram is Sam's father. How is Mira's sister related to Ram?",
+  "answer": "aunt",
+  "pattern": [
+    [
+      "father",
+      "mother"
+    ],
+    "sister"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-1",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['PARROT', 'FOREST', 'CAMERA', 'TEMPLE', 'TOMATO', 'BOTTLE', 'SCHOOL']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "PARROT, SCHOOL, TEMPLE, TOMATO",
+  "pattern": [
+    "PARROT",
+    "SCHOOL",
+    "TEMPLE",
+    "TOMATO"
+  ],
+  "visual": [
+    "OTAMOT",
+    "LOOHCS",
+    "PARROT",
+    "QQXQXQ",
+    "ZXQQXX",
+    "ZQQQZQ",
+    "QZZXZZ",
+    "ELPMET"
+  ]
+}

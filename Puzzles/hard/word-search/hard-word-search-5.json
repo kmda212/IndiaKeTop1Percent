@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-5",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['BASKET', 'CHERRY', 'FOREST', 'TEMPLE', 'MARKET', 'TOMATO', 'POTATO']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CHERRY, MARKET, POTATO, TOMATO",
+  "pattern": [
+    "CHERRY",
+    "MARKET",
+    "POTATO",
+    "TOMATO"
+  ],
+  "visual": [
+    "YRREHC",
+    "POTATO",
+    "QZQXXX",
+    "QZQZXZ",
+    "XXZZQX",
+    "OTAMOT",
+    "TEKRAM",
+    "XQQQZZ"
+  ]
+}

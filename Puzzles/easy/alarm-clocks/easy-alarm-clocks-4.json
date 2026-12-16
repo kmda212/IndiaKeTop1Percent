@@ -1,0 +1,14 @@
+{
+  "id": "easy-alarm-clocks-4",
+  "category": "Alarm clocks",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "It is 20:00. Your alarm is set for 09:00 tomorrow. How many minutes from now until the final ring?",
+  "answer": "780",
+  "pattern": [
+    1200,
+    540,
+    0
+  ]
+}

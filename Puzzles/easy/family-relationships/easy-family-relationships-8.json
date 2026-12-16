@@ -1,0 +1,15 @@
+{
+  "id": "easy-family-relationships-8",
+  "category": "Family relationships",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Uma is Sam's mother. How is Uma's brother's daughter related to Sam?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "mother"
+    ],
+    "brother's daughter"
+  ]
+}

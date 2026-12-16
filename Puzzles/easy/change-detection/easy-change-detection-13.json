@@ -1,0 +1,27 @@
+{
+  "id": "easy-change-detection-13",
+  "category": "Change detection",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two objects swapped places? Name them in alphabetical order.",
+  "answer": "pencil, spoon",
+  "pattern": [
+    "watch",
+    "pencil",
+    "spoon",
+    "bat"
+  ],
+  "preview": [
+    "watch",
+    "pencil",
+    "spoon",
+    "bat"
+  ],
+  "visual": [
+    "watch",
+    "spoon",
+    "pencil",
+    "bat"
+  ]
+}

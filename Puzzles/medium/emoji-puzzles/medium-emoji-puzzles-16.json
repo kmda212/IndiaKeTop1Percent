@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-16",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "honeybee, mushroom pizza",
+  "pattern": [
+    "🍯🐝",
+    "🍄🍕"
+  ],
+  "visual": "🍯🐝 | 🍄🍕",
+  "options": [
+    "honeybee, football",
+    "honeybee, mushroom pizza",
+    "mango juice, mushroom pizza",
+    "milk chocolate, mushroom pizza"
+  ]
+}

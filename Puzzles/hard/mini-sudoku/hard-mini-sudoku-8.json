@@ -1,0 +1,23 @@
+{
+  "id": "hard-mini-sudoku-8",
+  "category": "Mini Sudoku",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Complete this mini Sudoku. Each row, column and 2 by 2 box needs 1–4 once. Give the missing digits in reading order.",
+  "answer": "113141",
+  "pattern": [
+    2,
+    4,
+    5,
+    9,
+    11,
+    15
+  ],
+  "visual": [
+    "42.3",
+    "..42",
+    "2.3.",
+    "342."
+  ]
+}

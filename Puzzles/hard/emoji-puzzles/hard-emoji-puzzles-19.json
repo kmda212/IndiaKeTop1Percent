@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-19",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "raincoat, peanut butter, coconut palm",
+  "pattern": [
+    "🌧🧥",
+    "🥜🧈",
+    "🌴🥥"
+  ],
+  "visual": "🌧🧥 | 🥜🧈 | 🌴🥥",
+  "options": [
+    "carrot cake, peanut butter, coconut palm",
+    "raincoat, peanut butter, coconut palm",
+    "raincoat, peanut butter, fish sandwich",
+    "raincoat, peanut butter, houseboat"
+  ]
+}

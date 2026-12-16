@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-2",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Jay is Tara's father. Tara is Sam's mother. How is Jay's mother's sister related to Tara?",
+  "answer": "great-aunt",
+  "pattern": [
+    [
+      "mother",
+      "father"
+    ],
+    "mother's sister"
+  ]
+}

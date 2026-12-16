@@ -1,0 +1,23 @@
+{
+  "id": "hard-counting-squares-15",
+  "category": "Counting squares",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Separate windows have these grids of square panes (rows, columns): [[2, 5], [2, 4], [4, 7]]. How many squares of all sizes can you trace in total?",
+  "answer": "85",
+  "pattern": [
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      4,
+      7
+    ]
+  ]
+}

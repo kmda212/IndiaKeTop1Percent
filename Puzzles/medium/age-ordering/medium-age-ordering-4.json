@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-4",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ravi is 1 year(s) older than Jai. Jai is 1 year(s) older than Kiran. Ali is 7 year(s) older than Ravi. Youngest first, who bats in position 2?",
+  "answer": "Jai",
+  "pattern": [
+    [
+      1,
+      1,
+      7
+    ],
+    1
+  ]
+}

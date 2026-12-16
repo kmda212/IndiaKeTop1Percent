@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-1",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "823",
+  "pattern": [
+    148,
+    399,
+    612,
+    668,
+    701,
+    823,
+    837,
+    960
+  ],
+  "preview": [
+    399,
+    148,
+    960,
+    612,
+    701,
+    837,
+    668,
+    823
+  ],
+  "options": [
+    "388",
+    "896",
+    "517",
+    "823"
+  ]
+}

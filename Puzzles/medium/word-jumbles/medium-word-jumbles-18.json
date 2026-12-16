@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-18",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ULODC?",
+  "answer": "CLOUD",
+  "pattern": [
+    "C",
+    "D",
+    "L",
+    "O",
+    "U"
+  ],
+  "options": [
+    "SUGAR",
+    "PIANO",
+    "APPLE",
+    "CLOUD"
+  ]
+}

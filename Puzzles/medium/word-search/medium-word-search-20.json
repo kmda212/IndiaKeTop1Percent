@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-20",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['SUGAR', 'BRICK', 'TIGER', 'BEACH', 'HOUSE', 'PLATE']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "PLATE, SUGAR, TIGER",
+  "pattern": [
+    "PLATE",
+    "SUGAR",
+    "TIGER"
+  ],
+  "visual": [
+    "ZXQQX",
+    "REGIT",
+    "SUGAR",
+    "QZZXZ",
+    "XXXZX",
+    "XXQZQ",
+    "ETALP"
+  ]
+}

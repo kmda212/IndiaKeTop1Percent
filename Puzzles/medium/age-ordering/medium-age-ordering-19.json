@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-19",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Arun is 4 year(s) older than Joy. Kiran is 1 year(s) older than Arun. Tara is 7 year(s) older than Kiran. Youngest first, who bats in position 3?",
+  "answer": "Kiran",
+  "pattern": [
+    [
+      4,
+      1,
+      7
+    ],
+    2
+  ]
+}

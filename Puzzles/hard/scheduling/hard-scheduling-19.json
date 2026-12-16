@@ -1,0 +1,30 @@
+{
+  "id": "hard-scheduling-19",
+  "category": "Scheduling",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each team's available days: [['Tuesday', 'Wednesday', 'Thursday', 'Monday', 'Sunday'], ['Sunday', 'Saturday', 'Friday'], ['Sunday', 'Saturday', 'Friday', 'Tuesday', 'Monday']]. Which day works for everyone?",
+  "answer": "Sunday",
+  "pattern": [
+    [
+      "Friday",
+      "Monday",
+      "Saturday",
+      "Sunday",
+      "Tuesday"
+    ],
+    [
+      "Friday",
+      "Saturday",
+      "Sunday"
+    ],
+    [
+      "Monday",
+      "Sunday",
+      "Thursday",
+      "Tuesday",
+      "Wednesday"
+    ]
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hard-paper-folding-2",
+  "category": "Paper folding",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Punch 3 holes in a flat sheet. Fold paper in half 2 time(s) and punch 2 holes through all layers. Unfold once and punch 19 more through all remaining layers. No holes overlap or touch folds. How many holes when fully open?",
+  "answer": "49",
+  "pattern": [
+    2,
+    2,
+    3,
+    19
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "easy-word-games-2",
+  "category": "Word games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads ROAAD. Cross out positions [2] (count from 1 on the original). What remains?",
+  "answer": "ROAD",
+  "pattern": "ROAD"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-19",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as MELETP?",
+  "answer": "TEMPLE",
+  "pattern": [
+    "E",
+    "E",
+    "L",
+    "M",
+    "P",
+    "T"
+  ],
+  "options": [
+    "TURTLE",
+    "TICKET",
+    "TEMPLE",
+    "PEPPER"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-18",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "704",
+  "pattern": [
+    207,
+    346,
+    593,
+    668,
+    704,
+    838,
+    863,
+    889
+  ],
+  "preview": [
+    668,
+    889,
+    838,
+    704,
+    207,
+    593,
+    863,
+    346
+  ],
+  "options": [
+    "281",
+    "911",
+    "704",
+    "739"
+  ]
+}

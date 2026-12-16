@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-11",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "138",
+  "pattern": [
+    138,
+    177,
+    178,
+    464,
+    556,
+    562,
+    637,
+    926
+  ],
+  "preview": [
+    177,
+    556,
+    926,
+    178,
+    138,
+    464,
+    637,
+    562
+  ],
+  "options": [
+    "138",
+    "896",
+    "118",
+    "482"
+  ]
+}

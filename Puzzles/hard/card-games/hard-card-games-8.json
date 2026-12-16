@@ -1,0 +1,18 @@
+{
+  "id": "hard-card-games-8",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your hearts are [8, 6, 9, 5]. Which hearts card completes a run of 5 consecutive ranks?",
+  "answer": "7",
+  "pattern": [
+    "hearts",
+    [
+      5,
+      6,
+      8,
+      9
+    ]
+  ]
+}

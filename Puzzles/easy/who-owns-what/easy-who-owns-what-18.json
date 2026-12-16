@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-18",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Dev', 'Pia', 'Ali'] have one pet each from ['dog', 'cat', 'rabbit'], all different. Pia owns either the dog or the cat. Dev owns the dog. Who owns the rabbit?",
+  "answer": "Ali",
+  "pattern": {
+    "Dev": "dog",
+    "Pia": "cat",
+    "Ali": "rabbit"
+  }
+}

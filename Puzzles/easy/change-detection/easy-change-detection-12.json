@@ -1,0 +1,27 @@
+{
+  "id": "easy-change-detection-12",
+  "category": "Change detection",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two objects swapped places? Name them in alphabetical order.",
+  "answer": "cap, key",
+  "pattern": [
+    "cap",
+    "book",
+    "key",
+    "pencil"
+  ],
+  "preview": [
+    "cap",
+    "book",
+    "key",
+    "pencil"
+  ],
+  "visual": [
+    "key",
+    "book",
+    "cap",
+    "pencil"
+  ]
+}

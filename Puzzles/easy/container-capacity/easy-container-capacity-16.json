@@ -1,0 +1,14 @@
+{
+  "id": "easy-container-capacity-16",
+  "category": "Container capacity",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A stall has 2500 ml of juice and keeps 0 ml aside. How many full 600 ml bottles can it sell?",
+  "answer": "4",
+  "pattern": [
+    2500,
+    0,
+    600
+  ]
+}

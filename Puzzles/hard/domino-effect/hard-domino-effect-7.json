@@ -1,0 +1,22 @@
+{
+  "id": "hard-domino-effect-7",
+  "category": "Domino effect",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The first domino falls. A falling tile reaches at most 4 cm. Successive gaps in cm: [1, 2, 1, 5, 1, 4, 2, 3]. How many tiles fall, including the first?",
+  "answer": "4",
+  "pattern": [
+    4,
+    [
+      1,
+      2,
+      1,
+      5,
+      1,
+      4,
+      2,
+      3
+    ]
+  ]
+}

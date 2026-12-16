@@ -1,0 +1,10 @@
+{
+  "id": "medium-word-games-16",
+  "category": "Word games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads GRAKPTE. Cross out positions [3, 5] (count from 1 on the original). What remains?",
+  "answer": "GRAPE",
+  "pattern": "GRAPE"
+}

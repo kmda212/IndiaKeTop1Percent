@@ -1,0 +1,33 @@
+{
+  "id": "medium-change-detection-16",
+  "category": "Change detection",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two objects swapped places? Name them in alphabetical order.",
+  "answer": "book, mug",
+  "pattern": [
+    "brush",
+    "key",
+    "mug",
+    "pen",
+    "book",
+    "spoon"
+  ],
+  "preview": [
+    "brush",
+    "key",
+    "mug",
+    "pen",
+    "book",
+    "spoon"
+  ],
+  "visual": [
+    "brush",
+    "key",
+    "book",
+    "pen",
+    "mug",
+    "spoon"
+  ]
+}

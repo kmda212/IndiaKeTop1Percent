@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-7",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ODRO?",
+  "answer": "DOOR",
+  "pattern": [
+    "D",
+    "O",
+    "O",
+    "R"
+  ],
+  "options": [
+    "MILK",
+    "WOLF",
+    "MOON",
+    "DOOR"
+  ]
+}

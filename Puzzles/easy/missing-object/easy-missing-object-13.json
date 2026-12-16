@@ -1,0 +1,29 @@
+{
+  "id": "easy-missing-object-13",
+  "category": "Missing object",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What disappeared from the shelf?",
+  "answer": "bat",
+  "pattern": [
+    [
+      "bag",
+      "bat",
+      "cap",
+      "lamp"
+    ],
+    "bat"
+  ],
+  "preview": [
+    "bat",
+    "cap",
+    "lamp",
+    "bag"
+  ],
+  "visual": [
+    "cap",
+    "lamp",
+    "bag"
+  ]
+}

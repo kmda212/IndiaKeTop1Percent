@@ -1,0 +1,19 @@
+{
+  "id": "easy-visual-counting-13",
+  "category": "Visual counting",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "One sticker per apple. How many stickers does this crate need?",
+  "answer": "8",
+  "pattern": [
+    "🍐 🍋 🍎 🍎 🍎",
+    "🍎 🍎 🍎 🍊 🍎",
+    "🍋 🍊 🍊 🍐 🍎"
+  ],
+  "visual": [
+    "🍐 🍋 🍎 🍎 🍎",
+    "🍎 🍎 🍎 🍊 🍎",
+    "🍋 🍊 🍊 🍐 🍎"
+  ]
+}

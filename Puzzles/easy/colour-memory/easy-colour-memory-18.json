@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-18",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the mug?",
+  "answer": "purple",
+  "pattern": {
+    "key": "green",
+    "lamp": "red",
+    "bat": "pink",
+    "mug": "purple"
+  },
+  "preview": {
+    "key": "green",
+    "lamp": "red",
+    "bat": "pink",
+    "mug": "purple"
+  }
+}

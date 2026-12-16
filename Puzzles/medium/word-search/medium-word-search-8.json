@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-8",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['PLANT', 'BREAD', 'TIGER', 'MANGO', 'BRUSH', 'RIVER']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BREAD, BRUSH, PLANT",
+  "pattern": [
+    "BREAD",
+    "BRUSH",
+    "PLANT"
+  ],
+  "visual": [
+    "PLANT",
+    "BRUSH",
+    "BREAD",
+    "XXQXZ",
+    "QZXQZ",
+    "XQZZZ",
+    "ZXZQZ"
+  ]
+}

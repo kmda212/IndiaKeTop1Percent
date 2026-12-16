@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-12",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Tara is Sam's mother. Dev is Tara's father. How is Dev's sister's husband related to Tara?",
+  "answer": "uncle",
+  "pattern": [
+    [
+      "mother",
+      "father"
+    ],
+    "sister's husband"
+  ]
+}

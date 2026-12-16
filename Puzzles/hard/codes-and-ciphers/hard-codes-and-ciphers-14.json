@@ -1,0 +1,10 @@
+{
+  "id": "hard-codes-and-ciphers-14",
+  "category": "Codes and ciphers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 2-18-9-4-7-5.",
+  "answer": "BRIDGE",
+  "pattern": "BRIDGE"
+}

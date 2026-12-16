@@ -1,0 +1,13 @@
+{
+  "id": "hard-calendars-11",
+  "category": "Calendars",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "On Monday you borrow a book due 35 days later. The library extends the due date by 20 days. What weekday is it due?",
+  "answer": "Sunday",
+  "pattern": [
+    0,
+    55
+  ]
+}

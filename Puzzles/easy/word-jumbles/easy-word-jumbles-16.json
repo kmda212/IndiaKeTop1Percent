@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-16",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as NCRO?",
+  "answer": "CORN",
+  "pattern": [
+    "C",
+    "N",
+    "O",
+    "R"
+  ],
+  "options": [
+    "BOAT",
+    "BALL",
+    "MILK",
+    "CORN"
+  ]
+}

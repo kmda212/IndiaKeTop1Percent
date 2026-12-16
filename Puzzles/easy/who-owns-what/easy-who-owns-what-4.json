@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-4",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Ravi', 'Tara', 'Jai'] have one pet each from ['parrot', 'turtle', 'dog'], all different. Tara owns either the parrot or the turtle. Ravi owns the parrot. Who owns the dog?",
+  "answer": "Jai",
+  "pattern": {
+    "Ravi": "parrot",
+    "Tara": "turtle",
+    "Jai": "dog"
+  }
+}

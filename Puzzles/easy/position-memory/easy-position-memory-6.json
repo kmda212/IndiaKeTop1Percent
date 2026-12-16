@@ -1,0 +1,21 @@
+{
+  "id": "easy-position-memory-6",
+  "category": "Position memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the brush? Count from 1 on the left.",
+  "answer": "1",
+  "pattern": [
+    "brush",
+    "lamp",
+    "spoon",
+    "pencil"
+  ],
+  "preview": [
+    "brush",
+    "lamp",
+    "spoon",
+    "pencil"
+  ]
+}

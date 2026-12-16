@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-4",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['BANANA', 'TEMPLE', 'CANDLE', 'PARROT', 'WINDOW', 'PENCIL', 'BOTTLE']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BOTTLE, PARROT, PENCIL, WINDOW",
+  "pattern": [
+    "BOTTLE",
+    "PARROT",
+    "PENCIL",
+    "WINDOW"
+  ],
+  "visual": [
+    "XQQXZQ",
+    "PENCIL",
+    "TORRAP",
+    "ZQZXZZ",
+    "ZZZZZZ",
+    "ELTTOB",
+    "WODNIW",
+    "XQXQQQ"
+  ]
+}

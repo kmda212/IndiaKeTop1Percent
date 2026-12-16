@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-5",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the lamp?",
+  "answer": "green",
+  "pattern": {
+    "mug": "black",
+    "key": "pink",
+    "brush": "blue",
+    "lamp": "green",
+    "spoon": "orange",
+    "watch": "brown"
+  },
+  "preview": {
+    "mug": "black",
+    "key": "pink",
+    "brush": "blue",
+    "lamp": "green",
+    "spoon": "orange",
+    "watch": "brown"
+  }
+}

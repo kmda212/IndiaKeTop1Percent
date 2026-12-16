@@ -1,0 +1,18 @@
+{
+  "id": "hard-age-ordering-13",
+  "category": "Age ordering",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Kiran is 1 year(s) older than Tara. Noor is 4 year(s) older than Asha. Ali is 5 year(s) older than Noor. Tara is 1 year(s) older than Ali. Youngest first, who bats in position 3?",
+  "answer": "Ali",
+  "pattern": [
+    [
+      4,
+      5,
+      1,
+      1
+    ],
+    2
+  ]
+}

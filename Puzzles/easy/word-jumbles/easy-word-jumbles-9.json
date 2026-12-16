@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-9",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as TIEK?",
+  "answer": "KITE",
+  "pattern": [
+    "E",
+    "I",
+    "K",
+    "T"
+  ],
+  "options": [
+    "DUCK",
+    "HAND",
+    "KITE",
+    "BELL"
+  ]
+}

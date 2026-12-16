@@ -1,0 +1,15 @@
+{
+  "id": "medium-who-owns-what-3",
+  "category": "Who owns what?",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Dev', 'Ali', 'Noor', 'Riya'] have one pet each from ['fish', 'rabbit', 'dog', 'parrot'], all different. Ali owns either the fish or the rabbit. Dev owns the fish. Noor owns either the rabbit or the dog. Who owns the parrot?",
+  "answer": "Riya",
+  "pattern": {
+    "Dev": "fish",
+    "Ali": "rabbit",
+    "Noor": "dog",
+    "Riya": "parrot"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "medium-card-games-18",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your diamonds are [4, 5, 7]. Which diamonds card completes a run of 4 consecutive ranks?",
+  "answer": "6",
+  "pattern": [
+    "diamonds",
+    [
+      4,
+      5,
+      7
+    ]
+  ]
+}

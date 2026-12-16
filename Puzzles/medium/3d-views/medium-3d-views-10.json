@@ -1,0 +1,49 @@
+{
+  "id": "medium-3d-views-10",
+  "category": "3D views",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each number is the height of a stack of cartons. Rows run front to back, columns left to right. Give the skyline heights for right view(s). Read front from left to right and right view from front to back; if both, give front first.",
+  "answer": "[4, 3, 4]",
+  "pattern": [
+    [
+      3,
+      4,
+      2,
+      3
+    ],
+    [
+      3,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      1,
+      4,
+      3
+    ]
+  ],
+  "visual": [
+    [
+      3,
+      4,
+      2,
+      3
+    ],
+    [
+      3,
+      1,
+      2,
+      3
+    ],
+    [
+      1,
+      1,
+      4,
+      3
+    ]
+  ]
+}

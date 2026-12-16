@@ -1,0 +1,10 @@
+{
+  "id": "easy-word-games-3",
+  "category": "Word games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads DUVCK. Cross out positions [2] (count from 1 on the original). What remains?",
+  "answer": "DUCK",
+  "pattern": "DUCK"
+}

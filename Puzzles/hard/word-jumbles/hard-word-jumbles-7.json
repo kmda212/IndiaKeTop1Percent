@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-7",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as OMEYNK?",
+  "answer": "MONKEY",
+  "pattern": [
+    "E",
+    "K",
+    "M",
+    "N",
+    "O",
+    "Y"
+  ],
+  "options": [
+    "MONKEY",
+    "CHERRY",
+    "GARDEN",
+    "LADDER"
+  ]
+}

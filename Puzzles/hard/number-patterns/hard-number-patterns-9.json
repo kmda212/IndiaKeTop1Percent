@@ -1,0 +1,16 @@
+{
+  "id": "hard-number-patterns-9",
+  "category": "Number patterns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Weekly savings in rupees: [27, 34, 46, 63, 85]. The increase grows by the same amount each week. What comes next?",
+  "answer": "112",
+  "pattern": [
+    27,
+    34,
+    46,
+    63,
+    85
+  ]
+}

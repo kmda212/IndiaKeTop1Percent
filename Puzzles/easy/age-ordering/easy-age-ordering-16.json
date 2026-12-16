@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-16",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ali is 15. Noor is 10. Joy is 8. Youngest first, who bats in position 1?",
+  "answer": "Joy",
+  "pattern": [
+    [
+      8,
+      10,
+      15
+    ],
+    0
+  ]
+}

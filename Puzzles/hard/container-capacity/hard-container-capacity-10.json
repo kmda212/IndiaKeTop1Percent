@@ -1,0 +1,14 @@
+{
+  "id": "hard-container-capacity-10",
+  "category": "Container capacity",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A stall has 8000 ml of juice and keeps 850 ml aside. How many full 300 ml bottles can it sell?",
+  "answer": "23",
+  "pattern": [
+    8000,
+    850,
+    300
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-15",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the brush?",
+  "answer": "brown",
+  "pattern": {
+    "brush": "brown",
+    "watch": "red",
+    "key": "pink",
+    "spoon": "purple"
+  },
+  "preview": {
+    "brush": "brown",
+    "watch": "red",
+    "key": "pink",
+    "spoon": "purple"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-19",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['FORK', 'WOLF', 'DUCK', 'SHOP', 'STAR']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "FORK, SHOP",
+  "pattern": [
+    "FORK",
+    "SHOP"
+  ],
+  "visual": [
+    "SHOP",
+    "XXZZ",
+    "ZQQQ",
+    "ZXQX",
+    "ZXQQ",
+    "FORK"
+  ]
+}

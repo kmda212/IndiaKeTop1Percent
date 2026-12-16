@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-17",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['TURTLE', 'RABBIT', 'CAMERA', 'COFFEE', 'WINDOW', 'PARROT', 'FOREST']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CAMERA, RABBIT, TURTLE, WINDOW",
+  "pattern": [
+    "CAMERA",
+    "RABBIT",
+    "TURTLE",
+    "WINDOW"
+  ],
+  "visual": [
+    "XZQQXZ",
+    "XZQXZX",
+    "AREMAC",
+    "WINDOW",
+    "XXXZXX",
+    "TURTLE",
+    "XXZXQQ",
+    "RABBIT"
+  ]
+}

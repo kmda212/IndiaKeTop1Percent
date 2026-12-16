@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-8",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "moonlight, iced tea",
+  "pattern": [
+    "🌙💡",
+    "🧊🍵"
+  ],
+  "visual": "🌙💡 | 🧊🍵",
+  "options": [
+    "egg sandwich, iced tea",
+    "moonlight, iced tea",
+    "raincoat, iced tea",
+    "sunflower, iced tea"
+  ]
+}

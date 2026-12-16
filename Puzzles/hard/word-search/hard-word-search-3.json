@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-3",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['FOREST', 'BRIDGE', 'TICKET', 'POTATO', 'MONKEY', 'PILLOW', 'CANDLE']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CANDLE, FOREST, POTATO, TICKET",
+  "pattern": [
+    "CANDLE",
+    "FOREST",
+    "POTATO",
+    "TICKET"
+  ],
+  "visual": [
+    "ZZZQQQ",
+    "XXZQZQ",
+    "TEKCIT",
+    "TSEROF",
+    "ELDNAC",
+    "ZZXQXZ",
+    "POTATO",
+    "QXXXQQ"
+  ]
+}

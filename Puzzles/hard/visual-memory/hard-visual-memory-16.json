@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-16",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "485",
+  "pattern": [
+    100,
+    214,
+    285,
+    300,
+    485,
+    639,
+    850,
+    854
+  ],
+  "preview": [
+    639,
+    854,
+    214,
+    850,
+    485,
+    285,
+    300,
+    100
+  ],
+  "options": [
+    "882",
+    "845",
+    "428",
+    "485"
+  ]
+}

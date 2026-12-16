@@ -1,0 +1,21 @@
+{
+  "id": "easy-position-memory-11",
+  "category": "Position memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the spoon? Count from 1 on the left.",
+  "answer": "2",
+  "pattern": [
+    "brush",
+    "spoon",
+    "pencil",
+    "bat"
+  ],
+  "preview": [
+    "brush",
+    "spoon",
+    "pencil",
+    "bat"
+  ]
+}

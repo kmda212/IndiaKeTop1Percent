@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-10",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['BUTTER', 'ORANGE', 'PILLOW', 'TURTLE', 'TICKET', 'TOMATO', 'TEMPLE']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BUTTER, TICKET, TOMATO, TURTLE",
+  "pattern": [
+    "BUTTER",
+    "TICKET",
+    "TOMATO",
+    "TURTLE"
+  ],
+  "visual": [
+    "ELTRUT",
+    "RETTUB",
+    "TEKCIT",
+    "XZQXQQ",
+    "XXZXQQ",
+    "TOMATO",
+    "QQZXXZ",
+    "QXZXQZ"
+  ]
+}

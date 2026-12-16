@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-17",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as GERIT?",
+  "answer": "TIGER",
+  "pattern": [
+    "E",
+    "G",
+    "I",
+    "R",
+    "T"
+  ],
+  "options": [
+    "PLANT",
+    "TIGER",
+    "FLUTE",
+    "LEMON"
+  ]
+}

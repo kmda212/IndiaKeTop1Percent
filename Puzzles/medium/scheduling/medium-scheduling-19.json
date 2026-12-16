@@ -1,0 +1,23 @@
+{
+  "id": "medium-scheduling-19",
+  "category": "Scheduling",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each team's available days: [['Saturday', 'Wednesday', 'Tuesday', 'Thursday'], ['Wednesday', 'Friday', 'Monday', 'Sunday']]. Which day works for everyone?",
+  "answer": "Wednesday",
+  "pattern": [
+    [
+      "Friday",
+      "Monday",
+      "Sunday",
+      "Wednesday"
+    ],
+    [
+      "Saturday",
+      "Thursday",
+      "Tuesday",
+      "Wednesday"
+    ]
+  ]
+}

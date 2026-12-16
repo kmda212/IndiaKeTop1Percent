@@ -1,0 +1,14 @@
+{
+  "id": "hard-container-capacity-5",
+  "category": "Container capacity",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A stall has 6000 ml of juice and keeps 1000 ml aside. How many full 1050 ml bottles can it sell?",
+  "answer": "4",
+  "pattern": [
+    6000,
+    1000,
+    1050
+  ]
+}

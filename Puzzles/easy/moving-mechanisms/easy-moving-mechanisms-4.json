@@ -1,0 +1,18 @@
+{
+  "id": "easy-moving-mechanisms-4",
+  "category": "Moving mechanisms",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A puppet's input moves down. Each lever reverses motion; each rod preserves it. Links in order: lever, lever, rod, rod. Which way does the hand move?",
+  "answer": "down",
+  "pattern": [
+    "down",
+    [
+      "lever",
+      "lever",
+      "rod",
+      "rod"
+    ]
+  ]
+}

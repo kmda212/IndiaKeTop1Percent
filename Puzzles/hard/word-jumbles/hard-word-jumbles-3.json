@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-3",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ERDDAL?",
+  "answer": "LADDER",
+  "pattern": [
+    "A",
+    "D",
+    "D",
+    "E",
+    "L",
+    "R"
+  ],
+  "options": [
+    "LADDER",
+    "CARROT",
+    "SCHOOL",
+    "PEPPER"
+  ]
+}

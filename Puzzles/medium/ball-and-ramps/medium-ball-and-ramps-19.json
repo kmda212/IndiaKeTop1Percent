@@ -1,0 +1,21 @@
+{
+  "id": "medium-ball-and-ramps-19",
+  "category": "Ball and ramps",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A marble starts above basket 12. Each ramp shifts it one basket in the arrow direction. Basket numbers increase to the right. Where does it land?",
+  "answer": "10",
+  "pattern": [
+    12,
+    [
+      -1,
+      1,
+      -1,
+      -1,
+      -1,
+      1
+    ]
+  ],
+  "visual": "← → ← ← ← →"
+}

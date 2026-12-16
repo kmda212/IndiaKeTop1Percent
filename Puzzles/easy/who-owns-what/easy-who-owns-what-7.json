@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-7",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Pia', 'Jai', 'Asha'] have one pet each from ['turtle', 'cat', 'fish'], all different. Jai owns either the turtle or the cat. Pia owns the turtle. Who owns the fish?",
+  "answer": "Asha",
+  "pattern": {
+    "Pia": "turtle",
+    "Jai": "cat",
+    "Asha": "fish"
+  }
+}

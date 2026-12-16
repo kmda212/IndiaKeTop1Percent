@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-20",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "apple pie",
+  "pattern": [
+    "🍎🥧"
+  ],
+  "visual": "🍎🥧",
+  "options": [
+    "apple pie",
+    "bookworm",
+    "iced tea",
+    "mushroom pizza"
+  ]
+}

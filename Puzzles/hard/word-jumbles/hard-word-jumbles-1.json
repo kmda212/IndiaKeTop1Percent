@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-1",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as TBSAKE?",
+  "answer": "BASKET",
+  "pattern": [
+    "A",
+    "B",
+    "E",
+    "K",
+    "S",
+    "T"
+  ],
+  "options": [
+    "CHERRY",
+    "TEMPLE",
+    "BASKET",
+    "PILLOW"
+  ]
+}

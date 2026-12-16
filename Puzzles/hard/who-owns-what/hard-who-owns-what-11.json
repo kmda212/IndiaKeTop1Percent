@@ -1,0 +1,16 @@
+{
+  "id": "hard-who-owns-what-11",
+  "category": "Who owns what?",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Dev', 'Joy', 'Ravi', 'Riya', 'Ali'] have one pet each from ['parrot', 'turtle', 'cat', 'rabbit', 'fish'], all different. Ravi owns either the turtle or the cat. Joy owns either the parrot or the turtle. Riya owns either the cat or the rabbit. Dev owns the parrot. Who owns the fish?",
+  "answer": "Ali",
+  "pattern": {
+    "Dev": "parrot",
+    "Joy": "turtle",
+    "Ravi": "cat",
+    "Riya": "rabbit",
+    "Ali": "fish"
+  }
+}

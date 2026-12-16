@@ -1,0 +1,45 @@
+{
+  "id": "easy-colour-and-word-matching-10",
+  "category": "Colour and word matching",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word is printed in its own colour? Each pair shows word then ink.",
+  "answer": "red",
+  "pattern": [
+    [
+      "blue",
+      "orange"
+    ],
+    [
+      "orange",
+      "pink"
+    ],
+    [
+      "pink",
+      "blue"
+    ],
+    [
+      "red",
+      "red"
+    ]
+  ],
+  "visual": [
+    [
+      "red",
+      "red"
+    ],
+    [
+      "pink",
+      "blue"
+    ],
+    [
+      "blue",
+      "orange"
+    ],
+    [
+      "orange",
+      "pink"
+    ]
+  ]
+}

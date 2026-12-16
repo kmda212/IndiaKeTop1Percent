@@ -1,0 +1,11 @@
+{
+  "id": "hard-mirror-images-7",
+  "category": "Mirror images",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign uses symmetric block letters. What will a mirror show from left to right?",
+  "answer": "HWWUHWM",
+  "pattern": "MWHUWWH",
+  "visual": "MWHUWWH"
+}

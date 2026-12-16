@@ -1,0 +1,33 @@
+{
+  "id": "easy-object-tracking-14",
+  "category": "Object tracking",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Swap the cups at each pair of positions shown, in order. Where is the coin now?",
+  "answer": "3",
+  "pattern": [
+    4,
+    [
+      [
+        2,
+        4
+      ],
+      [
+        2,
+        3
+      ]
+    ]
+  ],
+  "preview": "Coin under cup 4 of 4, numbered from 1.",
+  "visual": [
+    [
+      2,
+      4
+    ],
+    [
+      2,
+      3
+    ]
+  ]
+}

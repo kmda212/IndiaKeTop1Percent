@@ -1,0 +1,10 @@
+{
+  "id": "medium-clocks-9",
+  "category": "Clocks",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "The 06:25 train takes 35 minutes. It leaves 5 minutes late. When does it arrive (24-hour time)?",
+  "answer": "07:05",
+  "pattern": "The 06:25 train takes 35 minutes. It leaves 5 minutes late."
+}

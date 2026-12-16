@@ -1,0 +1,21 @@
+{
+  "id": "easy-position-memory-1",
+  "category": "Position memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the bat? Count from 1 on the left.",
+  "answer": "4",
+  "pattern": [
+    "cap",
+    "pen",
+    "book",
+    "bat"
+  ],
+  "preview": [
+    "cap",
+    "pen",
+    "book",
+    "bat"
+  ]
+}

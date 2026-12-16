@@ -1,0 +1,10 @@
+{
+  "id": "medium-codes-and-ciphers-12",
+  "category": "Codes and ciphers",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 13-1-14-7-15.",
+  "answer": "MANGO",
+  "pattern": "MANGO"
+}

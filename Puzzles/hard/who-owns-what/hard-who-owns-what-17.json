@@ -1,0 +1,16 @@
+{
+  "id": "hard-who-owns-what-17",
+  "category": "Who owns what?",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Ali', 'Noor', 'Tara', 'Arun', 'Kiran'] have one pet each from ['fish', 'hamster', 'parrot', 'turtle', 'cat'], all different. Noor owns either the fish or the hamster. Ali owns the fish. Arun owns either the parrot or the turtle. Tara owns either the hamster or the parrot. Who owns the cat?",
+  "answer": "Kiran",
+  "pattern": {
+    "Ali": "fish",
+    "Noor": "hamster",
+    "Tara": "parrot",
+    "Arun": "turtle",
+    "Kiran": "cat"
+  }
+}

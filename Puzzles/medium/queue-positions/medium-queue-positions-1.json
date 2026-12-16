@@ -1,0 +1,15 @@
+{
+  "id": "medium-queue-positions-1",
+  "category": "Queue positions",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "At the ticket counter, 10 people are ahead of Pia and 21 behind her. 4 from the front leave. How many people are now in line, including Pia?",
+  "answer": "28",
+  "pattern": [
+    10,
+    21,
+    4,
+    0
+  ]
+}

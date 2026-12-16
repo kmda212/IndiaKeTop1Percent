@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-1",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as LGSSA?",
+  "answer": "GLASS",
+  "pattern": [
+    "A",
+    "G",
+    "L",
+    "S",
+    "S"
+  ],
+  "options": [
+    "SHOES",
+    "GLASS",
+    "APPLE",
+    "CLOUD"
+  ]
+}

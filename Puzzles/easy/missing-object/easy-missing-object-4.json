@@ -1,0 +1,29 @@
+{
+  "id": "easy-missing-object-4",
+  "category": "Missing object",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What disappeared from the shelf?",
+  "answer": "brush",
+  "pattern": [
+    [
+      "bat",
+      "brush",
+      "cap",
+      "pen"
+    ],
+    "brush"
+  ],
+  "preview": [
+    "pen",
+    "cap",
+    "bat",
+    "brush"
+  ],
+  "visual": [
+    "pen",
+    "cap",
+    "bat"
+  ]
+}

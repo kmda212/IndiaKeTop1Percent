@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-4",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the bag?",
+  "answer": "blue",
+  "pattern": {
+    "cap": "brown",
+    "bat": "black",
+    "pen": "pink",
+    "bag": "blue"
+  },
+  "preview": {
+    "cap": "brown",
+    "bat": "black",
+    "pen": "pink",
+    "bag": "blue"
+  }
+}

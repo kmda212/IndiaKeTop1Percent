@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-10",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the bat?",
+  "answer": "blue",
+  "pattern": {
+    "key": "orange",
+    "spoon": "pink",
+    "bat": "blue",
+    "mug": "red",
+    "cap": "brown",
+    "book": "black"
+  },
+  "preview": {
+    "key": "orange",
+    "spoon": "pink",
+    "bat": "blue",
+    "mug": "red",
+    "cap": "brown",
+    "book": "black"
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-13",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['PILLOW', 'ORANGE', 'TURTLE', 'TEMPLE', 'TOMATO', 'TICKET', 'CAMERA']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "ORANGE, TEMPLE, TICKET, TOMATO",
+  "pattern": [
+    "ORANGE",
+    "TEMPLE",
+    "TICKET",
+    "TOMATO"
+  ],
+  "visual": [
+    "TEMPLE",
+    "TOMATO",
+    "ZZXXZZ",
+    "TEKCIT",
+    "ZXXZXQ",
+    "ZQZQQZ",
+    "XXXXQZ",
+    "ORANGE"
+  ]
+}

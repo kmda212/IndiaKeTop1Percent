@@ -1,0 +1,14 @@
+{
+  "id": "medium-common-sense-5",
+  "category": "Common sense",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "You pass the runner in position 8. Then 5 runners pass you. No other places change. What position are you in?",
+  "answer": "13",
+  "pattern": [
+    8,
+    5,
+    0
+  ]
+}

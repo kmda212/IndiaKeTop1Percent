@@ -1,0 +1,15 @@
+{
+  "id": "easy-everyday-maths-10",
+  "category": "Everyday maths",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ravi buys 3 notebooks at Rs 60 each. How many rupees does he pay?",
+  "answer": "180",
+  "pattern": [
+    60,
+    3,
+    0,
+    0
+  ]
+}

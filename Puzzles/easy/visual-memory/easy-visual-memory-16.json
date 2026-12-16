@@ -1,0 +1,27 @@
+{
+  "id": "easy-visual-memory-16",
+  "category": "Visual memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "890",
+  "pattern": [
+    364,
+    543,
+    810,
+    890
+  ],
+  "preview": [
+    810,
+    890,
+    543,
+    364
+  ],
+  "options": [
+    "162",
+    "700",
+    "890",
+    "601"
+  ]
+}

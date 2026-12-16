@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-14",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "fire truck",
+  "pattern": [
+    "🔥🚚"
+  ],
+  "visual": "🔥🚚",
+  "options": [
+    "banana bread",
+    "fire truck",
+    "mushroom pizza",
+    "snowman"
+  ]
+}

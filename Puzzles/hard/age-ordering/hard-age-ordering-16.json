@@ -1,0 +1,18 @@
+{
+  "id": "hard-age-ordering-16",
+  "category": "Age ordering",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Riya is 6 year(s) older than Arun. Tara is 4 year(s) older than Jai. Arun is 2 year(s) older than Asha. Jai is 2 year(s) older than Riya. Youngest first, who bats in position 5?",
+  "answer": "Tara",
+  "pattern": [
+    [
+      2,
+      6,
+      2,
+      4
+    ],
+    4
+  ]
+}

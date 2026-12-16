@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-4",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the watch?",
+  "answer": "green",
+  "pattern": {
+    "key": "red",
+    "watch": "green",
+    "mug": "brown",
+    "bag": "black",
+    "bat": "pink",
+    "lamp": "blue",
+    "pen": "orange",
+    "book": "purple"
+  },
+  "preview": {
+    "key": "red",
+    "watch": "green",
+    "mug": "brown",
+    "bag": "black",
+    "bat": "pink",
+    "lamp": "blue",
+    "pen": "orange",
+    "book": "purple"
+  }
+}

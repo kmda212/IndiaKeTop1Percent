@@ -1,0 +1,15 @@
+{
+  "id": "medium-rebus-puzzles-12",
+  "category": "Rebus puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Read this word picture as 'X inside Y'. Which two-letter word is hidden inside FLUTE?",
+  "answer": "IN",
+  "pattern": [
+    "FLUTE",
+    "IN",
+    4
+  ],
+  "visual": "FLUTINE"
+}

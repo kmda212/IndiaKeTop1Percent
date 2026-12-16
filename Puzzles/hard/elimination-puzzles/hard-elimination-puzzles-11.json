@@ -1,0 +1,39 @@
+{
+  "id": "hard-elimination-puzzles-11",
+  "category": "Elimination puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which stall is open, vegetarian and strictly below Rs 120? Number from 1: [(137, 'veg', 'open'), (85, 'veg', 'open'), (120, 'veg', 'open'), (101, 'meat', 'open'), (105, 'veg', 'closed')]",
+  "answer": "2",
+  "pattern": [
+    120,
+    [
+      [
+        85,
+        "veg",
+        "open"
+      ],
+      [
+        101,
+        "meat",
+        "open"
+      ],
+      [
+        105,
+        "veg",
+        "closed"
+      ],
+      [
+        120,
+        "veg",
+        "open"
+      ],
+      [
+        137,
+        "veg",
+        "open"
+      ]
+    ]
+  ]
+}

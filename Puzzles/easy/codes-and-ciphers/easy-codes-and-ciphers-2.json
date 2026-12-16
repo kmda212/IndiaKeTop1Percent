@@ -1,0 +1,10 @@
+{
+  "id": "easy-codes-and-ciphers-2",
+  "category": "Codes and ciphers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 11-9-20-5.",
+  "answer": "KITE",
+  "pattern": "KITE"
+}

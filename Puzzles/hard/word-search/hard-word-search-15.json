@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-15",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['MARKET', 'PENCIL', 'BOTTLE', 'TICKET', 'BANANA', 'FOREST', 'LADDER']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BANANA, FOREST, PENCIL, TICKET",
+  "pattern": [
+    "BANANA",
+    "FOREST",
+    "PENCIL",
+    "TICKET"
+  ],
+  "visual": [
+    "ZZQXQZ",
+    "QXZZXZ",
+    "QZXZZX",
+    "FOREST",
+    "QZQZQX",
+    "TEKCIT",
+    "PENCIL",
+    "ANANAB"
+  ]
+}

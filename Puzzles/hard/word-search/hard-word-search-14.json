@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-14",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['GARDEN', 'COFFEE', 'BRIDGE', 'CHERRY', 'FOREST', 'TEMPLE', 'MARKET']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BRIDGE, CHERRY, GARDEN, MARKET",
+  "pattern": [
+    "BRIDGE",
+    "CHERRY",
+    "GARDEN",
+    "MARKET"
+  ],
+  "visual": [
+    "QZZXZQ",
+    "QQXXQQ",
+    "QQQXZX",
+    "BRIDGE",
+    "MARKET",
+    "GARDEN",
+    "ZQQQZZ",
+    "YRREHC"
+  ]
+}

@@ -123,6 +123,55 @@
         explanation: "Neither side print repeats, so the die turned halfway around. The diamond was behind the heart."
       },
       {
+        id: "squares", title: "Counting squares",
+        prompt: "Riya's window has nine square panes. How many squares of all sizes can she trace along the frame?",
+        visual: `<div role="img" aria-label="A window with three rows of three square panes">${grid(["   ", "   ", "   "])}</div>`,
+        choices: ["9", "12", "14", "16"], answer: "14",
+        explanation: "There are 9 single panes, 4 squares made of four panes each and 1 whole window. That's 14 squares."
+      },
+      {
+        id: "areas", title: "Comparing areas",
+        prompt: "Meera wants to cover as much of her living room floor as possible. Which rug should she choose?",
+        visual: `<svg viewBox="0 0 300 125" role="img" aria-label="Rug A: 3 by 3 metres. B: 2 by 5 metres. C: 4 by 2 metres.">
+          <g stroke="#172643" stroke-width="2">
+            <rect x="15" y="27" width="54" height="54" fill="#ffab93"/>
+            <rect x="132" y="9" width="36" height="90" fill="#92e5cd"/>
+            <rect x="222" y="36" width="72" height="36" fill="#ffe17b"/>
+          </g>
+          <g text-anchor="middle" fill="#172643" font-size="14" font-weight="700">
+            <text x="42" y="59">A</text><text x="150" y="59">B</text><text x="258" y="59">C</text>
+            <text x="42" y="119">3 m × 3 m</text><text x="150" y="119">2 m × 5 m</text><text x="258" y="119">4 m × 2 m</text>
+          </g></svg>`,
+        choices: ["Rug A", "Rug B", "Rug C", "All equal"], answer: "Rug B",
+        explanation: "Rug B covers 10 square metres, compared with 9 for A and 8 for C."
+      },
+      {
+        id: "alarm", title: "Alarm clocks",
+        prompt: "Raju sets his alarm for tomorrow morning. How many hours until it rings?",
+        visual: `<svg viewBox="0 0 300 112" role="img" aria-label="Now: 9 pm. Alarm: 7 am tomorrow.">
+          <rect width="300" height="112" rx="16" fill="#172643"/>
+          <path d="M150 18V94" stroke="#536078"/>
+          <g text-anchor="middle" font-weight="750">
+            <g fill="#ffe17b"><text x="75" y="36">NOW</text><text x="225" y="36">ALARM</text></g>
+            <g fill="white" font-size="25"><text x="75" y="78">9:00 PM</text><text x="225" y="78">7:00 AM</text></g>
+          </g></svg>`,
+        choices: ["2 hours", "9 hours", "10 hours", "12 hours"], answer: "10 hours",
+        explanation: "It's 3 hours to midnight, then 7 more until the alarm rings. That's 10 hours."
+      },
+      {
+        id: "colours", title: "Colour and word matching",
+        prompt: "At the school fair, which word on the poster is printed in the colour it names?",
+        visual: `<svg viewBox="0 0 300 120" role="img" aria-label="RED in blue, BLUE in purple, GREEN in green, PURPLE in red">
+          <g font-size="28" text-anchor="middle" font-weight="900">
+            <text x="75" y="40" fill="#1850ce">RED</text>
+            <text x="225" y="40" fill="#8825af">BLUE</text>
+            <text x="75" y="99" fill="#087a36">GREEN</text>
+            <text x="225" y="99" fill="#ce1827">PURPLE</text>
+          </g></svg>`,
+        choices: ["Red", "Blue", "Green", "Purple"], answer: "Green",
+        explanation: "Only GREEN is in green ink. RED is blue, BLUE is purple and PURPLE is red."
+      },
+      {
         id: "fold", title: "Fold the die",
         prompt: "Meera folds this paper pattern with the prints facing out. Which die can she make?",
         visual: `<svg viewBox="-2 -2 244 184" role="img" aria-label="Triangle, heart, circle, diamond in a row. Star above the heart, square below it.">

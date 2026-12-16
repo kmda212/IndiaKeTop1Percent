@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-10",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['ROAD', 'BOAT', 'BEAR', 'FISH', 'LEAF']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "FISH, ROAD",
+  "pattern": [
+    "FISH",
+    "ROAD"
+  ],
+  "visual": [
+    "ROAD",
+    "XQZQ",
+    "FISH",
+    "ZXZX",
+    "QXXX",
+    "ZQXQ"
+  ]
+}

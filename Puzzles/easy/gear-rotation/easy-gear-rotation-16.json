@@ -1,0 +1,15 @@
+{
+  "id": "easy-gear-rotation-16",
+  "category": "Gear rotation",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Meshed gears in a line have [28, 24, 30] teeth. The first turns 60 times clockwise. How many turns does the last make and in which direction?",
+  "answer": "56 clockwise",
+  "pattern": [
+    28,
+    30,
+    3,
+    60
+  ]
+}

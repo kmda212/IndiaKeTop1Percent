@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-1",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the pencil?",
+  "answer": "red",
+  "pattern": {
+    "bat": "purple",
+    "mug": "blue",
+    "cap": "black",
+    "lamp": "orange",
+    "bag": "pink",
+    "key": "green",
+    "pencil": "red",
+    "spoon": "brown"
+  },
+  "preview": {
+    "bat": "purple",
+    "mug": "blue",
+    "cap": "black",
+    "lamp": "orange",
+    "bag": "pink",
+    "key": "green",
+    "pencil": "red",
+    "spoon": "brown"
+  }
+}

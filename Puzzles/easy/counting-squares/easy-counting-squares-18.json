@@ -1,0 +1,15 @@
+{
+  "id": "easy-counting-squares-18",
+  "category": "Counting squares",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Separate windows have these grids of square panes (rows, columns): [[3, 11]]. How many squares of all sizes can you trace in total?",
+  "answer": "62",
+  "pattern": [
+    [
+      3,
+      11
+    ]
+  ]
+}

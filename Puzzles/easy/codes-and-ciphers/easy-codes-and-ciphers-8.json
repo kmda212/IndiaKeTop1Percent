@@ -1,0 +1,10 @@
+{
+  "id": "easy-codes-and-ciphers-8",
+  "category": "Codes and ciphers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 16-1-18-11.",
+  "answer": "PARK",
+  "pattern": "PARK"
+}

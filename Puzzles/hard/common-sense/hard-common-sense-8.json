@@ -1,0 +1,14 @@
+{
+  "id": "hard-common-sense-8",
+  "category": "Common sense",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "You pass the runner in position 6. Then 5 runners pass you. You overtake 5 of them. No other places change. What position are you in?",
+  "answer": "6",
+  "pattern": [
+    6,
+    5,
+    5
+  ]
+}

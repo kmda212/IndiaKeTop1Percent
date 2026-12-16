@@ -1,0 +1,10 @@
+{
+  "id": "easy-codes-and-ciphers-14",
+  "category": "Codes and ciphers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 13-9-12-11.",
+  "answer": "MILK",
+  "pattern": "MILK"
+}

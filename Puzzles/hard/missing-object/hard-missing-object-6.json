@@ -1,0 +1,41 @@
+{
+  "id": "hard-missing-object-6",
+  "category": "Missing object",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What disappeared from the shelf?",
+  "answer": "pen",
+  "pattern": [
+    [
+      "bag",
+      "bat",
+      "book",
+      "key",
+      "lamp",
+      "mug",
+      "pen",
+      "spoon"
+    ],
+    "pen"
+  ],
+  "preview": [
+    "book",
+    "bag",
+    "pen",
+    "lamp",
+    "mug",
+    "bat",
+    "spoon",
+    "key"
+  ],
+  "visual": [
+    "book",
+    "bag",
+    "lamp",
+    "mug",
+    "bat",
+    "spoon",
+    "key"
+  ]
+}

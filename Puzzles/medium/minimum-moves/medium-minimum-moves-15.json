@@ -1,0 +1,16 @@
+{
+  "id": "medium-minimum-moves-15",
+  "category": "Minimum moves",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Books are numbered [3, 5, 4, 1, 2]. What is the minimum number of adjacent swaps to put them in ascending order?",
+  "answer": "7",
+  "pattern": [
+    3,
+    5,
+    4,
+    1,
+    2
+  ]
+}

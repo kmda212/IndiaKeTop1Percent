@@ -1,0 +1,61 @@
+{
+  "id": "hard-colour-and-word-matching-9",
+  "category": "Colour and word matching",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word is printed in its own colour? Each pair shows word then ink.",
+  "answer": "brown",
+  "pattern": [
+    [
+      "black",
+      "orange"
+    ],
+    [
+      "brown",
+      "brown"
+    ],
+    [
+      "green",
+      "red"
+    ],
+    [
+      "orange",
+      "pink"
+    ],
+    [
+      "pink",
+      "green"
+    ],
+    [
+      "red",
+      "black"
+    ]
+  ],
+  "visual": [
+    [
+      "red",
+      "black"
+    ],
+    [
+      "orange",
+      "pink"
+    ],
+    [
+      "brown",
+      "brown"
+    ],
+    [
+      "pink",
+      "green"
+    ],
+    [
+      "green",
+      "red"
+    ],
+    [
+      "black",
+      "orange"
+    ]
+  ]
+}

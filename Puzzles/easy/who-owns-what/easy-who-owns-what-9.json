@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-9",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Joy', 'Jai', 'Dev'] have one pet each from ['parrot', 'fish', 'rabbit'], all different. Joy owns the parrot. Jai owns either the parrot or the fish. Who owns the rabbit?",
+  "answer": "Dev",
+  "pattern": {
+    "Joy": "parrot",
+    "Jai": "fish",
+    "Dev": "rabbit"
+  }
+}

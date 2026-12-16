@@ -1,0 +1,27 @@
+{
+  "id": "easy-change-detection-17",
+  "category": "Change detection",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two objects swapped places? Name them in alphabetical order.",
+  "answer": "lamp, spoon",
+  "pattern": [
+    "lamp",
+    "bag",
+    "key",
+    "spoon"
+  ],
+  "preview": [
+    "lamp",
+    "bag",
+    "key",
+    "spoon"
+  ],
+  "visual": [
+    "spoon",
+    "bag",
+    "key",
+    "lamp"
+  ]
+}

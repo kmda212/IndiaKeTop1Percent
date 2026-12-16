@@ -1,0 +1,15 @@
+{
+  "id": "hard-rebus-puzzles-2",
+  "category": "Rebus puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Read this word picture as 'X inside Y'. Which two-letter word is hidden inside TOMATO?",
+  "answer": "AT",
+  "pattern": [
+    "TOMATO",
+    "AT",
+    3
+  ],
+  "visual": "TOMATATO"
+}

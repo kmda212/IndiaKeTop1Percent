@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-16",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Raj is Mira's father. Mira is Ram's mother. Ram is Sam's father. How is Raj's mother related to Mira?",
+  "answer": "grandmother",
+  "pattern": [
+    [
+      "father",
+      "mother",
+      "father"
+    ],
+    "mother"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-11",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as SHIF?",
+  "answer": "FISH",
+  "pattern": [
+    "F",
+    "H",
+    "I",
+    "S"
+  ],
+  "options": [
+    "STAR",
+    "FISH",
+    "SAND",
+    "TREE"
+  ]
+}

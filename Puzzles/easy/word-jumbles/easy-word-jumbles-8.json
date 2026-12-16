@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-8",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as EPAR?",
+  "answer": "PEAR",
+  "pattern": [
+    "A",
+    "E",
+    "P",
+    "R"
+  ],
+  "options": [
+    "SALT",
+    "MILK",
+    "PEAR",
+    "TREE"
+  ]
+}

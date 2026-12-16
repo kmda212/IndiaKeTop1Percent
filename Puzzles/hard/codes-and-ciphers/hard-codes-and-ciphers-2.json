@@ -1,0 +1,10 @@
+{
+  "id": "hard-codes-and-ciphers-2",
+  "category": "Codes and ciphers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 20-9-3-11-5-20.",
+  "answer": "TICKET",
+  "pattern": "TICKET"
+}

@@ -1,0 +1,13 @@
+{
+  "id": "hard-picture-equations-9",
+  "category": "Picture equations",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "At a stall, 3 × 🥭 + 🍌 costs Rs 58. 4 × 🥭 + 🍌 costs Rs 71. What does one 🍌 cost in rupees?",
+  "answer": "19",
+  "pattern": [
+    13,
+    19
+  ]
+}

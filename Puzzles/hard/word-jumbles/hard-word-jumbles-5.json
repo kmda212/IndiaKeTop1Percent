@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-5",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as LPCIEN?",
+  "answer": "PENCIL",
+  "pattern": [
+    "C",
+    "E",
+    "I",
+    "L",
+    "N",
+    "P"
+  ],
+  "options": [
+    "TURTLE",
+    "PENCIL",
+    "TEMPLE",
+    "CARROT"
+  ]
+}

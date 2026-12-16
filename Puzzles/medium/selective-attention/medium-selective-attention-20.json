@@ -1,0 +1,37 @@
+{
+  "id": "medium-selective-attention-20",
+  "category": "Selective attention",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many red passes did you see?",
+  "answer": "1",
+  "pattern": [
+    "red shot",
+    "blue pass",
+    "blue pass",
+    "blue pass",
+    "red shot",
+    "red pass",
+    "red shot",
+    "blue shot",
+    "red shot",
+    "blue shot",
+    "blue pass",
+    "red shot"
+  ],
+  "preview": [
+    "red shot",
+    "blue pass",
+    "blue pass",
+    "blue pass",
+    "red shot",
+    "red pass",
+    "red shot",
+    "blue shot",
+    "red shot",
+    "blue shot",
+    "blue pass",
+    "red shot"
+  ]
+}

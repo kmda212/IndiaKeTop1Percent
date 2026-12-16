@@ -1,0 +1,10 @@
+{
+  "id": "easy-word-games-15",
+  "category": "Word games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads SCHOP. Cross out positions [1] (count from 1 on the original). What remains?",
+  "answer": "SHOP",
+  "pattern": "SHOP"
+}

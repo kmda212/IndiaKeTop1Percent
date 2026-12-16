@@ -1,0 +1,10 @@
+{
+  "id": "medium-word-games-11",
+  "category": "Word games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads SHBEEKP. Cross out positions [2, 5] (count from 1 on the original). What remains?",
+  "answer": "SHEEP",
+  "pattern": "SHEEP"
+}

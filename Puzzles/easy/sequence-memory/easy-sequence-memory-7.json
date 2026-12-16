@@ -1,0 +1,21 @@
+{
+  "id": "easy-sequence-memory-7",
+  "category": "Sequence memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Who arrived in position 3 at the bakery?",
+  "answer": "Noor",
+  "pattern": [
+    "Riya",
+    "Ali",
+    "Noor",
+    "Jai"
+  ],
+  "preview": [
+    "Riya",
+    "Ali",
+    "Noor",
+    "Jai"
+  ]
+}

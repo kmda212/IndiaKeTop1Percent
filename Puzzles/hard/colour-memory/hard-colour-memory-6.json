@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-6",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the key?",
+  "answer": "orange",
+  "pattern": {
+    "brush": "black",
+    "pen": "blue",
+    "pencil": "green",
+    "bat": "purple",
+    "watch": "brown",
+    "mug": "pink",
+    "key": "orange",
+    "lamp": "red"
+  },
+  "preview": {
+    "brush": "black",
+    "pen": "blue",
+    "pencil": "green",
+    "bat": "purple",
+    "watch": "brown",
+    "mug": "pink",
+    "key": "orange",
+    "lamp": "red"
+  }
+}

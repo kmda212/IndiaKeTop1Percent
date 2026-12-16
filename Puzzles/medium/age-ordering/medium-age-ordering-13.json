@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-13",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Riya is 4 year(s) older than Noor. Arun is 5 year(s) older than Riya. Noor is 5 year(s) older than Joy. Youngest first, who bats in position 1?",
+  "answer": "Joy",
+  "pattern": [
+    [
+      5,
+      4,
+      5
+    ],
+    0
+  ]
+}

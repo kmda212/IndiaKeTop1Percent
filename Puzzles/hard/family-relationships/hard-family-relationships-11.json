@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-11",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Mira is Sam's mother. Jay is Mira's father. Dev is Jay's father. How is Dev's brother's son related to Jay?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "mother",
+      "father",
+      "father"
+    ],
+    "brother's son"
+  ]
+}

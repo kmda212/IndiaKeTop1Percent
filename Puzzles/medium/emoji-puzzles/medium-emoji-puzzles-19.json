@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-19",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "milk chocolate, strawberry ice cream",
+  "pattern": [
+    "🥛🍫",
+    "🍓🍦"
+  ],
+  "visual": "🥛🍫 | 🍓🍦",
+  "options": [
+    "milk chocolate, carrot cake",
+    "milk chocolate, snowman",
+    "milk chocolate, strawberry ice cream",
+    "peanut butter, strawberry ice cream"
+  ]
+}

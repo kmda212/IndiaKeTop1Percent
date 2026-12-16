@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-8",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['BEAR', 'FORK', 'FISH', 'BALL', 'RAIN']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BALL, RAIN",
+  "pattern": [
+    "BALL",
+    "RAIN"
+  ],
+  "visual": [
+    "RAIN",
+    "ZXQZ",
+    "ZQXX",
+    "XXXQ",
+    "BALL",
+    "ZZQX"
+  ]
+}

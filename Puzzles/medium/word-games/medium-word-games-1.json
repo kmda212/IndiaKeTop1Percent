@@ -1,0 +1,10 @@
+{
+  "id": "medium-word-games-1",
+  "category": "Word games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads LIGPHHT. Cross out positions [3, 5] (count from 1 on the original). What remains?",
+  "answer": "LIGHT",
+  "pattern": "LIGHT"
+}

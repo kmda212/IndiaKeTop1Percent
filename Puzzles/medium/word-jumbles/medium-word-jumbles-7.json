@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-7",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as TAELP?",
+  "answer": "PLATE",
+  "pattern": [
+    "A",
+    "E",
+    "L",
+    "P",
+    "T"
+  ],
+  "options": [
+    "GREEN",
+    "PLATE",
+    "CHAIR",
+    "TIGER"
+  ]
+}

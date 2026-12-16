@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-6",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['TRAIN', 'SHIRT', 'LIGHT', 'CLOUD', 'MANGO', 'PLANT']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CLOUD, LIGHT, SHIRT",
+  "pattern": [
+    "CLOUD",
+    "LIGHT",
+    "SHIRT"
+  ],
+  "visual": [
+    "SHIRT",
+    "LIGHT",
+    "QXXQQ",
+    "ZXXXZ",
+    "QQQXZ",
+    "CLOUD",
+    "XZQXX"
+  ]
+}

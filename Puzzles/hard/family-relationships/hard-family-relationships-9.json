@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-9",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Uma is Sam's mother. Tara is Raj's mother. Raj is Uma's father. How is Tara's father related to Raj?",
+  "answer": "grandfather",
+  "pattern": [
+    [
+      "mother",
+      "father",
+      "mother"
+    ],
+    "father"
+  ]
+}

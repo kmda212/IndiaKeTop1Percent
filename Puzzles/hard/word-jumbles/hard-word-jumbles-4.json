@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-4",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as CFFEEO?",
+  "answer": "COFFEE",
+  "pattern": [
+    "C",
+    "E",
+    "E",
+    "F",
+    "F",
+    "O"
+  ],
+  "options": [
+    "MONKEY",
+    "ORANGE",
+    "COFFEE",
+    "FLOWER"
+  ]
+}

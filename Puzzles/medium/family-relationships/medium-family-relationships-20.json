@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-20",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Pia is Mira's mother. Mira is Sam's mother. How is Pia's brother's son related to Mira?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "mother",
+      "mother"
+    ],
+    "brother's son"
+  ]
+}

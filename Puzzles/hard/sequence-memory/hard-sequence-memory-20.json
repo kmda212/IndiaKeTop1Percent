@@ -1,0 +1,29 @@
+{
+  "id": "hard-sequence-memory-20",
+  "category": "Sequence memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Who arrived in position 7 at the bakery?",
+  "answer": "Noor",
+  "pattern": [
+    "Joy",
+    "Kiran",
+    "Pia",
+    "Riya",
+    "Asha",
+    "Ali",
+    "Noor",
+    "Ravi"
+  ],
+  "preview": [
+    "Joy",
+    "Kiran",
+    "Pia",
+    "Riya",
+    "Asha",
+    "Ali",
+    "Noor",
+    "Ravi"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-19",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as RSOHE?",
+  "answer": "HORSE",
+  "pattern": [
+    "E",
+    "H",
+    "O",
+    "R",
+    "S"
+  ],
+  "options": [
+    "HORSE",
+    "SHIRT",
+    "BREAD",
+    "TRAIN"
+  ]
+}

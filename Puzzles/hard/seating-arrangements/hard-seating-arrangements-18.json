@@ -1,0 +1,17 @@
+{
+  "id": "hard-seating-arrangements-18",
+  "category": "Seating arrangements",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "At the cinema: Jai is immediately left of Joy. Riya is immediately left of Jai. Asha is immediately left of Pia. Joy is immediately left of Asha. Tara is immediately left of Riya. Who sits in seat 3 from the left?",
+  "answer": "Jai",
+  "pattern": [
+    "Tara",
+    "Riya",
+    "Jai",
+    "Joy",
+    "Asha",
+    "Pia"
+  ]
+}

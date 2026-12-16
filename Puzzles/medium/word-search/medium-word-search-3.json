@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-3",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['SHIRT', 'TIGER', 'APPLE', 'MANGO', 'CLOCK', 'LIGHT']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "LIGHT, MANGO, SHIRT",
+  "pattern": [
+    "LIGHT",
+    "MANGO",
+    "SHIRT"
+  ],
+  "visual": [
+    "TRIHS",
+    "QZXXX",
+    "LIGHT",
+    "ZQZZZ",
+    "OGNAM",
+    "XZXZZ",
+    "ZZZXZ"
+  ]
+}

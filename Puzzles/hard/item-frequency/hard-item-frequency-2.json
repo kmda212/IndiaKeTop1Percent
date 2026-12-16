@@ -1,0 +1,16 @@
+{
+  "id": "hard-item-frequency-2",
+  "category": "Item frequency",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which drink sold most? Orders: coffee, milk, water, water, milk, milk, coffee, milk, coffee, tea, tea, milk, coffee, coffee, tea, coffee, water, water, water, water, water, coffee, water, soda, tea, water, soda",
+  "answer": "water",
+  "pattern": [
+    2,
+    4,
+    5,
+    7,
+    9
+  ]
+}

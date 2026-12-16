@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-19",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Asha', 'Ravi', 'Ali'] have one pet each from ['fish', 'dog', 'cat'], all different. Ravi owns either the fish or the dog. Asha owns the fish. Who owns the cat?",
+  "answer": "Ali",
+  "pattern": {
+    "Asha": "fish",
+    "Ravi": "dog",
+    "Ali": "cat"
+  }
+}

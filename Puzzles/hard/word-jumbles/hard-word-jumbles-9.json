@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-9",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as OOCHLS?",
+  "answer": "SCHOOL",
+  "pattern": [
+    "C",
+    "H",
+    "L",
+    "O",
+    "O",
+    "S"
+  ],
+  "options": [
+    "FOREST",
+    "PILLOW",
+    "BOTTLE",
+    "SCHOOL"
+  ]
+}

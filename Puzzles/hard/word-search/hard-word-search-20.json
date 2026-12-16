@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-20",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['WINDOW', 'ORANGE', 'CANDLE', 'TOMATO', 'BRIDGE', 'RABBIT', 'PENCIL']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BRIDGE, ORANGE, PENCIL, WINDOW",
+  "pattern": [
+    "BRIDGE",
+    "ORANGE",
+    "PENCIL",
+    "WINDOW"
+  ],
+  "visual": [
+    "LICNEP",
+    "WODNIW",
+    "QQXQXX",
+    "BRIDGE",
+    "QXXXXQ",
+    "EGNARO",
+    "XZQXQX",
+    "ZZXQXQ"
+  ]
+}

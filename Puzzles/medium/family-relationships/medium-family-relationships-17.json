@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-17",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Dev is Sam's father. Mira is Dev's mother. How is Mira's father related to Dev?",
+  "answer": "grandfather",
+  "pattern": [
+    [
+      "father",
+      "mother"
+    ],
+    "father"
+  ]
+}

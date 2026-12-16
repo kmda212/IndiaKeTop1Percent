@@ -1,0 +1,53 @@
+{
+  "id": "hard-spot-the-difference-17",
+  "category": "Spot the difference",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Compare the two price lists. Which positions changed? Count from 1 in order.",
+  "answer": "[3, 4, 7]",
+  "pattern": [
+    [
+      55,
+      26,
+      52,
+      31,
+      33,
+      38,
+      61,
+      51
+    ],
+    [
+      55,
+      26,
+      53,
+      35,
+      33,
+      38,
+      63,
+      51
+    ]
+  ],
+  "visual": [
+    [
+      55,
+      26,
+      52,
+      31,
+      33,
+      38,
+      61,
+      51
+    ],
+    [
+      55,
+      26,
+      53,
+      35,
+      33,
+      38,
+      63,
+      51
+    ]
+  ]
+}

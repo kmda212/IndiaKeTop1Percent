@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-12",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Raj is Dev's father. Ram is Sam's father. Dev is Ram's father. How is Raj's mother related to Dev?",
+  "answer": "grandmother",
+  "pattern": [
+    [
+      "father",
+      "father",
+      "father"
+    ],
+    "mother"
+  ]
+}

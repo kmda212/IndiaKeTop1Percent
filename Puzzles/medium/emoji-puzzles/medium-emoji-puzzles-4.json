@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-4",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "moonlight, starfish",
+  "pattern": [
+    "🌙💡",
+    "⭐🐟"
+  ],
+  "visual": "🌙💡 | ⭐🐟",
+  "options": [
+    "banana bread, starfish",
+    "moonlight, peanut butter",
+    "moonlight, starfish",
+    "moonlight, sunflower"
+  ]
+}

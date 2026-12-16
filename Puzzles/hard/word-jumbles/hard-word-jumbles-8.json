@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-8",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as OTPATO?",
+  "answer": "POTATO",
+  "pattern": [
+    "A",
+    "O",
+    "O",
+    "P",
+    "T",
+    "T"
+  ],
+  "options": [
+    "CAMERA",
+    "COFFEE",
+    "PILLOW",
+    "POTATO"
+  ]
+}

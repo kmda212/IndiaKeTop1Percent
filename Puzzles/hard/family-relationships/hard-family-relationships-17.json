@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-17",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Dev is Pia's father. Jay is Dev's father. Pia is Sam's mother. How is Jay's sister's son related to Dev?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "mother",
+      "father",
+      "father"
+    ],
+    "sister's son"
+  ]
+}

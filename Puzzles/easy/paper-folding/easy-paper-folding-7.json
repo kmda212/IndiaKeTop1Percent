@@ -1,0 +1,15 @@
+{
+  "id": "easy-paper-folding-7",
+  "category": "Paper folding",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Fold paper in half 4 time(s) and punch 3 holes through all layers. No holes overlap or touch folds. How many holes when fully open?",
+  "answer": "48",
+  "pattern": [
+    4,
+    3,
+    0,
+    0
+  ]
+}

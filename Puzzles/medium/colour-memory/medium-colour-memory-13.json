@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-13",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the pencil?",
+  "answer": "pink",
+  "pattern": {
+    "pencil": "pink",
+    "bag": "green",
+    "watch": "blue",
+    "mug": "orange",
+    "cap": "purple",
+    "pen": "black"
+  },
+  "preview": {
+    "pencil": "pink",
+    "bag": "green",
+    "watch": "blue",
+    "mug": "orange",
+    "cap": "purple",
+    "pen": "black"
+  }
+}

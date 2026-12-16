@@ -1,0 +1,15 @@
+{
+  "id": "medium-who-owns-what-8",
+  "category": "Who owns what?",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Tara', 'Jai', 'Kiran', 'Riya'] have one pet each from ['dog', 'rabbit', 'cat', 'fish'], all different. Kiran owns either the rabbit or the cat. Jai owns either the dog or the rabbit. Tara owns the dog. Who owns the fish?",
+  "answer": "Riya",
+  "pattern": {
+    "Tara": "dog",
+    "Jai": "rabbit",
+    "Kiran": "cat",
+    "Riya": "fish"
+  }
+}

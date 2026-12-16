@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-9",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the bat?",
+  "answer": "red",
+  "pattern": {
+    "cap": "pink",
+    "bag": "purple",
+    "bat": "red",
+    "pen": "green"
+  },
+  "preview": {
+    "cap": "pink",
+    "bag": "purple",
+    "bat": "red",
+    "pen": "green"
+  }
+}

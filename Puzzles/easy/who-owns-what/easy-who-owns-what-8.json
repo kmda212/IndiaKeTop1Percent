@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-8",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Kiran', 'Ali', 'Joy'] have one pet each from ['parrot', 'turtle', 'hamster'], all different. Kiran owns the parrot. Ali owns either the parrot or the turtle. Who owns the hamster?",
+  "answer": "Joy",
+  "pattern": {
+    "Kiran": "parrot",
+    "Ali": "turtle",
+    "Joy": "hamster"
+  }
+}

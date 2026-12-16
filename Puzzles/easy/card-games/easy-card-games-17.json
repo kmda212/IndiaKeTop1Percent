@@ -1,0 +1,16 @@
+{
+  "id": "easy-card-games-17",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your hearts are [9, 7]. Which hearts card completes a run of 3 consecutive ranks?",
+  "answer": "8",
+  "pattern": [
+    "hearts",
+    [
+      7,
+      9
+    ]
+  ]
+}

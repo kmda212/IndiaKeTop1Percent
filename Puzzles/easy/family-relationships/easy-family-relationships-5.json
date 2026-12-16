@@ -1,0 +1,15 @@
+{
+  "id": "easy-family-relationships-5",
+  "category": "Family relationships",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Tara is Sam's mother. How is Tara's brother related to Sam?",
+  "answer": "uncle",
+  "pattern": [
+    [
+      "mother"
+    ],
+    "brother"
+  ]
+}

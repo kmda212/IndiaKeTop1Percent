@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-20",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Dev is 15. Noor is 6. Ali is 21. Youngest first, who bats in position 1?",
+  "answer": "Noor",
+  "pattern": [
+    [
+      6,
+      15,
+      21
+    ],
+    0
+  ]
+}

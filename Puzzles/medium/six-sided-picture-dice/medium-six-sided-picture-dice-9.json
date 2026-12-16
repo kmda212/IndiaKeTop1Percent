@@ -1,0 +1,28 @@
+{
+  "id": "medium-six-sided-picture-dice-9",
+  "category": "Six-sided picture dice",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A die starts with these faces: top, front, right, bottom, back, left. Roll one quarter turn each: right, towards (front faces you). What ends on top?",
+  "answer": "♫",
+  "pattern": [
+    [
+      "  ♥",
+      "☂ ☀ ☘ ♫",
+      "  ▲"
+    ],
+    [
+      "right",
+      "towards"
+    ]
+  ],
+  "visual": [
+    "♥",
+    "☀",
+    "☘",
+    "▲",
+    "♫",
+    "☂"
+  ]
+}

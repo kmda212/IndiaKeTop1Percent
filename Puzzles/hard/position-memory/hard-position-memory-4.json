@@ -1,0 +1,29 @@
+{
+  "id": "hard-position-memory-4",
+  "category": "Position memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the cap? Count from 1 on the left.",
+  "answer": "8",
+  "pattern": [
+    "pen",
+    "bat",
+    "brush",
+    "key",
+    "lamp",
+    "spoon",
+    "mug",
+    "cap"
+  ],
+  "preview": [
+    "pen",
+    "bat",
+    "brush",
+    "key",
+    "lamp",
+    "spoon",
+    "mug",
+    "cap"
+  ]
+}

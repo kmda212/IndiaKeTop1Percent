@@ -1,0 +1,10 @@
+{
+  "id": "hard-clocks-16",
+  "category": "Clocks",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The 06:15 train takes 20 minutes. It leaves 7 minutes late. Add a further 16 minutes for an unscheduled stop. When does it arrive (24-hour time)?",
+  "answer": "06:58",
+  "pattern": "The 06:15 train takes 20 minutes. It leaves 7 minutes late. Add a further 16 minutes for an unscheduled stop."
+}

@@ -1,0 +1,31 @@
+{
+  "id": "medium-visual-memory-10",
+  "category": "Visual memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "342",
+  "pattern": [
+    182,
+    342,
+    407,
+    525,
+    605,
+    680
+  ],
+  "preview": [
+    680,
+    182,
+    525,
+    342,
+    407,
+    605
+  ],
+  "options": [
+    "678",
+    "157",
+    "342",
+    "240"
+  ]
+}

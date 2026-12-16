@@ -1,0 +1,25 @@
+{
+  "id": "medium-position-memory-10",
+  "category": "Position memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the pen? Count from 1 on the left.",
+  "answer": "6",
+  "pattern": [
+    "bat",
+    "lamp",
+    "pencil",
+    "brush",
+    "mug",
+    "pen"
+  ],
+  "preview": [
+    "bat",
+    "lamp",
+    "pencil",
+    "brush",
+    "mug",
+    "pen"
+  ]
+}

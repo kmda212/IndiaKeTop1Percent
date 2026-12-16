@@ -1,0 +1,29 @@
+{
+  "id": "medium-shadow-matching-3",
+  "category": "Shadow matching",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Light shines straight through this block tower onto a screen behind it. Which digits give the shadow heights from left to right?",
+  "answer": "41344",
+  "pattern": [
+    4,
+    1,
+    3,
+    4,
+    4
+  ],
+  "visual": [
+    ".....",
+    "█..██",
+    "█.███",
+    "█.███",
+    "█████"
+  ],
+  "options": [
+    "41343",
+    "41344",
+    "41444",
+    "51344"
+  ]
+}

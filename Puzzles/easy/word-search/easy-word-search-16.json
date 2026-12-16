@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-16",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['PARK', 'CORN', 'FISH', 'BIKE', 'HAND']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BIKE, FISH",
+  "pattern": [
+    "BIKE",
+    "FISH"
+  ],
+  "visual": [
+    "FISH",
+    "BIKE",
+    "QZQX",
+    "ZXZX",
+    "XXZQ",
+    "ZZZZ"
+  ]
+}

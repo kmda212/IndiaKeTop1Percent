@@ -1,0 +1,13 @@
+{
+  "id": "easy-picture-equations-4",
+  "category": "Picture equations",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "At a stall, 1 × 🥭 + 🍌 costs Rs 10. 2 × 🥭 + 🍌 costs Rs 18. What does one 🍌 cost in rupees?",
+  "answer": "2",
+  "pattern": [
+    8,
+    2
+  ]
+}

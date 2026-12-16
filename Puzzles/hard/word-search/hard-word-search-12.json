@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-12",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['CARROT', 'BANANA', 'TURTLE', 'GARDEN', 'BRIDGE', 'COFFEE', 'POTATO']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BRIDGE, COFFEE, GARDEN, POTATO",
+  "pattern": [
+    "BRIDGE",
+    "COFFEE",
+    "GARDEN",
+    "POTATO"
+  ],
+  "visual": [
+    "POTATO",
+    "EEFFOC",
+    "NEDRAG",
+    "XZXXQX",
+    "ZZQZQX",
+    "EGDIRB",
+    "XXZQQQ",
+    "ZZZZQX"
+  ]
+}

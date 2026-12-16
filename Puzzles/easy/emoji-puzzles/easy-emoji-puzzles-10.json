@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-10",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "iced tea",
+  "pattern": [
+    "🧊🍵"
+  ],
+  "visual": "🧊🍵",
+  "options": [
+    "carrot cake",
+    "garlic bread",
+    "iced tea",
+    "mango juice"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "id": "hard-missing-piece-4",
+  "category": "Missing piece",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A broken tile edge is shown left to right. Match each tip with its opposite (▲ with ▼ and vice versa). Give the missing edge left to right.",
+  "answer": "▲▲▲▲▼▲▼",
+  "pattern": "▼▼▼▼▲▼▲",
+  "visual": "▼▼▼▼▲▼▲"
+}

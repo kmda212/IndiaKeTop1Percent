@@ -1,0 +1,15 @@
+{
+  "id": "medium-rebus-puzzles-4",
+  "category": "Rebus puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Read this word picture as 'X inside Y'. Which two-letter word is hidden inside LIGHT?",
+  "answer": "ON",
+  "pattern": [
+    "LIGHT",
+    "ON",
+    3
+  ],
+  "visual": "LIGONHT"
+}

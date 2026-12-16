@@ -1,0 +1,15 @@
+{
+  "id": "easy-queue-positions-4",
+  "category": "Queue positions",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "At the ticket counter, 4 people are ahead of Pia and 5 behind her. How many people are now in line, including Pia?",
+  "answer": "10",
+  "pattern": [
+    4,
+    5,
+    0,
+    0
+  ]
+}

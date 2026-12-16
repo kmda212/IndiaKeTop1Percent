@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-9",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['TREE', 'PARK', 'BELL', 'BEAR', 'RICE']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BEAR, PARK",
+  "pattern": [
+    "BEAR",
+    "PARK"
+  ],
+  "visual": [
+    "ZZZX",
+    "XQXX",
+    "QZXX",
+    "BEAR",
+    "QXQZ",
+    "PARK"
+  ]
+}

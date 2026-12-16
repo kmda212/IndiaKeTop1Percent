@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-5",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "raincoat",
+  "pattern": [
+    "🌧🧥"
+  ],
+  "visual": "🌧🧥",
+  "options": [
+    "apple pie",
+    "fire truck",
+    "houseboat",
+    "raincoat"
+  ]
+}

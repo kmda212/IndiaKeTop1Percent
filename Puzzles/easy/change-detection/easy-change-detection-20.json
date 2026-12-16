@@ -1,0 +1,27 @@
+{
+  "id": "easy-change-detection-20",
+  "category": "Change detection",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two objects swapped places? Name them in alphabetical order.",
+  "answer": "mug, pencil",
+  "pattern": [
+    "brush",
+    "pencil",
+    "lamp",
+    "mug"
+  ],
+  "preview": [
+    "brush",
+    "pencil",
+    "lamp",
+    "mug"
+  ],
+  "visual": [
+    "brush",
+    "mug",
+    "lamp",
+    "pencil"
+  ]
+}

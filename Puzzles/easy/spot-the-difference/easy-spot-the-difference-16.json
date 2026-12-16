@@ -1,0 +1,45 @@
+{
+  "id": "easy-spot-the-difference-16",
+  "category": "Spot the difference",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Compare the two price lists. Which positions changed? Count from 1 in order.",
+  "answer": "[1]",
+  "pattern": [
+    [
+      32,
+      21,
+      48,
+      70,
+      24,
+      55
+    ],
+    [
+      36,
+      21,
+      48,
+      70,
+      24,
+      55
+    ]
+  ],
+  "visual": [
+    [
+      32,
+      21,
+      48,
+      70,
+      24,
+      55
+    ],
+    [
+      36,
+      21,
+      48,
+      70,
+      24,
+      55
+    ]
+  ]
+}

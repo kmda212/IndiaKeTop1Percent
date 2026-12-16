@@ -1,0 +1,10 @@
+{
+  "id": "easy-word-games-14",
+  "category": "Word games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads BIKEZ. Cross out positions [4] (count from 1 on the original). What remains?",
+  "answer": "BIKE",
+  "pattern": "BIKE"
+}

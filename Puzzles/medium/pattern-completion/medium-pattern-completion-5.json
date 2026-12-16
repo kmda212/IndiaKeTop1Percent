@@ -1,0 +1,16 @@
+{
+  "id": "medium-pattern-completion-5",
+  "category": "Pattern completion",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "The bracelet repeats every 4 beads. Which bead comes next?",
+  "answer": "◆",
+  "pattern": [
+    "▲",
+    "★",
+    "◆",
+    "☀"
+  ],
+  "visual": "▲ ★ ◆ ☀ ▲ ★ ◆ ☀ ▲ ★"
+}

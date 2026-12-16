@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-1",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['FORK', 'MOON', 'CORN', 'HAND', 'PEAR']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CORN, MOON",
+  "pattern": [
+    "CORN",
+    "MOON"
+  ],
+  "visual": [
+    "XXZX",
+    "CORN",
+    "MOON",
+    "QQZX",
+    "QXXZ",
+    "QQZX"
+  ]
+}

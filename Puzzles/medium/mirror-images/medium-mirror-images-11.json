@@ -1,0 +1,11 @@
+{
+  "id": "medium-mirror-images-11",
+  "category": "Mirror images",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign uses symmetric block letters. What will a mirror show from left to right?",
+  "answer": "AWIWOY",
+  "pattern": "YOWIWA",
+  "visual": "YOWIWA"
+}

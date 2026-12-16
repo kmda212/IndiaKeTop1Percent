@@ -1,0 +1,16 @@
+{
+  "id": "hard-dice-10",
+  "category": "Numbered dice",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many spaces does Kabir move? Add the top faces, then subtract the smallest face shown once.",
+  "answer": "18",
+  "pattern": [
+    1,
+    6,
+    6,
+    6
+  ],
+  "visual": "⚅ ⚅ ⚅ ⚀"
+}

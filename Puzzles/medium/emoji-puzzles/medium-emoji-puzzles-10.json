@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-10",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "egg sandwich, raincoat",
+  "pattern": [
+    "🥚🥪",
+    "🌧🧥"
+  ],
+  "visual": "🥚🥪 | 🌧🧥",
+  "options": [
+    "egg sandwich, moonlight",
+    "egg sandwich, raincoat",
+    "moonlight, raincoat",
+    "potato fries, raincoat"
+  ]
+}

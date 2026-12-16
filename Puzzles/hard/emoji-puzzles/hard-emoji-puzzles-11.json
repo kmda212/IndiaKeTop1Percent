@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-11",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "potato fries, strawberry ice cream, starfish",
+  "pattern": [
+    "🥔🍟",
+    "🍓🍦",
+    "⭐🐟"
+  ],
+  "visual": "🥔🍟 | 🍓🍦 | ⭐🐟",
+  "options": [
+    "apple pie, strawberry ice cream, starfish",
+    "potato fries, honeybee, starfish",
+    "potato fries, strawberry ice cream, raincoat",
+    "potato fries, strawberry ice cream, starfish"
+  ]
+}

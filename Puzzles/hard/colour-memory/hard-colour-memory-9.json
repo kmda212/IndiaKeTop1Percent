@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-9",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the lamp?",
+  "answer": "purple",
+  "pattern": {
+    "watch": "brown",
+    "book": "red",
+    "pencil": "black",
+    "spoon": "blue",
+    "lamp": "purple",
+    "brush": "pink",
+    "bat": "orange",
+    "cap": "green"
+  },
+  "preview": {
+    "watch": "brown",
+    "book": "red",
+    "pencil": "black",
+    "spoon": "blue",
+    "lamp": "purple",
+    "brush": "pink",
+    "bat": "orange",
+    "cap": "green"
+  }
+}

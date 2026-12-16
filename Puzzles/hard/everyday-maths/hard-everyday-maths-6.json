@@ -1,0 +1,15 @@
+{
+  "id": "hard-everyday-maths-6",
+  "category": "Everyday maths",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ravi buys 24 notebooks at Rs 125 each. He gets 30% off the books. Delivery costs another Rs 24. How many rupees does he pay?",
+  "answer": "2124",
+  "pattern": [
+    125,
+    24,
+    30,
+    24
+  ]
+}

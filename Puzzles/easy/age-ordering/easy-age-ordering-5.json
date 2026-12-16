@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-5",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Riya is 8. Ravi is 14. Pia is 6. Youngest first, who bats in position 3?",
+  "answer": "Ravi",
+  "pattern": [
+    [
+      6,
+      8,
+      14
+    ],
+    2
+  ]
+}

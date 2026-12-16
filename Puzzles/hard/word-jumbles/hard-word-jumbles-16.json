@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-16",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as DNOWWI?",
+  "answer": "WINDOW",
+  "pattern": [
+    "D",
+    "I",
+    "N",
+    "O",
+    "W",
+    "W"
+  ],
+  "options": [
+    "CANDLE",
+    "WINDOW",
+    "RABBIT",
+    "ORANGE"
+  ]
+}

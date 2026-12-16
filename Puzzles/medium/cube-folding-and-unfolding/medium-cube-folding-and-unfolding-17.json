@@ -1,0 +1,25 @@
+{
+  "id": "medium-cube-folding-and-unfolding-17",
+  "category": "Cube folding and unfolding",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Fold this net with prints outside. Which triple can you see together in order (top, front, right) after rotating the cube? Ignore print orientation.",
+  "answer": "♫●♥",
+  "pattern": [
+    "  ★",
+    "☂ ▲ ♥ ●",
+    "  ♫"
+  ],
+  "visual": [
+    "  ★",
+    "☂ ▲ ♥ ●",
+    "  ♫"
+  ],
+  "options": [
+    "★●♥",
+    "♫●☂",
+    "♫●♥",
+    "♫★♥"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-14",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as PAPEL?",
+  "answer": "APPLE",
+  "pattern": [
+    "A",
+    "E",
+    "L",
+    "P",
+    "P"
+  ],
+  "options": [
+    "APPLE",
+    "SHEEP",
+    "GREEN",
+    "PLATE"
+  ]
+}

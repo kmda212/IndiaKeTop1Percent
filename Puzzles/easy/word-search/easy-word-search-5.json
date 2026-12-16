@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-5",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['TREE', 'DOOR', 'BIRD', 'BOOK', 'BEAR']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BEAR, DOOR",
+  "pattern": [
+    "BEAR",
+    "DOOR"
+  ],
+  "visual": [
+    "BEAR",
+    "QZXX",
+    "ZXQQ",
+    "DOOR",
+    "XZXZ",
+    "QZQQ"
+  ]
+}

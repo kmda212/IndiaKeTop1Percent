@@ -1,0 +1,29 @@
+{
+  "id": "hard-position-memory-14",
+  "category": "Position memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the book? Count from 1 on the left.",
+  "answer": "4",
+  "pattern": [
+    "watch",
+    "brush",
+    "pencil",
+    "book",
+    "key",
+    "pen",
+    "bat",
+    "lamp"
+  ],
+  "preview": [
+    "watch",
+    "brush",
+    "pencil",
+    "book",
+    "key",
+    "pen",
+    "bat",
+    "lamp"
+  ]
+}

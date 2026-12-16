@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-6",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ISRHT?",
+  "answer": "SHIRT",
+  "pattern": [
+    "H",
+    "I",
+    "R",
+    "S",
+    "T"
+  ],
+  "options": [
+    "HOUSE",
+    "TABLE",
+    "SHIRT",
+    "CLOCK"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-8",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['FLOWER', 'CHERRY', 'ORANGE', 'PEPPER', 'PILLOW', 'WINDOW', 'CANDLE']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CANDLE, CHERRY, FLOWER, PILLOW",
+  "pattern": [
+    "CANDLE",
+    "CHERRY",
+    "FLOWER",
+    "PILLOW"
+  ],
+  "visual": [
+    "QXQXQQ",
+    "REWOLF",
+    "QXQXZQ",
+    "PILLOW",
+    "XQZZZZ",
+    "QQZQXZ",
+    "YRREHC",
+    "CANDLE"
+  ]
+}

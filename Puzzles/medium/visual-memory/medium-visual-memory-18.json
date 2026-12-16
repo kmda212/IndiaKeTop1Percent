@@ -1,0 +1,31 @@
+{
+  "id": "medium-visual-memory-18",
+  "category": "Visual memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "828",
+  "pattern": [
+    150,
+    315,
+    801,
+    828,
+    880,
+    892
+  ],
+  "preview": [
+    150,
+    828,
+    801,
+    315,
+    880,
+    892
+  ],
+  "options": [
+    "828",
+    "518",
+    "606",
+    "214"
+  ]
+}

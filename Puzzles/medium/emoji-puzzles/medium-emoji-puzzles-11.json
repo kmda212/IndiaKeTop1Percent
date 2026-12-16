@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-11",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "coconut palm, moonlight",
+  "pattern": [
+    "🌴🥥",
+    "🌙💡"
+  ],
+  "visual": "🌴🥥 | 🌙💡",
+  "options": [
+    "coconut palm, moonlight",
+    "coconut palm, potato fries",
+    "coconut palm, sunflower",
+    "snowman, moonlight"
+  ]
+}

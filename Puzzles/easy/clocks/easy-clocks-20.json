@@ -1,0 +1,10 @@
+{
+  "id": "easy-clocks-20",
+  "category": "Clocks",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The 09:35 train takes 80 minutes. When does it arrive (24-hour time)?",
+  "answer": "10:55",
+  "pattern": "The 09:35 train takes 80 minutes."
+}

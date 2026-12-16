@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-19",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as OMNO?",
+  "answer": "MOON",
+  "pattern": [
+    "M",
+    "N",
+    "O",
+    "O"
+  ],
+  "options": [
+    "MOON",
+    "LEAF",
+    "FISH",
+    "BALL"
+  ]
+}

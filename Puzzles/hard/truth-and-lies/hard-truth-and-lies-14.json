@@ -1,0 +1,34 @@
+{
+  "id": "hard-truth-and-lies-14",
+  "category": "Truth and lies",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "One prize is in one of ['A', 'B', 'C', 'D', 'E']. Exactly 4 sign(s) are true. Signs: Not in A, In D, In A, In D, Not in C. Which box wins?",
+  "answer": "D",
+  "pattern": [
+    [
+      [
+        "A",
+        false
+      ],
+      [
+        "A",
+        true
+      ],
+      [
+        "C",
+        false
+      ],
+      [
+        "D",
+        true
+      ],
+      [
+        "D",
+        true
+      ]
+    ],
+    4
+  ]
+}

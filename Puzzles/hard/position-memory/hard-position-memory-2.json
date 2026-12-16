@@ -1,0 +1,29 @@
+{
+  "id": "hard-position-memory-2",
+  "category": "Position memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the lamp? Count from 1 on the left.",
+  "answer": "6",
+  "pattern": [
+    "brush",
+    "cap",
+    "spoon",
+    "watch",
+    "pencil",
+    "lamp",
+    "mug",
+    "pen"
+  ],
+  "preview": [
+    "brush",
+    "cap",
+    "spoon",
+    "watch",
+    "pencil",
+    "lamp",
+    "mug",
+    "pen"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "id": "easy-number-patterns-18",
+  "category": "Number patterns",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Weekly savings in rupees: [13, 22, 31, 40, 49]. The increase stays constant. What comes next?",
+  "answer": "58",
+  "pattern": [
+    13,
+    22,
+    31,
+    40,
+    49
+  ]
+}

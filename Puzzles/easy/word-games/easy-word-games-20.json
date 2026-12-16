@@ -1,0 +1,10 @@
+{
+  "id": "easy-word-games-20",
+  "category": "Word games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads PAORK. Cross out positions [2] (count from 1 on the original). What remains?",
+  "answer": "PARK",
+  "pattern": "PARK"
+}

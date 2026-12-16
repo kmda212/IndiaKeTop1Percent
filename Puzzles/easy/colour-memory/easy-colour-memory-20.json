@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-20",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the pencil?",
+  "answer": "black",
+  "pattern": {
+    "pencil": "black",
+    "brush": "green",
+    "spoon": "purple",
+    "key": "red"
+  },
+  "preview": {
+    "pencil": "black",
+    "brush": "green",
+    "spoon": "purple",
+    "key": "red"
+  }
+}

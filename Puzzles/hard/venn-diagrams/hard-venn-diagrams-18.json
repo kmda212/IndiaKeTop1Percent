@@ -1,0 +1,17 @@
+{
+  "id": "hard-venn-diagrams-18",
+  "category": "Venn diagrams",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Of 36 pupils, 20 play cricket and 17 play football. 4 play neither. How many play both?",
+  "answer": "5",
+  "pattern": [
+    [
+      12,
+      15
+    ],
+    5,
+    4
+  ]
+}

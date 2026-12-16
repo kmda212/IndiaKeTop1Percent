@@ -1,0 +1,33 @@
+{
+  "id": "medium-change-detection-7",
+  "category": "Change detection",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two objects swapped places? Name them in alphabetical order.",
+  "answer": "bag, bat",
+  "pattern": [
+    "cap",
+    "bat",
+    "bag",
+    "pen",
+    "brush",
+    "watch"
+  ],
+  "preview": [
+    "cap",
+    "bat",
+    "bag",
+    "pen",
+    "brush",
+    "watch"
+  ],
+  "visual": [
+    "cap",
+    "bag",
+    "bat",
+    "pen",
+    "brush",
+    "watch"
+  ]
+}

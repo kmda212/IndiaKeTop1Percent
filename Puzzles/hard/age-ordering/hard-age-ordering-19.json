@@ -1,0 +1,18 @@
+{
+  "id": "hard-age-ordering-19",
+  "category": "Age ordering",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Pia is 6 year(s) older than Tara. Joy is 2 year(s) older than Pia. Kiran is 3 year(s) older than Joy. Tara is 3 year(s) older than Riya. Youngest first, who bats in position 5?",
+  "answer": "Kiran",
+  "pattern": [
+    [
+      3,
+      6,
+      2,
+      3
+    ],
+    4
+  ]
+}

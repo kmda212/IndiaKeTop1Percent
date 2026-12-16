@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-16",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['BOTTLE', 'CAMERA', 'BUTTER', 'TURTLE', 'PILLOW', 'CARROT', 'MONKEY']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BUTTER, CARROT, MONKEY, PILLOW",
+  "pattern": [
+    "BUTTER",
+    "CARROT",
+    "MONKEY",
+    "PILLOW"
+  ],
+  "visual": [
+    "QZXXZZ",
+    "CARROT",
+    "YEKNOM",
+    "WOLLIP",
+    "ZQZXZX",
+    "XZZXXX",
+    "RETTUB",
+    "XZZQZX"
+  ]
+}

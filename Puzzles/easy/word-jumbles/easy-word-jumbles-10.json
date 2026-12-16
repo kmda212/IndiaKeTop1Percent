@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-10",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as BRID?",
+  "answer": "BIRD",
+  "pattern": [
+    "B",
+    "D",
+    "I",
+    "R"
+  ],
+  "options": [
+    "MOON",
+    "BIRD",
+    "SHOP",
+    "BIKE"
+  ]
+}

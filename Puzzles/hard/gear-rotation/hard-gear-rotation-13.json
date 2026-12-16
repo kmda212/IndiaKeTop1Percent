@@ -1,0 +1,15 @@
+{
+  "id": "hard-gear-rotation-13",
+  "category": "Gear rotation",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Meshed gears in a line have [10, 12, 18, 16, 26] teeth. The first turns 78 times clockwise. How many turns does the last make and in which direction?",
+  "answer": "30 clockwise",
+  "pattern": [
+    10,
+    26,
+    5,
+    78
+  ]
+}

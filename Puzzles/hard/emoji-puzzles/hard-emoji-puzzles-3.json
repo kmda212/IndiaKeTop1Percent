@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-3",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "carrot cake, fish sandwich, moonlight",
+  "pattern": [
+    "🥕🍰",
+    "🐟🥪",
+    "🌙💡"
+  ],
+  "visual": "🥕🍰 | 🐟🥪 | 🌙💡",
+  "options": [
+    "carrot cake, fish sandwich, moonlight",
+    "carrot cake, fish sandwich, raincoat",
+    "fire truck, fish sandwich, moonlight",
+    "snowman, fish sandwich, moonlight"
+  ]
+}

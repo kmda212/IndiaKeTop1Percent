@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-1",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the brush?",
+  "answer": "orange",
+  "pattern": {
+    "spoon": "blue",
+    "brush": "orange",
+    "book": "green",
+    "key": "purple",
+    "mug": "red",
+    "lamp": "pink"
+  },
+  "preview": {
+    "spoon": "blue",
+    "brush": "orange",
+    "book": "green",
+    "key": "purple",
+    "mug": "red",
+    "lamp": "pink"
+  }
+}

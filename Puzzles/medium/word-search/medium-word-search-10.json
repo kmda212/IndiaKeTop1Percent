@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-10",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['HORSE', 'GLASS', 'LIGHT', 'FLUTE', 'GREEN', 'TRAIN']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "FLUTE, GLASS, LIGHT",
+  "pattern": [
+    "FLUTE",
+    "GLASS",
+    "LIGHT"
+  ],
+  "visual": [
+    "ETULF",
+    "QXXXQ",
+    "QQXZQ",
+    "QQXXZ",
+    "SSALG",
+    "THGIL",
+    "XZQZX"
+  ]
+}

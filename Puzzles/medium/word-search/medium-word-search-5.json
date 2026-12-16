@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-5",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['MANGO', 'HOUSE', 'SHOES', 'CLOCK', 'BEACH', 'CLOUD']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CLOCK, CLOUD, HOUSE",
+  "pattern": [
+    "CLOCK",
+    "CLOUD",
+    "HOUSE"
+  ],
+  "visual": [
+    "HOUSE",
+    "ZZQQQ",
+    "CLOUD",
+    "QQQZQ",
+    "ZQZZQ",
+    "ZQQQZ",
+    "KCOLC"
+  ]
+}

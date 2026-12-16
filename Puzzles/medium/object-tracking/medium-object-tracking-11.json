@@ -1,0 +1,49 @@
+{
+  "id": "medium-object-tracking-11",
+  "category": "Object tracking",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Swap the cups at each pair of positions shown, in order. Where is the coin now?",
+  "answer": "5",
+  "pattern": [
+    6,
+    [
+      [
+        4,
+        6
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        1,
+        5
+      ],
+      [
+        1,
+        3
+      ]
+    ]
+  ],
+  "preview": "Coin under cup 6 of 6, numbered from 1.",
+  "visual": [
+    [
+      4,
+      6
+    ],
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      5
+    ],
+    [
+      1,
+      3
+    ]
+  ]
+}

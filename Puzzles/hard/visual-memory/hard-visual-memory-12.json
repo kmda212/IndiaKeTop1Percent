@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-12",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "946",
+  "pattern": [
+    220,
+    257,
+    269,
+    317,
+    413,
+    670,
+    754,
+    946
+  ],
+  "preview": [
+    413,
+    946,
+    269,
+    220,
+    317,
+    257,
+    754,
+    670
+  ],
+  "options": [
+    "142",
+    "979",
+    "698",
+    "946"
+  ]
+}

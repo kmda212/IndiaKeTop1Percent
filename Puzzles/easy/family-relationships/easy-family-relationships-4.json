@@ -1,0 +1,15 @@
+{
+  "id": "easy-family-relationships-4",
+  "category": "Family relationships",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Jay is Sam's father. How is Jay's sister related to Sam?",
+  "answer": "aunt",
+  "pattern": [
+    [
+      "father"
+    ],
+    "sister"
+  ]
+}

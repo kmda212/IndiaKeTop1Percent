@@ -35,8 +35,11 @@ Each game has 10 questions, mainly on quantitative aptitude, reasoning, common s
 | Number patterns | Bus stops are numbered 5, 10, 15 and 20. If the spacing stays the same, what's the next number? | Sana saves Rs 10 the first week, Rs 20 the second and Rs 40 the third. If she keeps doubling the amount, what will she save in week four? |
 | Direction sense | You leave home facing east and turn left at each of the next two crossings. Which way are you facing? | A delivery rider leaves the shop and travels 3 km north, then 4 km east. How far is the rider from the shop in a straight line? |
 | Clocks | A train leaves at 8:45 am and takes 50 minutes. When does it arrive? | Raju's kitchen clock runs 10 minutes fast. It shows 7:50 am. How many minutes does he have before his 8:00 am school bus arrives? |
+| Alarm clocks | [It's 9 pm and Raju has set his alarm for 7 am tomorrow. How many hours until it rings?](../Demo/GridsAndDiceDemo/index.html#alarm) | Meera's alarm rings at 6:45 am. She snoozes it twice for 9 minutes each. What time does it ring after the second snooze? |
 | Calendars | You borrow a library book on Friday. What day of the week is it due if you have to return it 10 days later? | Meera's school holds a book fair on the second Saturday of July. If July 1 is a Wednesday, what's the date of the fair? |
-| Shape counting | A window has three rows of three square panes. Counting larger squares too, how many squares does the frame form? | A cafe cuts three square sandwiches in half diagonally. How many triangular pieces can it serve? |
+| Shape counting | How many triangles of all sizes can you spot in the pictured rangoli? | A cafe cuts three square sandwiches in half diagonally. How many triangular pieces can it serve? |
+| Counting squares | [Riya's window has nine square panes. How many squares of all sizes can she trace along the frame?](../Demo/GridsAndDiceDemo/index.html#squares) | A splashback has two rows of four square tiles. How many squares of all sizes can you trace along the tile edges? |
+| Comparing areas | [Which rug covers the most floor: a 3 m square, a 2 m by 5 m rectangle or a 4 m by 2 m rectangle?](../Demo/GridsAndDiceDemo/index.html#areas) | A gardener has three beds: 4 m by 4 m, 2 m by 8 m and 3 m by 5 m. Which two have the same area? |
 | Codes and ciphers | A treasure hunt uses A = 1 through Z = 26. Which pet does the clue `3-1-20` name? | For a class game, replace each letter of your team name `DOG` with the next letter of the alphabet. What goes on your badge? |
 | Common sense | At sports day, you pass the runner in second place. What place are you in now? | A milk bill is due on the 28th of every month. How many times a year will you pay it? |
 | Card games | Meera needs three consecutive cards of the same suit. She has the 5 and 7 of hearts. Which card completes her run? | Raju can play a card that matches the number or suit of the 8 of clubs. He holds the 3 of hearts, 8 of diamonds and 6 of spades. Which can he play? |
@@ -57,6 +60,7 @@ Each game has 10 questions, mainly on quantitative aptitude, reasoning, common s
 | --- | --- | --- |
 | Spot the difference | Compare the two market photos side by side. Which three prices differ? | Look at both birthday cards. Which decoration is different? |
 | Odd one out | Which umbrella has a different stripe pattern from the rest? | All but one sock have a matching partner. Which sock is left over? |
+| Colour and word matching | [At the school fair, which word on the poster is printed in the colour it names?](../Demo/GridsAndDiceDemo/index.html#colours) | A sign painter swaps the inks on two correctly labelled paint tins. Which two labels no longer match their ink? |
 | Mirror images | Which picture shows how the lettering on Raju's shirt looks in a mirror? | Which reflection of the shop sign would you see in a rear-view mirror? |
 | Shadow matching | Which shadow belongs to the child holding a bat? | Which kitchen utensil casts the silhouette on the wall? |
 | Hidden objects | Where is the house key in this cluttered drawer? | Can you find the gecko among the leaves? |

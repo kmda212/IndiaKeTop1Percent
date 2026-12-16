@@ -1,0 +1,14 @@
+{
+  "id": "hard-common-sense-17",
+  "category": "Common sense",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "You pass the runner in position 37. Then 4 runners pass you. You overtake 1 of them. No other places change. What position are you in?",
+  "answer": "40",
+  "pattern": [
+    37,
+    4,
+    1
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "id": "hard-missing-object-8",
+  "category": "Missing object",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What disappeared from the shelf?",
+  "answer": "mug",
+  "pattern": [
+    [
+      "bag",
+      "brush",
+      "cap",
+      "key",
+      "lamp",
+      "mug",
+      "pencil",
+      "watch"
+    ],
+    "mug"
+  ],
+  "preview": [
+    "pencil",
+    "mug",
+    "bag",
+    "cap",
+    "lamp",
+    "watch",
+    "key",
+    "brush"
+  ],
+  "visual": [
+    "pencil",
+    "bag",
+    "cap",
+    "lamp",
+    "watch",
+    "key",
+    "brush"
+  ]
+}

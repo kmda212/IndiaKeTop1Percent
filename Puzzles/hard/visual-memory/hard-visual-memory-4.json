@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-4",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "920",
+  "pattern": [
+    195,
+    331,
+    333,
+    389,
+    565,
+    634,
+    762,
+    920
+  ],
+  "preview": [
+    389,
+    331,
+    920,
+    762,
+    195,
+    634,
+    565,
+    333
+  ],
+  "options": [
+    "920",
+    "862",
+    "268",
+    "590"
+  ]
+}

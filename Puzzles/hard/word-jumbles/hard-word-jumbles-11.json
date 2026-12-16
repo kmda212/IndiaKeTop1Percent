@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-11",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as EGRAON?",
+  "answer": "ORANGE",
+  "pattern": [
+    "A",
+    "E",
+    "G",
+    "N",
+    "O",
+    "R"
+  ],
+  "options": [
+    "CARROT",
+    "LADDER",
+    "ORANGE",
+    "GARDEN"
+  ]
+}

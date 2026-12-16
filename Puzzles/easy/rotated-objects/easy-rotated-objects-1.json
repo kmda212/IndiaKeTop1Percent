@@ -1,0 +1,21 @@
+{
+  "id": "easy-rotated-objects-1",
+  "category": "Rotated objects",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Turn the badge 90 degrees clockwise. Give its new top row.",
+  "answer": "●·●·",
+  "pattern": [
+    "····",
+    "●·●·",
+    "·●··",
+    "●●··"
+  ],
+  "visual": [
+    "····",
+    "●·●·",
+    "·●··",
+    "●●··"
+  ]
+}

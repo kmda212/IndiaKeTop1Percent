@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-8",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as MNAGO?",
+  "answer": "MANGO",
+  "pattern": [
+    "A",
+    "G",
+    "M",
+    "N",
+    "O"
+  ],
+  "options": [
+    "CHAIR",
+    "HORSE",
+    "PLATE",
+    "MANGO"
+  ]
+}

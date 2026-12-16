@@ -1,0 +1,15 @@
+{
+  "id": "hard-hidden-assumptions-18",
+  "category": "Hidden assumptions",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A farmer owns 45 sheep. All but 18 go indoors. Then 17 come back out. Half of those 17 (round down) go back in. How many remain outside?",
+  "answer": "27",
+  "pattern": [
+    45,
+    18,
+    17,
+    true
+  ]
+}

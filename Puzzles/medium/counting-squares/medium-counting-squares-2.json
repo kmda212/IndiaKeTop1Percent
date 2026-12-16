@@ -1,0 +1,19 @@
+{
+  "id": "medium-counting-squares-2",
+  "category": "Counting squares",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Separate windows have these grids of square panes (rows, columns): [[2, 6], [4, 4]]. How many squares of all sizes can you trace in total?",
+  "answer": "47",
+  "pattern": [
+    [
+      2,
+      6
+    ],
+    [
+      4,
+      4
+    ]
+  ]
+}

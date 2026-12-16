@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-6",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "iced tea, carrot cake",
+  "pattern": [
+    "🧊🍵",
+    "🥕🍰"
+  ],
+  "visual": "🧊🍵 | 🥕🍰",
+  "options": [
+    "iced tea, carrot cake",
+    "iced tea, honeybee",
+    "mushroom pizza, carrot cake",
+    "strawberry ice cream, carrot cake"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "medium-everyday-maths-12",
+  "category": "Everyday maths",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ravi buys 4 notebooks at Rs 105 each. He gets 20% off the books. How many rupees does he pay?",
+  "answer": "336",
+  "pattern": [
+    105,
+    4,
+    20,
+    0
+  ]
+}

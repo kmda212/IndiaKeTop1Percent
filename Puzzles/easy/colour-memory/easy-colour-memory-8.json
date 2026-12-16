@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-8",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the brush?",
+  "answer": "red",
+  "pattern": {
+    "bag": "green",
+    "book": "black",
+    "lamp": "brown",
+    "brush": "red"
+  },
+  "preview": {
+    "bag": "green",
+    "book": "black",
+    "lamp": "brown",
+    "brush": "red"
+  }
+}

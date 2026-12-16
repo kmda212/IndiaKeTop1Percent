@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-13",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as BAELT?",
+  "answer": "TABLE",
+  "pattern": [
+    "A",
+    "B",
+    "E",
+    "L",
+    "T"
+  ],
+  "options": [
+    "TABLE",
+    "APPLE",
+    "GRAPE",
+    "PLANT"
+  ]
+}

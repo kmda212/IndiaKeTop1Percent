@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-2",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the key?",
+  "answer": "orange",
+  "pattern": {
+    "spoon": "green",
+    "book": "red",
+    "lamp": "brown",
+    "key": "orange"
+  },
+  "preview": {
+    "spoon": "green",
+    "book": "red",
+    "lamp": "brown",
+    "key": "orange"
+  }
+}

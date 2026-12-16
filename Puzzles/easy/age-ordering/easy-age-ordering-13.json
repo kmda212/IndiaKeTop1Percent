@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-13",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Riya is 18. Tara is 13. Kiran is 20. Youngest first, who bats in position 2?",
+  "answer": "Riya",
+  "pattern": [
+    [
+      13,
+      18,
+      20
+    ],
+    1
+  ]
+}

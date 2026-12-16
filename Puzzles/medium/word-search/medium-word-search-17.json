@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-17",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['MANGO', 'GREEN', 'CHAIR', 'APPLE', 'GRAPE', 'PLANT']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "APPLE, CHAIR, GRAPE",
+  "pattern": [
+    "APPLE",
+    "CHAIR",
+    "GRAPE"
+  ],
+  "visual": [
+    "XQQQX",
+    "QXZQZ",
+    "XQQQQ",
+    "CHAIR",
+    "GRAPE",
+    "QZQZZ",
+    "APPLE"
+  ]
+}

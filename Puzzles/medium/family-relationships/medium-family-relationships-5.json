@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-5",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Uma is Sam's mother. Jay is Uma's father. How is Jay's brother's daughter related to Uma?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "mother",
+      "father"
+    ],
+    "brother's daughter"
+  ]
+}

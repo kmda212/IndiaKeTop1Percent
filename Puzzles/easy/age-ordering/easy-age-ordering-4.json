@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-4",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ali is 17. Dev is 13. Asha is 6. Youngest first, who bats in position 1?",
+  "answer": "Asha",
+  "pattern": [
+    [
+      6,
+      13,
+      17
+    ],
+    0
+  ]
+}

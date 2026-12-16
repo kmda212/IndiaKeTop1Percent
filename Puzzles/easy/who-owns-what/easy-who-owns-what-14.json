@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-14",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Tara', 'Riya', 'Jai'] have one pet each from ['fish', 'cat', 'hamster'], all different. Riya owns either the fish or the cat. Tara owns the fish. Who owns the hamster?",
+  "answer": "Jai",
+  "pattern": {
+    "Tara": "fish",
+    "Riya": "cat",
+    "Jai": "hamster"
+  }
+}

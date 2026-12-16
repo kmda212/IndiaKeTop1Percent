@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-12",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['BRUSH', 'LEMON', 'MANGO', 'SHEEP', 'TIGER', 'BEACH']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BRUSH, LEMON, SHEEP",
+  "pattern": [
+    "BRUSH",
+    "LEMON",
+    "SHEEP"
+  ],
+  "visual": [
+    "ZQZQQ",
+    "LEMON",
+    "XZXQX",
+    "ZXQXQ",
+    "SHEEP",
+    "XXQQQ",
+    "BRUSH"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "easy-direction-sense-13",
+  "category": "Direction sense",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A cyclist faces north and makes these quarter turns: left, right, right. Which way is she facing now?",
+  "answer": "east",
+  "pattern": [
+    0,
+    [
+      -1,
+      1,
+      1
+    ]
+  ]
+}

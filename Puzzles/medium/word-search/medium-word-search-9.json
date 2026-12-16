@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-9",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['TRAIN', 'SUGAR', 'TABLE', 'FLUTE', 'GRAPE', 'LEMON']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "FLUTE, LEMON, TABLE",
+  "pattern": [
+    "FLUTE",
+    "LEMON",
+    "TABLE"
+  ],
+  "visual": [
+    "XXXXZ",
+    "FLUTE",
+    "ZQZZX",
+    "XQZXX",
+    "ELBAT",
+    "NOMEL",
+    "ZZZZX"
+  ]
+}

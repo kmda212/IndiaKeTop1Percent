@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-10",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "lemon tea, strawberry ice cream, egg sandwich",
+  "pattern": [
+    "🍋🍵",
+    "🍓🍦",
+    "🥚🥪"
+  ],
+  "visual": "🍋🍵 | 🍓🍦 | 🥚🥪",
+  "options": [
+    "lemon tea, strawberry ice cream, coconut palm",
+    "lemon tea, strawberry ice cream, egg sandwich",
+    "lemon tea, strawberry ice cream, houseboat",
+    "mushroom pizza, strawberry ice cream, egg sandwich"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "hard-rebus-puzzles-3",
+  "category": "Rebus puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Read this word picture as 'X inside Y'. Which two-letter word is hidden inside CHERRY?",
+  "answer": "ON",
+  "pattern": [
+    "CHERRY",
+    "ON",
+    2
+  ],
+  "visual": "CHONERRY"
+}

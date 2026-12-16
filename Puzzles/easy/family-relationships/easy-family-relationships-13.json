@@ -1,0 +1,15 @@
+{
+  "id": "easy-family-relationships-13",
+  "category": "Family relationships",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Dev is Sam's father. How is Dev's brother related to Sam?",
+  "answer": "uncle",
+  "pattern": [
+    [
+      "father"
+    ],
+    "brother"
+  ]
+}

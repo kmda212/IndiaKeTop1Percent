@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-10",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as PIOWLL?",
+  "answer": "PILLOW",
+  "pattern": [
+    "I",
+    "L",
+    "L",
+    "O",
+    "P",
+    "W"
+  ],
+  "options": [
+    "RABBIT",
+    "BANANA",
+    "PENCIL",
+    "PILLOW"
+  ]
+}

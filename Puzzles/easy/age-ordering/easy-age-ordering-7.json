@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-7",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ali is 8. Arun is 18. Tara is 7. Youngest first, who bats in position 3?",
+  "answer": "Arun",
+  "pattern": [
+    [
+      7,
+      8,
+      18
+    ],
+    2
+  ]
+}

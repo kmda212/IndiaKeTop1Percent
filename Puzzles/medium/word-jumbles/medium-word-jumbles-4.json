@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-4",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as CARHI?",
+  "answer": "CHAIR",
+  "pattern": [
+    "A",
+    "C",
+    "H",
+    "I",
+    "R"
+  ],
+  "options": [
+    "TRAIN",
+    "CHAIR",
+    "GREEN",
+    "TIGER"
+  ]
+}

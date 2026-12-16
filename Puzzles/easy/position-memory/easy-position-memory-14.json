@@ -1,0 +1,21 @@
+{
+  "id": "easy-position-memory-14",
+  "category": "Position memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the bag? Count from 1 on the left.",
+  "answer": "4",
+  "pattern": [
+    "mug",
+    "pencil",
+    "book",
+    "bag"
+  ],
+  "preview": [
+    "mug",
+    "pencil",
+    "book",
+    "bag"
+  ]
+}

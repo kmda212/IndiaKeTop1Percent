@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-17",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['BALL', 'KITE', 'WOLF', 'DUCK', 'LEAF']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "DUCK, KITE",
+  "pattern": [
+    "DUCK",
+    "KITE"
+  ],
+  "visual": [
+    "DUCK",
+    "ZZZX",
+    "KITE",
+    "XXZX",
+    "QQZX",
+    "QQZZ"
+  ]
+}

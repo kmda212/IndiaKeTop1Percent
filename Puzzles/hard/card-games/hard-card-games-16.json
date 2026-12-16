@@ -1,0 +1,18 @@
+{
+  "id": "hard-card-games-16",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your spades are [5, 9, 8, 6]. Which spades card completes a run of 5 consecutive ranks?",
+  "answer": "7",
+  "pattern": [
+    "spades",
+    [
+      5,
+      6,
+      8,
+      9
+    ]
+  ]
+}

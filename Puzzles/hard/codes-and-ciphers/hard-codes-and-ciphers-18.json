@@ -1,0 +1,10 @@
+{
+  "id": "hard-codes-and-ciphers-18",
+  "category": "Codes and ciphers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 16-15-20-1-20-15.",
+  "answer": "POTATO",
+  "pattern": "POTATO"
+}

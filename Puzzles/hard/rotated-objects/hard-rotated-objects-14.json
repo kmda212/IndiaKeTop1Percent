@@ -1,0 +1,25 @@
+{
+  "id": "hard-rotated-objects-14",
+  "category": "Rotated objects",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Turn the badge 270 degrees clockwise. Give its new top row.",
+  "answer": "●●●·●●",
+  "pattern": [
+    "·●·●●●",
+    "··●·●●",
+    "●●●●●●",
+    "····●·",
+    "·●●·●●",
+    "●·●●●●"
+  ],
+  "visual": [
+    "·●·●●●",
+    "··●·●●",
+    "●●●●●●",
+    "····●·",
+    "·●●·●●",
+    "●·●●●●"
+  ]
+}

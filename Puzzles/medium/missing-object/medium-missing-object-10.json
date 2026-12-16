@@ -1,0 +1,35 @@
+{
+  "id": "medium-missing-object-10",
+  "category": "Missing object",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What disappeared from the shelf?",
+  "answer": "cap",
+  "pattern": [
+    [
+      "book",
+      "brush",
+      "cap",
+      "pen",
+      "pencil",
+      "spoon"
+    ],
+    "cap"
+  ],
+  "preview": [
+    "pencil",
+    "brush",
+    "pen",
+    "spoon",
+    "cap",
+    "book"
+  ],
+  "visual": [
+    "pencil",
+    "brush",
+    "pen",
+    "spoon",
+    "book"
+  ]
+}

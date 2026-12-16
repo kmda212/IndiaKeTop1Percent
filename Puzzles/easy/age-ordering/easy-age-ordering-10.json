@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-10",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Arun is 15. Kiran is 21. Dev is 19. Youngest first, who bats in position 2?",
+  "answer": "Dev",
+  "pattern": [
+    [
+      15,
+      19,
+      21
+    ],
+    1
+  ]
+}

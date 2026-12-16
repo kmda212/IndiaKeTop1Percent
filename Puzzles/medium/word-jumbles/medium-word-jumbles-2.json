@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-2",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as HSBRU?",
+  "answer": "BRUSH",
+  "pattern": [
+    "B",
+    "H",
+    "R",
+    "S",
+    "U"
+  ],
+  "options": [
+    "CHAIR",
+    "GREEN",
+    "LIGHT",
+    "BRUSH"
+  ]
+}

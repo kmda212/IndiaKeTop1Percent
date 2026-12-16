@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-7",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "potato fries, carrot cake, moonlight",
+  "pattern": [
+    "🥔🍟",
+    "🥕🍰",
+    "🌙💡"
+  ],
+  "visual": "🥔🍟 | 🥕🍰 | 🌙💡",
+  "options": [
+    "grape juice, carrot cake, moonlight",
+    "potato fries, carrot cake, milk chocolate",
+    "potato fries, carrot cake, moonlight",
+    "potato fries, strawberry ice cream, moonlight"
+  ]
+}

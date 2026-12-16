@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-15",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the cap?",
+  "answer": "green",
+  "pattern": {
+    "bag": "brown",
+    "lamp": "purple",
+    "cap": "green",
+    "watch": "pink",
+    "mug": "black",
+    "book": "blue",
+    "bat": "orange",
+    "key": "red"
+  },
+  "preview": {
+    "bag": "brown",
+    "lamp": "purple",
+    "cap": "green",
+    "watch": "pink",
+    "mug": "black",
+    "book": "blue",
+    "bat": "orange",
+    "key": "red"
+  }
+}

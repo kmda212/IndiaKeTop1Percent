@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-15",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Jay is Sam's father. Mira is Jay's mother. Tara is Mira's mother. How is Tara's brother's wife related to Mira?",
+  "answer": "aunt",
+  "pattern": [
+    [
+      "father",
+      "mother",
+      "mother"
+    ],
+    "brother's wife"
+  ]
+}

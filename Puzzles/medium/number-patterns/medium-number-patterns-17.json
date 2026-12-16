@@ -1,0 +1,16 @@
+{
+  "id": "medium-number-patterns-17",
+  "category": "Number patterns",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Weekly savings in rupees: [15, 29, 46, 66, 89]. The increase grows by the same amount each week. What comes next?",
+  "answer": "115",
+  "pattern": [
+    15,
+    29,
+    46,
+    66,
+    89
+  ]
+}

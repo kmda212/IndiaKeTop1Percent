@@ -1,0 +1,16 @@
+{
+  "id": "easy-card-games-7",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your spades are [8, 6]. Which spades card completes a run of 3 consecutive ranks?",
+  "answer": "7",
+  "pattern": [
+    "spades",
+    [
+      6,
+      8
+    ]
+  ]
+}

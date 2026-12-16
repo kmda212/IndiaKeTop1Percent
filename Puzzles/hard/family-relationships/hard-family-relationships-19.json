@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-19",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Tara is Raj's mother. Dev is Tara's father. Raj is Sam's father. How is Dev's brother's wife related to Tara?",
+  "answer": "aunt",
+  "pattern": [
+    [
+      "father",
+      "mother",
+      "father"
+    ],
+    "brother's wife"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-17",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as KERAMT?",
+  "answer": "MARKET",
+  "pattern": [
+    "A",
+    "E",
+    "K",
+    "M",
+    "R",
+    "T"
+  ],
+  "options": [
+    "ORANGE",
+    "BUTTER",
+    "BOTTLE",
+    "MARKET"
+  ]
+}

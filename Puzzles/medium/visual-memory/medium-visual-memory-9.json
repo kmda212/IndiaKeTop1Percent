@@ -1,0 +1,31 @@
+{
+  "id": "medium-visual-memory-9",
+  "category": "Visual memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "589",
+  "pattern": [
+    318,
+    589,
+    692,
+    816,
+    818,
+    898
+  ],
+  "preview": [
+    898,
+    318,
+    692,
+    818,
+    589,
+    816
+  ],
+  "options": [
+    "914",
+    "381",
+    "589",
+    "770"
+  ]
+}

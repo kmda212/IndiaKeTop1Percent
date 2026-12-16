@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-2",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the bag?",
+  "answer": "purple",
+  "pattern": {
+    "cap": "red",
+    "bag": "purple",
+    "watch": "pink",
+    "book": "brown",
+    "pen": "green",
+    "spoon": "orange"
+  },
+  "preview": {
+    "cap": "red",
+    "bag": "purple",
+    "watch": "pink",
+    "book": "brown",
+    "pen": "green",
+    "spoon": "orange"
+  }
+}

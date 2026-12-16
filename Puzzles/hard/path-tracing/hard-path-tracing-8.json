@@ -1,0 +1,21 @@
+{
+  "id": "hard-path-tracing-8",
+  "category": "Path tracing",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "At the fair, follow ribbon 3. Lanes are numbered 1 to 5 from the left. At each crossing two lanes swap: 2-3, 3-4, 4-5, 3-4, 1-2, 2-3, 2-3. Which lane does it finish in?",
+  "answer": "1",
+  "pattern": [
+    2,
+    [
+      "2-3",
+      "3-4",
+      "4-5",
+      "3-4",
+      "1-2",
+      "2-3",
+      "2-3"
+    ]
+  ]
+}

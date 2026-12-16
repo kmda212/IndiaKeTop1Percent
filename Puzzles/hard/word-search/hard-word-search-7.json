@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-7",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['TEMPLE', 'BRIDGE', 'ORANGE', 'PEPPER', 'POTATO', 'BUTTER', 'LADDER']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "LADDER, ORANGE, PEPPER, TEMPLE",
+  "pattern": [
+    "LADDER",
+    "ORANGE",
+    "PEPPER",
+    "TEMPLE"
+  ],
+  "visual": [
+    "ZZQZZZ",
+    "REPPEP",
+    "XQZZXZ",
+    "TEMPLE",
+    "LADDER",
+    "QZQZZX",
+    "XZZXXX",
+    "EGNARO"
+  ]
+}

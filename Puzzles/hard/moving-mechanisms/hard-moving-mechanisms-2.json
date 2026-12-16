@@ -1,0 +1,20 @@
+{
+  "id": "hard-moving-mechanisms-2",
+  "category": "Moving mechanisms",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A puppet's input moves up. Each lever reverses motion; each rod preserves it. Links in order: rod, lever, lever, rod, lever, rod. Which way does the hand move?",
+  "answer": "down",
+  "pattern": [
+    "up",
+    [
+      "rod",
+      "lever",
+      "lever",
+      "rod",
+      "lever",
+      "rod"
+    ]
+  ]
+}

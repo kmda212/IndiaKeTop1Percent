@@ -1,0 +1,16 @@
+{
+  "id": "easy-card-games-16",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your diamonds are [10, 8]. Which diamonds card completes a run of 3 consecutive ranks?",
+  "answer": "9",
+  "pattern": [
+    "diamonds",
+    [
+      8,
+      10
+    ]
+  ]
+}

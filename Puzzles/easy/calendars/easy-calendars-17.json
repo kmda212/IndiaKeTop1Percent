@@ -1,0 +1,13 @@
+{
+  "id": "easy-calendars-17",
+  "category": "Calendars",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "On Tuesday you borrow a book due 8 days later. What weekday is it due?",
+  "answer": "Wednesday",
+  "pattern": [
+    1,
+    8
+  ]
+}

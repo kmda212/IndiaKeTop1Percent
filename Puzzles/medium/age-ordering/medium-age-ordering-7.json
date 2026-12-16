@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-7",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Arun is 2 year(s) older than Ali. Asha is 1 year(s) older than Arun. Pia is 8 year(s) older than Asha. Youngest first, who bats in position 3?",
+  "answer": "Asha",
+  "pattern": [
+    [
+      2,
+      1,
+      8
+    ],
+    2
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-18",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as CRTARO?",
+  "answer": "CARROT",
+  "pattern": [
+    "A",
+    "C",
+    "O",
+    "R",
+    "R",
+    "T"
+  ],
+  "options": [
+    "CARROT",
+    "SCHOOL",
+    "TICKET",
+    "LADDER"
+  ]
+}

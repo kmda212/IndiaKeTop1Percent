@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-2",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['CLOUD', 'HORSE', 'SHIRT', 'BEACH', 'PLATE', 'BRICK']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BEACH, CLOUD, HORSE",
+  "pattern": [
+    "BEACH",
+    "CLOUD",
+    "HORSE"
+  ],
+  "visual": [
+    "XZZXZ",
+    "XZXXX",
+    "DUOLC",
+    "ZQXZQ",
+    "HORSE",
+    "BEACH",
+    "ZXQQZ"
+  ]
+}

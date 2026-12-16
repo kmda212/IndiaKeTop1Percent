@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-2",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as KAPR?",
+  "answer": "PARK",
+  "pattern": [
+    "A",
+    "K",
+    "P",
+    "R"
+  ],
+  "options": [
+    "ROAD",
+    "HAND",
+    "SALT",
+    "PARK"
+  ]
+}

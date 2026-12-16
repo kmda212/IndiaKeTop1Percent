@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-12",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "milk chocolate, lemon tea, apple pie",
+  "pattern": [
+    "🥛🍫",
+    "🍋🍵",
+    "🍎🥧"
+  ],
+  "visual": "🥛🍫 | 🍋🍵 | 🍎🥧",
+  "options": [
+    "milk chocolate, apple pie, apple pie",
+    "milk chocolate, iced tea, apple pie",
+    "milk chocolate, lemon tea, apple pie",
+    "milk chocolate, mushroom pizza, apple pie"
+  ]
+}

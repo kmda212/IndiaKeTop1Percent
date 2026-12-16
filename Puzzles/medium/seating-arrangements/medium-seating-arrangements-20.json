@@ -1,0 +1,16 @@
+{
+  "id": "medium-seating-arrangements-20",
+  "category": "Seating arrangements",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "At the cinema: Noor is immediately left of Kiran. Ravi is immediately left of Noor. Kiran is immediately left of Pia. Dev is immediately left of Ravi. Who sits in seat 4 from the left?",
+  "answer": "Kiran",
+  "pattern": [
+    "Dev",
+    "Ravi",
+    "Noor",
+    "Kiran",
+    "Pia"
+  ]
+}

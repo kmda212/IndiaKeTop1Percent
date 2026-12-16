@@ -1,0 +1,21 @@
+{
+  "id": "easy-position-memory-15",
+  "category": "Position memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the mug? Count from 1 on the left.",
+  "answer": "2",
+  "pattern": [
+    "book",
+    "mug",
+    "lamp",
+    "key"
+  ],
+  "preview": [
+    "book",
+    "mug",
+    "lamp",
+    "key"
+  ]
+}

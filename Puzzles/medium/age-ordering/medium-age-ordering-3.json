@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-3",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Arun is 2 year(s) older than Riya. Ali is 3 year(s) older than Arun. Riya is 2 year(s) older than Dev. Youngest first, who bats in position 3?",
+  "answer": "Arun",
+  "pattern": [
+    [
+      2,
+      2,
+      3
+    ],
+    2
+  ]
+}

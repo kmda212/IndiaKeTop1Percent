@@ -1,0 +1,15 @@
+{
+  "id": "easy-rebus-puzzles-20",
+  "category": "Rebus puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Read this word picture as 'X inside Y'. Which two-letter word is hidden inside PARK?",
+  "answer": "IN",
+  "pattern": [
+    "PARK",
+    "IN",
+    1
+  ],
+  "visual": "PINARK"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "easy-water-flow-1",
+  "category": "Water flow",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Empty tanks start filling together. Each pair shows litres needed and litres per minute. Which tank fills first? Number from 1. [[16, 4], [24, 2], [20, 2]]",
+  "answer": "1",
+  "pattern": [
+    [
+      16,
+      4
+    ],
+    [
+      20,
+      2
+    ],
+    [
+      24,
+      2
+    ]
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "easy-codes-and-ciphers-4",
+  "category": "Codes and ciphers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 18-9-3-5.",
+  "answer": "RICE",
+  "pattern": "RICE"
+}

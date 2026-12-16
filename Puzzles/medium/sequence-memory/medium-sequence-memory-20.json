@@ -1,0 +1,25 @@
+{
+  "id": "medium-sequence-memory-20",
+  "category": "Sequence memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Who arrived in position 2 at the bakery?",
+  "answer": "Arun",
+  "pattern": [
+    "Kiran",
+    "Arun",
+    "Joy",
+    "Ravi",
+    "Pia",
+    "Tara"
+  ],
+  "preview": [
+    "Kiran",
+    "Arun",
+    "Joy",
+    "Ravi",
+    "Pia",
+    "Tara"
+  ]
+}

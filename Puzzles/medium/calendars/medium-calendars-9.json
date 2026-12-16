@@ -1,0 +1,13 @@
+{
+  "id": "medium-calendars-9",
+  "category": "Calendars",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "On Wednesday you borrow a book due 20 days later. What weekday is it due?",
+  "answer": "Tuesday",
+  "pattern": [
+    2,
+    20
+  ]
+}

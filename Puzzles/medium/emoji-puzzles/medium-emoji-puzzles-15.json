@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-15",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "snowman, egg sandwich",
+  "pattern": [
+    "❄👨",
+    "🥚🥪"
+  ],
+  "visual": "❄👨 | 🥚🥪",
+  "options": [
+    "coconut palm, egg sandwich",
+    "snowman, carrot cake",
+    "snowman, egg sandwich",
+    "snowman, potato fries"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "medium-venn-diagrams-15",
+  "category": "Venn diagrams",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Of 34 pupils, 12 play cricket and 22 play football. 7 play both. How many play neither?",
+  "answer": "7",
+  "pattern": [
+    [
+      5,
+      15
+    ],
+    7,
+    7
+  ]
+}

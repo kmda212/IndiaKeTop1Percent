@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-2",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "egg sandwich, orange juice",
+  "pattern": [
+    "🥚🥪",
+    "🍊🧃"
+  ],
+  "visual": "🥚🥪 | 🍊🧃",
+  "options": [
+    "egg sandwich, bookworm",
+    "egg sandwich, fish sandwich",
+    "egg sandwich, orange juice",
+    "tomato soup, orange juice"
+  ]
+}

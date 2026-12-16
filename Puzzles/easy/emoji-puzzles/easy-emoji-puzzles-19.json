@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-19",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "peanut butter",
+  "pattern": [
+    "🥜🧈"
+  ],
+  "visual": "🥜🧈",
+  "options": [
+    "bookworm",
+    "football",
+    "peanut butter",
+    "starfish"
+  ]
+}

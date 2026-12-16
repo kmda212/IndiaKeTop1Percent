@@ -1,0 +1,15 @@
+{
+  "id": "medium-balance-scales-5",
+  "category": "Balance scales",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "5 identical apples balance 15 identical oranges. Put 9 oranges with the apples on the new scale. With 15 apples on that side, how many oranges balance it?",
+  "answer": "54",
+  "pattern": [
+    5,
+    15,
+    3,
+    9
+  ]
+}

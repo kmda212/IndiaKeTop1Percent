@@ -1,0 +1,18 @@
+{
+  "id": "hard-card-games-10",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your diamonds are [6, 7, 9, 5]. Which diamonds card completes a run of 5 consecutive ranks?",
+  "answer": "8",
+  "pattern": [
+    "diamonds",
+    [
+      5,
+      6,
+      7,
+      9
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hard-direction-sense-12",
+  "category": "Direction sense",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A cyclist faces east and makes these quarter turns: right, right, right, right, right, left, right. Which way is she facing now?",
+  "answer": "south",
+  "pattern": [
+    1,
+    [
+      1,
+      1,
+      1,
+      1,
+      1,
+      -1,
+      1
+    ]
+  ]
+}

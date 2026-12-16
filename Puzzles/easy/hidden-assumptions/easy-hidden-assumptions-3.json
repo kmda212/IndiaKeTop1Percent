@@ -1,0 +1,15 @@
+{
+  "id": "easy-hidden-assumptions-3",
+  "category": "Hidden assumptions",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A farmer owns 23 sheep. All but 4 go indoors. How many remain outside?",
+  "answer": "4",
+  "pattern": [
+    23,
+    4,
+    0,
+    false
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-11",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['PLATE', 'FLUTE', 'BREAD', 'TIGER', 'SHIRT', 'GREEN']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "GREEN, PLATE, SHIRT",
+  "pattern": [
+    "GREEN",
+    "PLATE",
+    "SHIRT"
+  ],
+  "visual": [
+    "SHIRT",
+    "ZQXXZ",
+    "GREEN",
+    "ZZQZZ",
+    "XQQQQ",
+    "ETALP",
+    "QXZZQ"
+  ]
+}

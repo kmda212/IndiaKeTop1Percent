@@ -1,0 +1,61 @@
+{
+  "id": "hard-impossible-pictures-13",
+  "category": "Impossible pictures",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "On level ground in the same sunlight, all vertical poles should have the same shadow-to-height ratio. Which pole height has an impossible shadow? Pairs: height, shadow.",
+  "answer": "2",
+  "pattern": [
+    [
+      1,
+      2
+    ],
+    [
+      2,
+      5
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      9,
+      18
+    ]
+  ],
+  "visual": [
+    [
+      2,
+      5
+    ],
+    [
+      5,
+      10
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      7,
+      14
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      9,
+      18
+    ]
+  ]
+}

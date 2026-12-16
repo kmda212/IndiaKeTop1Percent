@@ -1,0 +1,15 @@
+{
+  "id": "medium-who-owns-what-1",
+  "category": "Who owns what?",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Asha', 'Joy', 'Arun', 'Tara'] have one pet each from ['hamster', 'turtle', 'fish', 'rabbit'], all different. Asha owns the hamster. Arun owns either the turtle or the fish. Joy owns either the hamster or the turtle. Who owns the rabbit?",
+  "answer": "Tara",
+  "pattern": {
+    "Asha": "hamster",
+    "Joy": "turtle",
+    "Arun": "fish",
+    "Tara": "rabbit"
+  }
+}

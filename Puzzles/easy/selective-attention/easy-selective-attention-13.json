@@ -1,0 +1,29 @@
+{
+  "id": "easy-selective-attention-13",
+  "category": "Selective attention",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many red passes did you see?",
+  "answer": "2",
+  "pattern": [
+    "red shot",
+    "blue pass",
+    "blue pass",
+    "blue pass",
+    "blue pass",
+    "red shot",
+    "red pass",
+    "red pass"
+  ],
+  "preview": [
+    "red shot",
+    "blue pass",
+    "blue pass",
+    "blue pass",
+    "blue pass",
+    "red shot",
+    "red pass",
+    "red pass"
+  ]
+}

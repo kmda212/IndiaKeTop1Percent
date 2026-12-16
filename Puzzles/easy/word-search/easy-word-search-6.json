@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-6",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['DOOR', 'BELL', 'MILK', 'KITE', 'ROAD']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BELL, KITE",
+  "pattern": [
+    "BELL",
+    "KITE"
+  ],
+  "visual": [
+    "QQXQ",
+    "QQXX",
+    "XZXZ",
+    "QZZX",
+    "KITE",
+    "BELL"
+  ]
+}

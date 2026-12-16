@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-7",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "116",
+  "pattern": [
+    116,
+    342,
+    382,
+    768,
+    782,
+    847,
+    861,
+    890
+  ],
+  "preview": [
+    382,
+    768,
+    342,
+    116,
+    847,
+    782,
+    861,
+    890
+  ],
+  "options": [
+    "617",
+    "281",
+    "102",
+    "116"
+  ]
+}

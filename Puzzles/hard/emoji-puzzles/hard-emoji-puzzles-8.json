@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-8",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "strawberry ice cream, bookworm, orange juice",
+  "pattern": [
+    "🍓🍦",
+    "📚🐛",
+    "🍊🧃"
+  ],
+  "visual": "🍓🍦 | 📚🐛 | 🍊🧃",
+  "options": [
+    "strawberry ice cream, bookworm, orange juice",
+    "strawberry ice cream, orange juice, orange juice",
+    "strawberry ice cream, starfish, orange juice",
+    "strawberry ice cream, toothbrush, orange juice"
+  ]
+}

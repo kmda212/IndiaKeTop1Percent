@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-19",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Dev is Jay's father. Jay is Sam's father. How is Dev's brother's daughter related to Jay?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "father",
+      "father"
+    ],
+    "brother's daughter"
+  ]
+}

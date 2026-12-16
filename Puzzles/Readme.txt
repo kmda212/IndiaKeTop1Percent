@@ -1,1 +1,28 @@
-Dummy file.
+Puzzle bank
+===========
+Open index.csv to filter by difficulty or category. Paths are relative to
+this directory. Every ID is also the JSON filename without its extension.
+
+From the repository root, with Python 3.10+ (no packages needed):
+
+  python -B Puzzles\generate.py
+  python -B Puzzles\generate.py --category dice --difficulty hard --target 30
+  python -B Puzzles\generate.py --target 21
+
+The target is a minimum per selected folder, not a number to add. Existing
+files stay in place. New IDs continue after the largest number in the folder.
+Keep the JSON files: they are the history used to rebuild the CSV.
+
+question and answer are strings. Render visual alongside the question
+(preserve spacing for text grids). For recall puzzles, show preview first,
+then hide it before displaying the question, all within the 60 seconds.
+options are optional. Do not display pattern: it is generator metadata.
+
+The CSV hash covers question, preview, visual and sorted choices. The separate
+pattern field identifies configurations within each type across all levels.
+Ignore order when it cannot affect play (e.g. dice), retain it for sequences.
+Generators may reuse a solving rule with different inputs. If a pool runs out,
+extend its data or rules rather than adding variants with cosmetic changes.
+Generation stops before writing if it cannot find enough unique candidates.
+For a new type add its table row in Requirements\GameRequirements.md and a
+matching slug branch in everyday.py, visual.py or reasoning.py.

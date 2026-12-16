@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-8",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the mug?",
+  "answer": "green",
+  "pattern": {
+    "bat": "orange",
+    "mug": "green",
+    "pencil": "black",
+    "pen": "brown",
+    "bag": "red",
+    "brush": "pink"
+  },
+  "preview": {
+    "bat": "orange",
+    "mug": "green",
+    "pencil": "black",
+    "pen": "brown",
+    "bag": "red",
+    "brush": "pink"
+  }
+}

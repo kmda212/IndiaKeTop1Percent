@@ -1,0 +1,10 @@
+{
+  "id": "easy-word-games-6",
+  "category": "Word games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads TRDEE. Cross out positions [2] (count from 1 on the original). What remains?",
+  "answer": "TREE",
+  "pattern": "TREE"
+}

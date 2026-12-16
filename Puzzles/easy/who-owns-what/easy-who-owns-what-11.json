@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-11",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Riya', 'Jai', 'Joy'] have one pet each from ['hamster', 'fish', 'parrot'], all different. Riya owns the hamster. Jai owns either the hamster or the fish. Who owns the parrot?",
+  "answer": "Joy",
+  "pattern": {
+    "Riya": "hamster",
+    "Jai": "fish",
+    "Joy": "parrot"
+  }
+}

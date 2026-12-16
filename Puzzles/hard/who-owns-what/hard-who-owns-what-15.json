@@ -1,0 +1,16 @@
+{
+  "id": "hard-who-owns-what-15",
+  "category": "Who owns what?",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Noor', 'Ravi', 'Kiran', 'Asha', 'Pia'] have one pet each from ['fish', 'turtle', 'parrot', 'rabbit', 'dog'], all different. Noor owns the fish. Asha owns either the parrot or the rabbit. Ravi owns either the fish or the turtle. Kiran owns either the turtle or the parrot. Who owns the dog?",
+  "answer": "Pia",
+  "pattern": {
+    "Noor": "fish",
+    "Ravi": "turtle",
+    "Kiran": "parrot",
+    "Asha": "rabbit",
+    "Pia": "dog"
+  }
+}

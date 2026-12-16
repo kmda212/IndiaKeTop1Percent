@@ -1,0 +1,27 @@
+{
+  "id": "medium-comparing-areas-17",
+  "category": "Comparing areas",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which rug covers the most floor? Give its number, starting at 1. Sizes in metres: [[3, 5], [2, 7], [5, 6], [5, 8]]",
+  "answer": "4",
+  "pattern": [
+    [
+      2,
+      7
+    ],
+    [
+      3,
+      5
+    ],
+    [
+      5,
+      6
+    ],
+    [
+      5,
+      8
+    ]
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hard-truth-and-lies-8",
+  "category": "Truth and lies",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "One prize is in one of ['A', 'B', 'C', 'D', 'E']. Exactly 3 sign(s) are true. Signs: In D, In B, In E, In B, In B. Which box wins?",
+  "answer": "B",
+  "pattern": [
+    [
+      [
+        "B",
+        true
+      ],
+      [
+        "B",
+        true
+      ],
+      [
+        "B",
+        true
+      ],
+      [
+        "D",
+        true
+      ],
+      [
+        "E",
+        true
+      ]
+    ],
+    3
+  ]
+}

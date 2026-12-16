@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-20",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "701",
+  "pattern": [
+    359,
+    372,
+    506,
+    668,
+    701,
+    790,
+    924,
+    954
+  ],
+  "preview": [
+    372,
+    790,
+    701,
+    668,
+    924,
+    954,
+    359,
+    506
+  ],
+  "options": [
+    "153",
+    "753",
+    "701",
+    "643"
+  ]
+}

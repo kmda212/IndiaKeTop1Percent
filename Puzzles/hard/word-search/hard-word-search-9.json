@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-9",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['RABBIT', 'LADDER', 'BASKET', 'CANDLE', 'CARROT', 'CAMERA', 'WINDOW']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BASKET, CANDLE, RABBIT, WINDOW",
+  "pattern": [
+    "BASKET",
+    "CANDLE",
+    "RABBIT",
+    "WINDOW"
+  ],
+  "visual": [
+    "CANDLE",
+    "ZQZXXZ",
+    "XQXQQZ",
+    "WINDOW",
+    "TIBBAR",
+    "TEKSAB",
+    "XQZQXZ",
+    "XXQQQQ"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-11",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as RAUGS?",
+  "answer": "SUGAR",
+  "pattern": [
+    "A",
+    "G",
+    "R",
+    "S",
+    "U"
+  ],
+  "options": [
+    "SHIRT",
+    "APPLE",
+    "SUGAR",
+    "TIGER"
+  ]
+}

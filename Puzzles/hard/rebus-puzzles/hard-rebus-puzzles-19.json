@@ -1,0 +1,15 @@
+{
+  "id": "hard-rebus-puzzles-19",
+  "category": "Rebus puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Read this word picture as 'X inside Y'. Which two-letter word is hidden inside GARDEN?",
+  "answer": "IN",
+  "pattern": [
+    "GARDEN",
+    "IN",
+    1
+  ],
+  "visual": "GINARDEN"
+}

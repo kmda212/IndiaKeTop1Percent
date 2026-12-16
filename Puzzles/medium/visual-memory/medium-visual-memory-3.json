@@ -1,0 +1,31 @@
+{
+  "id": "medium-visual-memory-3",
+  "category": "Visual memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "692",
+  "pattern": [
+    287,
+    635,
+    692,
+    751,
+    899,
+    933
+  ],
+  "preview": [
+    933,
+    635,
+    287,
+    899,
+    751,
+    692
+  ],
+  "options": [
+    "739",
+    "780",
+    "692",
+    "980"
+  ]
+}

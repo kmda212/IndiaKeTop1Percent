@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-8",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Jay is Sam's father. Raj is Jay's father. How is Raj's brother related to Jay?",
+  "answer": "uncle",
+  "pattern": [
+    [
+      "father",
+      "father"
+    ],
+    "brother"
+  ]
+}

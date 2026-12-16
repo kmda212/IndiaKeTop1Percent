@@ -1,0 +1,15 @@
+{
+  "id": "easy-family-relationships-17",
+  "category": "Family relationships",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Mira is Sam's mother. How is Mira's sister's daughter related to Sam?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "mother"
+    ],
+    "sister's daughter"
+  ]
+}

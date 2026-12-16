@@ -1,0 +1,18 @@
+{
+  "id": "hard-card-games-14",
+  "category": "Card games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your clubs are [3, 5, 6, 2]. Which clubs card completes a run of 5 consecutive ranks?",
+  "answer": "4",
+  "pattern": [
+    "clubs",
+    [
+      2,
+      3,
+      5,
+      6
+    ]
+  ]
+}

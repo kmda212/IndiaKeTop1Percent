@@ -1,0 +1,10 @@
+{
+  "id": "medium-codes-and-ciphers-20",
+  "category": "Codes and ciphers",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 3-12-15-21-4.",
+  "answer": "CLOUD",
+  "pattern": "CLOUD"
+}

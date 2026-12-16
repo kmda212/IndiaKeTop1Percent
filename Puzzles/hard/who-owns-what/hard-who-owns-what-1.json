@@ -1,0 +1,16 @@
+{
+  "id": "hard-who-owns-what-1",
+  "category": "Who owns what?",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Riya', 'Asha', 'Kiran', 'Ravi', 'Joy'] have one pet each from ['parrot', 'cat', 'turtle', 'rabbit', 'hamster'], all different. Asha owns either the parrot or the cat. Ravi owns either the turtle or the rabbit. Kiran owns either the cat or the turtle. Riya owns the parrot. Who owns the hamster?",
+  "answer": "Joy",
+  "pattern": {
+    "Riya": "parrot",
+    "Asha": "cat",
+    "Kiran": "turtle",
+    "Ravi": "rabbit",
+    "Joy": "hamster"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-12",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as TTREUL?",
+  "answer": "TURTLE",
+  "pattern": [
+    "E",
+    "L",
+    "R",
+    "T",
+    "T",
+    "U"
+  ],
+  "options": [
+    "LADDER",
+    "CARROT",
+    "BUTTER",
+    "TURTLE"
+  ]
+}

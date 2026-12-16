@@ -1,0 +1,15 @@
+{
+  "id": "easy-family-relationships-11",
+  "category": "Family relationships",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Pia is Sam's mother. How is Pia's father related to Sam?",
+  "answer": "grandfather",
+  "pattern": [
+    [
+      "mother"
+    ],
+    "father"
+  ]
+}

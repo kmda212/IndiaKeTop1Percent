@@ -1,0 +1,17 @@
+{
+  "id": "hard-seating-arrangements-20",
+  "category": "Seating arrangements",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "At the cinema: Arun is immediately left of Dev. Joy is immediately left of Ravi. Ravi is immediately left of Kiran. Dev is immediately left of Joy. Ali is immediately left of Arun. Who sits in seat 2 from the left?",
+  "answer": "Arun",
+  "pattern": [
+    "Ali",
+    "Arun",
+    "Dev",
+    "Joy",
+    "Ravi",
+    "Kiran"
+  ]
+}

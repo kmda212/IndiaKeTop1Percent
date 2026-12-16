@@ -1,0 +1,27 @@
+{
+  "id": "easy-visual-memory-8",
+  "category": "Visual memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "409",
+  "pattern": [
+    181,
+    270,
+    409,
+    579
+  ],
+  "preview": [
+    579,
+    270,
+    409,
+    181
+  ],
+  "options": [
+    "532",
+    "409",
+    "776",
+    "518"
+  ]
+}

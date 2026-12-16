@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-5",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Asha is 1 year(s) older than Pia. Jai is 8 year(s) older than Asha. Ali is 1 year(s) older than Jai. Youngest first, who bats in position 1?",
+  "answer": "Pia",
+  "pattern": [
+    [
+      1,
+      8,
+      1
+    ],
+    0
+  ]
+}

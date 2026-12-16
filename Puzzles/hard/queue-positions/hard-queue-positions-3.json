@@ -1,0 +1,15 @@
+{
+  "id": "hard-queue-positions-3",
+  "category": "Queue positions",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "At the ticket counter, 18 people are ahead of Pia and 13 behind her. 11 from the front leave. Another 7 join at the back. How many people are now in line, including Pia?",
+  "answer": "28",
+  "pattern": [
+    13,
+    18,
+    11,
+    7
+  ]
+}

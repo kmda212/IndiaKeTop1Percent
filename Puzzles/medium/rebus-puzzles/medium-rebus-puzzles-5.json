@@ -1,0 +1,15 @@
+{
+  "id": "medium-rebus-puzzles-5",
+  "category": "Rebus puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Read this word picture as 'X inside Y'. Which two-letter word is hidden inside WATER?",
+  "answer": "UP",
+  "pattern": [
+    "WATER",
+    "UP",
+    3
+  ],
+  "visual": "WATUPER"
+}

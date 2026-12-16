@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-6",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "coconut palm, garlic bread, iced tea",
+  "pattern": [
+    "🌴🥥",
+    "🧄🍞",
+    "🧊🍵"
+  ],
+  "visual": "🌴🥥 | 🧄🍞 | 🧊🍵",
+  "options": [
+    "apple pie, garlic bread, iced tea",
+    "cheeseburger, garlic bread, iced tea",
+    "coconut palm, garlic bread, iced tea",
+    "honeybee, garlic bread, iced tea"
+  ]
+}

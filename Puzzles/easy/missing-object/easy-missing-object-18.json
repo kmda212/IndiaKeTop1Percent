@@ -1,0 +1,29 @@
+{
+  "id": "easy-missing-object-18",
+  "category": "Missing object",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What disappeared from the shelf?",
+  "answer": "book",
+  "pattern": [
+    [
+      "book",
+      "cap",
+      "pen",
+      "watch"
+    ],
+    "book"
+  ],
+  "preview": [
+    "watch",
+    "book",
+    "cap",
+    "pen"
+  ],
+  "visual": [
+    "watch",
+    "cap",
+    "pen"
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "id": "hard-water-flow-11",
+  "category": "Water flow",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Empty tanks start filling together. Each pair shows litres needed and litres per minute. Which tank fills first? Number from 1. [[30, 3], [12, 4], [21, 3], [48, 4], [30, 6]]",
+  "answer": "2",
+  "pattern": [
+    [
+      12,
+      4
+    ],
+    [
+      21,
+      3
+    ],
+    [
+      30,
+      3
+    ],
+    [
+      30,
+      6
+    ],
+    [
+      48,
+      4
+    ]
+  ]
+}

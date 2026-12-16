@@ -1,0 +1,15 @@
+{
+  "id": "medium-hidden-assumptions-13",
+  "category": "Hidden assumptions",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A farmer owns 35 sheep. All but 14 go indoors. Then 13 come back out. How many remain outside?",
+  "answer": "27",
+  "pattern": [
+    35,
+    14,
+    13,
+    false
+  ]
+}

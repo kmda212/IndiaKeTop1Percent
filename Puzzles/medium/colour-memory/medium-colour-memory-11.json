@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-11",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the cap?",
+  "answer": "red",
+  "pattern": {
+    "brush": "pink",
+    "spoon": "green",
+    "book": "purple",
+    "cap": "red",
+    "lamp": "blue",
+    "key": "brown"
+  },
+  "preview": {
+    "brush": "pink",
+    "spoon": "green",
+    "book": "purple",
+    "cap": "red",
+    "lamp": "blue",
+    "key": "brown"
+  }
+}

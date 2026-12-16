@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-14",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as POSH?",
+  "answer": "SHOP",
+  "pattern": [
+    "H",
+    "O",
+    "P",
+    "S"
+  ],
+  "options": [
+    "MOON",
+    "SHOP",
+    "HAND",
+    "CAKE"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-13",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the spoon?",
+  "answer": "orange",
+  "pattern": {
+    "spoon": "orange",
+    "mug": "purple",
+    "brush": "green",
+    "pencil": "brown"
+  },
+  "preview": {
+    "spoon": "orange",
+    "mug": "purple",
+    "brush": "green",
+    "pencil": "brown"
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "id": "medium-card-games-4",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your spades are [9, 7, 10]. Which spades card completes a run of 4 consecutive ranks?",
+  "answer": "8",
+  "pattern": [
+    "spades",
+    [
+      7,
+      9,
+      10
+    ]
+  ]
+}

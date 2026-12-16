@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-5",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Jay is Ram's father. Dev is Jay's father. Ram is Sam's father. How is Dev's brother related to Jay?",
+  "answer": "uncle",
+  "pattern": [
+    [
+      "father",
+      "father",
+      "father"
+    ],
+    "brother"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-7",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the cap?",
+  "answer": "green",
+  "pattern": {
+    "brush": "brown",
+    "pencil": "purple",
+    "key": "orange",
+    "cap": "green"
+  },
+  "preview": {
+    "brush": "brown",
+    "pencil": "purple",
+    "key": "orange",
+    "cap": "green"
+  }
+}

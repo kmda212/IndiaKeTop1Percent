@@ -1,0 +1,14 @@
+{
+  "id": "hard-alarm-clocks-10",
+  "category": "Alarm clocks",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "It is 23:55. Your alarm is set for 07:35 tomorrow. You snooze it twice for 5 minutes each. How many minutes from now until the final ring?",
+  "answer": "470",
+  "pattern": [
+    1435,
+    455,
+    5
+  ]
+}

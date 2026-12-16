@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-13",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "moonlight",
+  "pattern": [
+    "🌙💡"
+  ],
+  "visual": "🌙💡",
+  "options": [
+    "fish sandwich",
+    "garlic bread",
+    "milk chocolate",
+    "moonlight"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-19",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the brush?",
+  "answer": "black",
+  "pattern": {
+    "spoon": "purple",
+    "bat": "orange",
+    "pen": "blue",
+    "brush": "black",
+    "book": "brown",
+    "mug": "pink",
+    "bag": "green",
+    "key": "red"
+  },
+  "preview": {
+    "spoon": "purple",
+    "bat": "orange",
+    "pen": "blue",
+    "brush": "black",
+    "book": "brown",
+    "mug": "pink",
+    "bag": "green",
+    "key": "red"
+  }
+}

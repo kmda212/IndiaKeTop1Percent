@@ -1,0 +1,15 @@
+{
+  "id": "easy-balance-scales-9",
+  "category": "Balance scales",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "13 identical apples balance 11 identical oranges. With 52 apples on that side, how many oranges balance it?",
+  "answer": "44",
+  "pattern": [
+    13,
+    11,
+    4,
+    0
+  ]
+}

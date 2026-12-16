@@ -1,0 +1,26 @@
+{
+  "id": "medium-route-optimization-4",
+  "category": "Route optimization",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Three delivery routes have these legs in km: [[4, 9, 5], [5, 8, 9], [6, 2, 4]]. How long is the shortest route in km?",
+  "answer": "12",
+  "pattern": [
+    [
+      2,
+      4,
+      6
+    ],
+    [
+      4,
+      5,
+      9
+    ],
+    [
+      5,
+      8,
+      9
+    ]
+  ]
+}

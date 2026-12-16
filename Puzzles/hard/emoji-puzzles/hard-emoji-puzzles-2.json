@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-2",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "mango juice, tomato soup, lemon tea",
+  "pattern": [
+    "🥭🧃",
+    "🍅🥣",
+    "🍋🍵"
+  ],
+  "visual": "🥭🧃 | 🍅🥣 | 🍋🍵",
+  "options": [
+    "iced tea, tomato soup, lemon tea",
+    "mango juice, snowman, lemon tea",
+    "mango juice, tomato soup, bookworm",
+    "mango juice, tomato soup, lemon tea"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "medium-position-memory-15",
+  "category": "Position memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the cap? Count from 1 on the left.",
+  "answer": "3",
+  "pattern": [
+    "bat",
+    "bag",
+    "cap",
+    "pen",
+    "brush",
+    "key"
+  ],
+  "preview": [
+    "bat",
+    "bag",
+    "cap",
+    "pen",
+    "brush",
+    "key"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-13",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "cheeseburger, sunflower, houseboat",
+  "pattern": [
+    "🧀🍔",
+    "☀🌻",
+    "🏠🚤"
+  ],
+  "visual": "🧀🍔 | ☀🌻 | 🏠🚤",
+  "options": [
+    "cheeseburger, sunflower, houseboat",
+    "cheeseburger, sunflower, mushroom pizza",
+    "lemon tea, sunflower, houseboat",
+    "potato fries, sunflower, houseboat"
+  ]
+}

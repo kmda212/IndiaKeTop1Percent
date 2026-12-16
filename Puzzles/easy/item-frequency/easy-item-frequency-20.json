@@ -1,0 +1,14 @@
+{
+  "id": "easy-item-frequency-20",
+  "category": "Item frequency",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which drink sold most? Orders: water, milk, tea, water, water, milk, water, water, tea, water, water, tea",
+  "answer": "water",
+  "pattern": [
+    2,
+    3,
+    7
+  ]
+}

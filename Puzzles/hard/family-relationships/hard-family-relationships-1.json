@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-1",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Pia is Sam's mother. Dev is Pia's father. Tara is Dev's mother. How is Tara's mother related to Dev?",
+  "answer": "grandmother",
+  "pattern": [
+    [
+      "mother",
+      "father",
+      "mother"
+    ],
+    "mother"
+  ]
+}

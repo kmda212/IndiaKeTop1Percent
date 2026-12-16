@@ -1,0 +1,10 @@
+{
+  "id": "hard-word-games-18",
+  "category": "Word games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads BAESBKEPT. Cross out positions [2, 4, 7] (count from 1 on the original). What remains?",
+  "answer": "BASKET",
+  "pattern": "BASKET"
+}

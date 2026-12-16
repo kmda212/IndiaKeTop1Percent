@@ -1,0 +1,14 @@
+{
+  "id": "easy-who-owns-what-6",
+  "category": "Who owns what?",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Arun', 'Pia', 'Riya'] have one pet each from ['hamster', 'parrot', 'cat'], all different. Arun owns the hamster. Pia owns either the hamster or the parrot. Who owns the cat?",
+  "answer": "Riya",
+  "pattern": {
+    "Arun": "hamster",
+    "Pia": "parrot",
+    "Riya": "cat"
+  }
+}

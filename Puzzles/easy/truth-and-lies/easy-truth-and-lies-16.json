@@ -1,0 +1,26 @@
+{
+  "id": "easy-truth-and-lies-16",
+  "category": "Truth and lies",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "One prize is in one of ['A', 'B', 'C']. Exactly 1 sign(s) are true. Signs: Not in C, In B, In B. Which box wins?",
+  "answer": "A",
+  "pattern": [
+    [
+      [
+        "B",
+        true
+      ],
+      [
+        "B",
+        true
+      ],
+      [
+        "C",
+        false
+      ]
+    ],
+    1
+  ]
+}

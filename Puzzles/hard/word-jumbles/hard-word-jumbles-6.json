@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-6",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ERRYCH?",
+  "answer": "CHERRY",
+  "pattern": [
+    "C",
+    "E",
+    "H",
+    "R",
+    "R",
+    "Y"
+  ],
+  "options": [
+    "TURTLE",
+    "BOTTLE",
+    "LADDER",
+    "CHERRY"
+  ]
+}

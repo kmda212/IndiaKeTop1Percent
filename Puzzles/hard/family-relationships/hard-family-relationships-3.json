@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-3",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Uma is Jay's mother. Jay is Pia's father. Pia is Sam's mother. How is Uma's sister's husband related to Jay?",
+  "answer": "uncle",
+  "pattern": [
+    [
+      "mother",
+      "father",
+      "mother"
+    ],
+    "sister's husband"
+  ]
+}

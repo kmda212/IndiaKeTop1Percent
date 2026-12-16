@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-3",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as EHOSS?",
+  "answer": "SHOES",
+  "pattern": [
+    "E",
+    "H",
+    "O",
+    "S",
+    "S"
+  ],
+  "options": [
+    "SHOES",
+    "SHEEP",
+    "TRAIN",
+    "CHAIR"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-14",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "403",
+  "pattern": [
+    110,
+    140,
+    403,
+    485,
+    608,
+    811,
+    851,
+    999
+  ],
+  "preview": [
+    485,
+    999,
+    608,
+    403,
+    851,
+    140,
+    110,
+    811
+  ],
+  "options": [
+    "825",
+    "403",
+    "968",
+    "189"
+  ]
+}

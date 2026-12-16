@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-13",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['SHOES', 'TRAIN', 'SHEEP', 'SHIRT', 'APPLE', 'PLANT']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "APPLE, SHEEP, TRAIN",
+  "pattern": [
+    "APPLE",
+    "SHEEP",
+    "TRAIN"
+  ],
+  "visual": [
+    "QXQXZ",
+    "ZXZZX",
+    "ELPPA",
+    "PEEHS",
+    "ZXQQQ",
+    "XZXZZ",
+    "NIART"
+  ]
+}

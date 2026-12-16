@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-7",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['BOOK', 'ROAD', 'MILK', 'STAR', 'SAND']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "ROAD, STAR",
+  "pattern": [
+    "ROAD",
+    "STAR"
+  ],
+  "visual": [
+    "STAR",
+    "QZQZ",
+    "QZXZ",
+    "ZZXX",
+    "XQZZ",
+    "ROAD"
+  ]
+}

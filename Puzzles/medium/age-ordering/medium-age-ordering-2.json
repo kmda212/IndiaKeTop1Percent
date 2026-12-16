@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-2",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Jai is 2 year(s) older than Tara. Arun is 1 year(s) older than Asha. Tara is 5 year(s) older than Arun. Youngest first, who bats in position 3?",
+  "answer": "Tara",
+  "pattern": [
+    [
+      1,
+      5,
+      2
+    ],
+    2
+  ]
+}

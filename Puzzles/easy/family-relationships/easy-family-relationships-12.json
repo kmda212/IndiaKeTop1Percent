@@ -1,0 +1,15 @@
+{
+  "id": "easy-family-relationships-12",
+  "category": "Family relationships",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Raj is Sam's father. How is Raj's sister's son related to Sam?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "father"
+    ],
+    "sister's son"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "hard-odd-one-out-14",
+  "category": "Odd one out",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each sock has one print. Which print has no partner?",
+  "answer": "♫",
+  "pattern": [
+    "▲",
+    "▲",
+    "◆",
+    "◆",
+    "☀",
+    "☀",
+    "☘",
+    "☘",
+    "♥",
+    "♥",
+    "♫"
+  ],
+  "visual": "▲ ◆ ☀ ☘ ♥ ♫ ◆ ☀ ♥ ▲ ☘"
+}

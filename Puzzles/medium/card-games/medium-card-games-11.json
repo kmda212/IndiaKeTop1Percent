@@ -1,0 +1,17 @@
+{
+  "id": "medium-card-games-11",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your hearts are [7, 5, 8]. Which hearts card completes a run of 4 consecutive ranks?",
+  "answer": "6",
+  "pattern": [
+    "hearts",
+    [
+      5,
+      7,
+      8
+    ]
+  ]
+}

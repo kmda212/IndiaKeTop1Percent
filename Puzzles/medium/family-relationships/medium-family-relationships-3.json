@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-3",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Pia is Sam's mother. Ram is Pia's father. How is Ram's father related to Pia?",
+  "answer": "grandfather",
+  "pattern": [
+    [
+      "mother",
+      "father"
+    ],
+    "father"
+  ]
+}

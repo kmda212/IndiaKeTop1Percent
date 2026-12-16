@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-12",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ravi is 3 year(s) older than Dev. Dev is 1 year(s) older than Joy. Riya is 6 year(s) older than Ravi. Youngest first, who bats in position 2?",
+  "answer": "Dev",
+  "pattern": [
+    [
+      1,
+      3,
+      6
+    ],
+    1
+  ]
+}

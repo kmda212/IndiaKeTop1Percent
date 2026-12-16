@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-20",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as OELTBT?",
+  "answer": "BOTTLE",
+  "pattern": [
+    "B",
+    "E",
+    "L",
+    "O",
+    "T",
+    "T"
+  ],
+  "options": [
+    "WINDOW",
+    "BOTTLE",
+    "PILLOW",
+    "FOREST"
+  ]
+}

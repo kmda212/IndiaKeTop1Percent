@@ -1,0 +1,15 @@
+{
+  "id": "medium-dice-6",
+  "category": "Numbered dice",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many spaces does Kabir move? Add the bottom faces. Opposite faces add to 7.",
+  "answer": "12",
+  "pattern": [
+    2,
+    3,
+    4
+  ],
+  "visual": "⚁ ⚂ ⚃"
+}

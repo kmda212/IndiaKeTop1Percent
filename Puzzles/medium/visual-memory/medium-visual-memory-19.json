@@ -1,0 +1,31 @@
+{
+  "id": "medium-visual-memory-19",
+  "category": "Visual memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "698",
+  "pattern": [
+    623,
+    638,
+    698,
+    791,
+    934,
+    935
+  ],
+  "preview": [
+    935,
+    698,
+    623,
+    638,
+    791,
+    934
+  ],
+  "options": [
+    "644",
+    "114",
+    "698",
+    "278"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-10",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ram is Sam's father. Raj is Ram's father. Dev is Raj's father. How is Dev's mother's sister related to Raj?",
+  "answer": "great-aunt",
+  "pattern": [
+    [
+      "father",
+      "father",
+      "father"
+    ],
+    "mother's sister"
+  ]
+}

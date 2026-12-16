@@ -1,0 +1,21 @@
+{
+  "id": "easy-scheduling-14",
+  "category": "Scheduling",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each team's available days: [['Wednesday', 'Tuesday', 'Saturday'], ['Friday', 'Saturday', 'Monday']]. Which day works for everyone?",
+  "answer": "Saturday",
+  "pattern": [
+    [
+      "Friday",
+      "Monday",
+      "Saturday"
+    ],
+    [
+      "Saturday",
+      "Tuesday",
+      "Wednesday"
+    ]
+  ]
+}

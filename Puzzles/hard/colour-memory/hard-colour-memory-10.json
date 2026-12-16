@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-10",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the book?",
+  "answer": "orange",
+  "pattern": {
+    "cap": "blue",
+    "lamp": "purple",
+    "pencil": "green",
+    "book": "orange",
+    "brush": "red",
+    "mug": "black",
+    "bat": "brown",
+    "watch": "pink"
+  },
+  "preview": {
+    "cap": "blue",
+    "lamp": "purple",
+    "pencil": "green",
+    "book": "orange",
+    "brush": "red",
+    "mug": "black",
+    "bat": "brown",
+    "watch": "pink"
+  }
+}

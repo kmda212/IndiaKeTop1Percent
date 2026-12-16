@@ -1,0 +1,15 @@
+{
+  "id": "medium-rebus-puzzles-7",
+  "category": "Rebus puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Read this word picture as 'X inside Y'. Which two-letter word is hidden inside TRAIN?",
+  "answer": "UP",
+  "pattern": [
+    "TRAIN",
+    "UP",
+    2
+  ],
+  "visual": "TRUPAIN"
+}

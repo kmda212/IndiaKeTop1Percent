@@ -1,0 +1,10 @@
+{
+  "id": "easy-codes-and-ciphers-11",
+  "category": "Codes and ciphers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 6-15-18-11.",
+  "answer": "FORK",
+  "pattern": "FORK"
+}

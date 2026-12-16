@@ -1,0 +1,10 @@
+{
+  "id": "easy-word-games-8",
+  "category": "Word games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads SWTAR. Cross out positions [1] (count from 1 on the original). What remains?",
+  "answer": "STAR",
+  "pattern": "STAR"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "medium-mirror-images-8",
+  "category": "Mirror images",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign uses symmetric block letters. What will a mirror show from left to right?",
+  "answer": "MIXAYI",
+  "pattern": "IYAXIM",
+  "visual": "IYAXIM"
+}

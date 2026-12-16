@@ -1,0 +1,16 @@
+{
+  "id": "easy-overlapping-objects-8",
+  "category": "Overlapping objects",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "These cards lie flat. pink covers part of black. green covers part of red. black covers part of green. purple covers part of pink. Which card is on top?",
+  "answer": "purple",
+  "pattern": [
+    "purple",
+    "pink",
+    "black",
+    "green",
+    "red"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-1",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "tomato soup",
+  "pattern": [
+    "🍅🥣"
+  ],
+  "visual": "🍅🥣",
+  "options": [
+    "apple pie",
+    "houseboat",
+    "sunflower",
+    "tomato soup"
+  ]
+}

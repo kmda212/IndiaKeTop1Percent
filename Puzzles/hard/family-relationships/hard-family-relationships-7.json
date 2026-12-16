@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-7",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Mira is Uma's mother. Uma is Pia's mother. Pia is Sam's mother. How is Mira's sister related to Uma?",
+  "answer": "aunt",
+  "pattern": [
+    [
+      "mother",
+      "mother",
+      "mother"
+    ],
+    "sister"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "id": "medium-truth-and-lies-20",
+  "category": "Truth and lies",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "One prize is in one of ['A', 'B', 'C', 'D']. Exactly 1 sign(s) are true. Signs: Not in D, In C, Not in C, In C. Which box wins?",
+  "answer": "D",
+  "pattern": [
+    [
+      [
+        "C",
+        false
+      ],
+      [
+        "C",
+        true
+      ],
+      [
+        "C",
+        true
+      ],
+      [
+        "D",
+        false
+      ]
+    ],
+    1
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "medium-container-capacity-16",
+  "category": "Container capacity",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A stall has 8500 ml of juice and keeps 500 ml aside. How many full 450 ml bottles can it sell?",
+  "answer": "17",
+  "pattern": [
+    8500,
+    500,
+    450
+  ]
+}

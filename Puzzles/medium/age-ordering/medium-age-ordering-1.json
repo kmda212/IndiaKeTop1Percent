@@ -1,0 +1,17 @@
+{
+  "id": "medium-age-ordering-1",
+  "category": "Age ordering",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Noor is 2 year(s) older than Ravi. Ravi is 11 year(s) older than Pia. Pia is 1 year(s) older than Tara. Youngest first, who bats in position 3?",
+  "answer": "Ravi",
+  "pattern": [
+    [
+      1,
+      11,
+      2
+    ],
+    2
+  ]
+}

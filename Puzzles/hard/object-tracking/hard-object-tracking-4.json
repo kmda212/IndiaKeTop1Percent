@@ -1,0 +1,65 @@
+{
+  "id": "hard-object-tracking-4",
+  "category": "Object tracking",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Swap the cups at each pair of positions shown, in order. Where is the coin now?",
+  "answer": "5",
+  "pattern": [
+    5,
+    [
+      [
+        2,
+        3
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        3,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        3,
+        7
+      ],
+      [
+        3,
+        7
+      ]
+    ]
+  ],
+  "preview": "Coin under cup 5 of 8, numbered from 1.",
+  "visual": [
+    [
+      2,
+      3
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      6
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      3,
+      7
+    ],
+    [
+      3,
+      7
+    ]
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-3",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "lemon tea, football",
+  "pattern": [
+    "🍋🍵",
+    "🦶⚽"
+  ],
+  "visual": "🍋🍵 | 🦶⚽",
+  "options": [
+    "garlic bread, football",
+    "lemon tea, football",
+    "orange juice, football",
+    "snowman, football"
+  ]
+}

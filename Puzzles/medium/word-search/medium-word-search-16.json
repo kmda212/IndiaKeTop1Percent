@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-16",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['PIANO', 'BEACH', 'CHAIR', 'BREAD', 'TIGER', 'TABLE']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BREAD, CHAIR, TIGER",
+  "pattern": [
+    "BREAD",
+    "CHAIR",
+    "TIGER"
+  ],
+  "visual": [
+    "QQZQQ",
+    "CHAIR",
+    "XQQZZ",
+    "DAERB",
+    "REGIT",
+    "ZQQXZ",
+    "QQXQZ"
+  ]
+}

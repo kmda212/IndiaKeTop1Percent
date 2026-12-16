@@ -1,0 +1,21 @@
+{
+  "id": "easy-position-memory-5",
+  "category": "Position memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the cap? Count from 1 on the left.",
+  "answer": "4",
+  "pattern": [
+    "pencil",
+    "key",
+    "bag",
+    "cap"
+  ],
+  "preview": [
+    "pencil",
+    "key",
+    "bag",
+    "cap"
+  ]
+}

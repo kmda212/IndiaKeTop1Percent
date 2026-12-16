@@ -1,0 +1,16 @@
+{
+  "id": "medium-family-relationships-11",
+  "category": "Family relationships",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Raj is Sam's father. Pia is Raj's mother. How is Pia's sister's daughter related to Raj?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "father",
+      "mother"
+    ],
+    "sister's daughter"
+  ]
+}

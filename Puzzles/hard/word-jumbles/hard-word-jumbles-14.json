@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-14",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ETTUBR?",
+  "answer": "BUTTER",
+  "pattern": [
+    "B",
+    "E",
+    "R",
+    "T",
+    "T",
+    "U"
+  ],
+  "options": [
+    "BUTTER",
+    "PENCIL",
+    "BRIDGE",
+    "WINDOW"
+  ]
+}

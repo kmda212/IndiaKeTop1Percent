@@ -1,0 +1,10 @@
+{
+  "id": "easy-word-games-17",
+  "category": "Word games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads WOLKF. Cross out positions [3] (count from 1 on the original). What remains?",
+  "answer": "WOLF",
+  "pattern": "WOLF"
+}

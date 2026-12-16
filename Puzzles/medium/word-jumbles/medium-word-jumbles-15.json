@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-15",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ERGNE?",
+  "answer": "GREEN",
+  "pattern": [
+    "E",
+    "E",
+    "G",
+    "N",
+    "R"
+  ],
+  "options": [
+    "CLOUD",
+    "PLANT",
+    "GREEN",
+    "CLOCK"
+  ]
+}

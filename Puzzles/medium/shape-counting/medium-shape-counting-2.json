@@ -1,0 +1,14 @@
+{
+  "id": "medium-shape-counting-2",
+  "category": "Shape counting",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Separate triangular flags have [6, 5, 4] small triangular panels respectively. All seams run from the apex to the base. How many triangles of all sizes can you trace in total?",
+  "answer": "46",
+  "pattern": [
+    4,
+    5,
+    6
+  ]
+}

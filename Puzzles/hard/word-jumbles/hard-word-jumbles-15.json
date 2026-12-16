@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-15",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ERCAMA?",
+  "answer": "CAMERA",
+  "pattern": [
+    "A",
+    "A",
+    "C",
+    "E",
+    "M",
+    "R"
+  ],
+  "options": [
+    "BUTTER",
+    "PENCIL",
+    "BANANA",
+    "CAMERA"
+  ]
+}

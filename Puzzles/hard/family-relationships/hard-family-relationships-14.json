@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-14",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Uma is Sam's mother. Jay is Uma's father. Ram is Jay's father. How is Ram's father's brother related to Jay?",
+  "answer": "great-uncle",
+  "pattern": [
+    [
+      "mother",
+      "father",
+      "father"
+    ],
+    "father's brother"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-9",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "garlic bread, sunflower",
+  "pattern": [
+    "🧄🍞",
+    "☀🌻"
+  ],
+  "visual": "🧄🍞 | ☀🌻",
+  "options": [
+    "cheeseburger, sunflower",
+    "garlic bread, fire truck",
+    "garlic bread, garlic bread",
+    "garlic bread, sunflower"
+  ]
+}

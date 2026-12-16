@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-18",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Dev is 14. Riya is 17. Pia is 13. Youngest first, who bats in position 2?",
+  "answer": "Dev",
+  "pattern": [
+    [
+      13,
+      14,
+      17
+    ],
+    1
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "medium-alarm-clocks-2",
+  "category": "Alarm clocks",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "It is 19:35. Your alarm is set for 08:10 tomorrow. How many minutes from now until the final ring?",
+  "answer": "755",
+  "pattern": [
+    1175,
+    490,
+    0
+  ]
+}

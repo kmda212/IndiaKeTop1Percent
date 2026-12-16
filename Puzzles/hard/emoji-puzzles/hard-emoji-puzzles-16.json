@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-16",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "raincoat, football, peanut butter",
+  "pattern": [
+    "🌧🧥",
+    "🦶⚽",
+    "🥜🧈"
+  ],
+  "visual": "🌧🧥 | 🦶⚽ | 🥜🧈",
+  "options": [
+    "raincoat, football, grape juice",
+    "raincoat, football, peanut butter",
+    "raincoat, toothbrush, peanut butter",
+    "strawberry ice cream, football, peanut butter"
+  ]
+}

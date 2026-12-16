@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-2",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "garlic bread",
+  "pattern": [
+    "🧄🍞"
+  ],
+  "visual": "🧄🍞",
+  "options": [
+    "football",
+    "garlic bread",
+    "raincoat",
+    "sunflower"
+  ]
+}

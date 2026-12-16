@@ -1,0 +1,16 @@
+{
+  "id": "easy-card-games-8",
+  "category": "Card games",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your clubs are [6, 8]. Which clubs card completes a run of 3 consecutive ranks?",
+  "answer": "7",
+  "pattern": [
+    "clubs",
+    [
+      6,
+      8
+    ]
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-5",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "honeybee, garlic bread",
+  "pattern": [
+    "🍯🐝",
+    "🧄🍞"
+  ],
+  "visual": "🍯🐝 | 🧄🍞",
+  "options": [
+    "honeybee, garlic bread",
+    "honeybee, moonlight",
+    "honeybee, peanut butter",
+    "milk chocolate, garlic bread"
+  ]
+}

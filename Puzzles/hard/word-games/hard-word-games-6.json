@@ -1,0 +1,10 @@
+{
+  "id": "hard-word-games-6",
+  "category": "Word games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads BOTTVNLEU. Cross out positions [4, 5, 8] (count from 1 on the original). What remains?",
+  "answer": "BOTTLE",
+  "pattern": "BOTTLE"
+}

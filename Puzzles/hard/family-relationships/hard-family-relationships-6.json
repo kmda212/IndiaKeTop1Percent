@@ -1,0 +1,17 @@
+{
+  "id": "hard-family-relationships-6",
+  "category": "Family relationships",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Uma is Mira's mother. Mira is Ram's mother. Ram is Sam's father. How is Uma's sister's daughter related to Mira?",
+  "answer": "first cousin",
+  "pattern": [
+    [
+      "father",
+      "mother",
+      "mother"
+    ],
+    "sister's daughter"
+  ]
+}

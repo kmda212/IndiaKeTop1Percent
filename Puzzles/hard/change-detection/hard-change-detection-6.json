@@ -1,0 +1,39 @@
+{
+  "id": "hard-change-detection-6",
+  "category": "Change detection",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two objects swapped places? Name them in alphabetical order.",
+  "answer": "bat, brush",
+  "pattern": [
+    "bat",
+    "mug",
+    "brush",
+    "book",
+    "pen",
+    "pencil",
+    "cap",
+    "spoon"
+  ],
+  "preview": [
+    "bat",
+    "mug",
+    "brush",
+    "book",
+    "pen",
+    "pencil",
+    "cap",
+    "spoon"
+  ],
+  "visual": [
+    "brush",
+    "mug",
+    "bat",
+    "book",
+    "pen",
+    "pencil",
+    "cap",
+    "spoon"
+  ]
+}

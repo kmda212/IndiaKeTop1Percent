@@ -1,0 +1,27 @@
+{
+  "id": "easy-visual-memory-20",
+  "category": "Visual memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "878",
+  "pattern": [
+    104,
+    119,
+    260,
+    878
+  ],
+  "preview": [
+    878,
+    119,
+    104,
+    260
+  ],
+  "options": [
+    "214",
+    "393",
+    "878",
+    "774"
+  ]
+}

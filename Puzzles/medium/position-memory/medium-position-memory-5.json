@@ -1,0 +1,25 @@
+{
+  "id": "medium-position-memory-5",
+  "category": "Position memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the key? Count from 1 on the left.",
+  "answer": "2",
+  "pattern": [
+    "bag",
+    "key",
+    "watch",
+    "mug",
+    "lamp",
+    "pencil"
+  ],
+  "preview": [
+    "bag",
+    "key",
+    "watch",
+    "mug",
+    "lamp",
+    "pencil"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "hard-codes-and-ciphers-17",
+  "category": "Codes and ciphers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 23-9-14-4-15-23.",
+  "answer": "WINDOW",
+  "pattern": "WINDOW"
+}

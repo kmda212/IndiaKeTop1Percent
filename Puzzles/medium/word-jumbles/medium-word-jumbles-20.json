@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-20",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as LCOKC?",
+  "answer": "CLOCK",
+  "pattern": [
+    "C",
+    "C",
+    "K",
+    "L",
+    "O"
+  ],
+  "options": [
+    "CLOCK",
+    "HORSE",
+    "HOUSE",
+    "WATER"
+  ]
+}

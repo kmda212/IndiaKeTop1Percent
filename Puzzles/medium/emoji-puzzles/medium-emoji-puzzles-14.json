@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-14",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "fish sandwich, fire truck",
+  "pattern": [
+    "🐟🥪",
+    "🔥🚚"
+  ],
+  "visual": "🐟🥪 | 🔥🚚",
+  "options": [
+    "carrot cake, fire truck",
+    "fish sandwich, fire truck",
+    "fish sandwich, mango juice",
+    "lemon tea, fire truck"
+  ]
+}

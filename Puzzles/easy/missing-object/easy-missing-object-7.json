@@ -1,0 +1,29 @@
+{
+  "id": "easy-missing-object-7",
+  "category": "Missing object",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What disappeared from the shelf?",
+  "answer": "spoon",
+  "pattern": [
+    [
+      "bat",
+      "mug",
+      "pencil",
+      "spoon"
+    ],
+    "spoon"
+  ],
+  "preview": [
+    "spoon",
+    "mug",
+    "bat",
+    "pencil"
+  ],
+  "visual": [
+    "mug",
+    "bat",
+    "pencil"
+  ]
+}

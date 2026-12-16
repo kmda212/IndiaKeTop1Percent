@@ -1,0 +1,17 @@
+{
+  "id": "hard-pattern-completion-16",
+  "category": "Pattern completion",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The bracelet repeats every 5 beads. Which bead comes next?",
+  "answer": "♥",
+  "pattern": [
+    "▲",
+    "★",
+    "☘",
+    "♥",
+    "◆"
+  ],
+  "visual": "▲ ★ ☘ ♥ ◆ ▲ ★ ☘ ♥ ◆ ▲ ★ ☘"
+}

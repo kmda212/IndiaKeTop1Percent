@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-13",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as TLAS?",
+  "answer": "SALT",
+  "pattern": [
+    "A",
+    "L",
+    "S",
+    "T"
+  ],
+  "options": [
+    "WOLF",
+    "CORN",
+    "DOOR",
+    "SALT"
+  ]
+}

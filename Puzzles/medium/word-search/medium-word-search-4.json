@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-4",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['GREEN', 'LEMON', 'CLOUD', 'GRAPE', 'BRICK', 'SHOES']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CLOUD, GREEN, LEMON",
+  "pattern": [
+    "CLOUD",
+    "GREEN",
+    "LEMON"
+  ],
+  "visual": [
+    "XZZQZ",
+    "QQXXZ",
+    "XXZXZ",
+    "ZXZXZ",
+    "DUOLC",
+    "NEERG",
+    "LEMON"
+  ]
+}

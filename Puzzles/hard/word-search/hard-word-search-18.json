@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-18",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['BASKET', 'GARDEN', 'PENCIL', 'FOREST', 'CARROT', 'TICKET', 'LADDER']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CARROT, FOREST, LADDER, PENCIL",
+  "pattern": [
+    "CARROT",
+    "FOREST",
+    "LADDER",
+    "PENCIL"
+  ],
+  "visual": [
+    "LADDER",
+    "FOREST",
+    "QXXZQQ",
+    "CARROT",
+    "QXXQZQ",
+    "XXXZXX",
+    "ZQXQQQ",
+    "LICNEP"
+  ]
+}

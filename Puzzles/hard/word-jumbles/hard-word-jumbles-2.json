@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-2",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as AANNBA?",
+  "answer": "BANANA",
+  "pattern": [
+    "A",
+    "A",
+    "A",
+    "B",
+    "N",
+    "N"
+  ],
+  "options": [
+    "PEPPER",
+    "CAMERA",
+    "FOREST",
+    "BANANA"
+  ]
+}

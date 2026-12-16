@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-5",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as FLWO?",
+  "answer": "WOLF",
+  "pattern": [
+    "F",
+    "L",
+    "O",
+    "W"
+  ],
+  "options": [
+    "BEAR",
+    "STAR",
+    "WOLF",
+    "RICE"
+  ]
+}

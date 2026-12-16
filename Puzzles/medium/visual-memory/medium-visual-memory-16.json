@@ -1,0 +1,31 @@
+{
+  "id": "medium-visual-memory-16",
+  "category": "Visual memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "883",
+  "pattern": [
+    167,
+    598,
+    777,
+    799,
+    883,
+    888
+  ],
+  "preview": [
+    167,
+    777,
+    598,
+    888,
+    799,
+    883
+  ],
+  "options": [
+    "453",
+    "457",
+    "821",
+    "883"
+  ]
+}

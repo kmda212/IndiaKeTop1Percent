@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-6",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as RTSA?",
+  "answer": "STAR",
+  "pattern": [
+    "A",
+    "R",
+    "S",
+    "T"
+  ],
+  "options": [
+    "MILK",
+    "STAR",
+    "SHOP",
+    "BELL"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "hard-word-jumbles-13",
+  "category": "Word jumbles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as RIEGDB?",
+  "answer": "BRIDGE",
+  "pattern": [
+    "B",
+    "D",
+    "E",
+    "G",
+    "I",
+    "R"
+  ],
+  "options": [
+    "FLOWER",
+    "ORANGE",
+    "WINDOW",
+    "BRIDGE"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "id": "easy-pulleys-7",
+  "category": "Pulleys",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A toy lift has 1 supporting rope sections. Each must shorten by the lift's rise. With 0 cm of slack to take up first, how many cm must you pull to raise it 8 cm?",
+  "answer": "8",
+  "pattern": [
+    1,
+    8,
+    0
+  ]
+}

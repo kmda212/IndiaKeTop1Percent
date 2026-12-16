@@ -1,0 +1,10 @@
+{
+  "id": "hard-codes-and-ciphers-10",
+  "category": "Codes and ciphers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 13-1-18-11-5-20.",
+  "answer": "MARKET",
+  "pattern": "MARKET"
+}

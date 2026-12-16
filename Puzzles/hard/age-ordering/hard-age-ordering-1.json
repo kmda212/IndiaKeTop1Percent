@@ -1,0 +1,18 @@
+{
+  "id": "hard-age-ordering-1",
+  "category": "Age ordering",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Joy is 5 year(s) older than Asha. Arun is 1 year(s) older than Joy. Kiran is 6 year(s) older than Jai. Asha is 2 year(s) older than Kiran. Youngest first, who bats in position 2?",
+  "answer": "Kiran",
+  "pattern": [
+    [
+      6,
+      2,
+      5,
+      1
+    ],
+    1
+  ]
+}

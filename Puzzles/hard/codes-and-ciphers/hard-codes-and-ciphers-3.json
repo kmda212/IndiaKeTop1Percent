@@ -1,0 +1,10 @@
+{
+  "id": "hard-codes-and-ciphers-3",
+  "category": "Codes and ciphers",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 7-1-18-4-5-14.",
+  "answer": "GARDEN",
+  "pattern": "GARDEN"
+}

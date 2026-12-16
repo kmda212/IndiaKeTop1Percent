@@ -1,0 +1,10 @@
+{
+  "id": "easy-codes-and-ciphers-20",
+  "category": "Codes and ciphers",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 2-9-11-5.",
+  "answer": "BIKE",
+  "pattern": "BIKE"
+}

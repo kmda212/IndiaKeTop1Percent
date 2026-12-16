@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-9",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the book?",
+  "answer": "black",
+  "pattern": {
+    "cap": "orange",
+    "pencil": "blue",
+    "bat": "purple",
+    "watch": "brown",
+    "lamp": "red",
+    "book": "black"
+  },
+  "preview": {
+    "cap": "orange",
+    "pencil": "blue",
+    "bat": "purple",
+    "watch": "brown",
+    "lamp": "red",
+    "book": "black"
+  }
+}

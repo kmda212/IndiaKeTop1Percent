@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-20",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as LELB?",
+  "answer": "BELL",
+  "pattern": [
+    "B",
+    "E",
+    "L",
+    "L"
+  ],
+  "options": [
+    "CAKE",
+    "DUCK",
+    "BELL",
+    "STAR"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-15",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as ABLL?",
+  "answer": "BALL",
+  "pattern": [
+    "A",
+    "B",
+    "L",
+    "L"
+  ],
+  "options": [
+    "SALT",
+    "BALL",
+    "DUCK",
+    "BIKE"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "id": "medium-position-memory-11",
+  "category": "Position memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the lamp? Count from 1 on the left.",
+  "answer": "3",
+  "pattern": [
+    "watch",
+    "pen",
+    "lamp",
+    "mug",
+    "bat",
+    "spoon"
+  ],
+  "preview": [
+    "watch",
+    "pen",
+    "lamp",
+    "mug",
+    "bat",
+    "spoon"
+  ]
+}

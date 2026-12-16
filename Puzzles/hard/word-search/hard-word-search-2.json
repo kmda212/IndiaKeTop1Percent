@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-2",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['COFFEE', 'CHERRY', 'MARKET', 'GARDEN', 'LADDER', 'PENCIL', 'CARROT']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "CARROT, CHERRY, GARDEN, LADDER",
+  "pattern": [
+    "CARROT",
+    "CHERRY",
+    "GARDEN",
+    "LADDER"
+  ],
+  "visual": [
+    "TORRAC",
+    "XZXZZZ",
+    "YRREHC",
+    "QQQZZQ",
+    "ZXXXXZ",
+    "LADDER",
+    "GARDEN",
+    "XZXZZX"
+  ]
+}

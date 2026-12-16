@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-17",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "peanut butter, bookworm, garlic bread",
+  "pattern": [
+    "🥜🧈",
+    "📚🐛",
+    "🧄🍞"
+  ],
+  "visual": "🥜🧈 | 📚🐛 | 🧄🍞",
+  "options": [
+    "peanut butter, bookworm, garlic bread",
+    "peanut butter, grape juice, garlic bread",
+    "peanut butter, iced tea, garlic bread",
+    "peanut butter, mushroom pizza, garlic bread"
+  ]
+}

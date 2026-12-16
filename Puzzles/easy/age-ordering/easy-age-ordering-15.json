@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-15",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Tara is 17. Dev is 18. Ravi is 11. Youngest first, who bats in position 2?",
+  "answer": "Tara",
+  "pattern": [
+    [
+      11,
+      17,
+      18
+    ],
+    1
+  ]
+}

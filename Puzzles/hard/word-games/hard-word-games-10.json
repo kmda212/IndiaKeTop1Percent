@@ -1,0 +1,10 @@
+{
+  "id": "hard-word-games-10",
+  "category": "Word games",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads BANILANLA. Cross out positions [3, 4, 7] (count from 1 on the original). What remains?",
+  "answer": "BANANA",
+  "pattern": "BANANA"
+}

@@ -1,0 +1,11 @@
+{
+  "id": "easy-mirror-images-11",
+  "category": "Mirror images",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign uses symmetric block letters. What will a mirror show from left to right?",
+  "answer": "YUOOY",
+  "pattern": "YOOUY",
+  "visual": "YOOUY"
+}

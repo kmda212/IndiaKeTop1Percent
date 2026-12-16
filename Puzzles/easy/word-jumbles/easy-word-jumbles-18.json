@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-jumbles-18",
+  "category": "Word jumbles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as RDOA?",
+  "answer": "ROAD",
+  "pattern": [
+    "A",
+    "D",
+    "O",
+    "R"
+  ],
+  "options": [
+    "CORN",
+    "ROAD",
+    "FISH",
+    "RICE"
+  ]
+}

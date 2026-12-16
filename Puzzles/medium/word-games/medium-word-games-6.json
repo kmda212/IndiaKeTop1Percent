@@ -1,0 +1,10 @@
+{
+  "id": "medium-word-games-6",
+  "category": "Word games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads LEMORDN. Cross out positions [4, 5] (count from 1 on the original). What remains?",
+  "answer": "LEMON",
+  "pattern": "LEMON"
+}

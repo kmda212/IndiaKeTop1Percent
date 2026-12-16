@@ -1,0 +1,17 @@
+{
+  "id": "medium-card-games-15",
+  "category": "Card games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Your clubs are [7, 10, 9]. Which clubs card completes a run of 4 consecutive ranks?",
+  "answer": "8",
+  "pattern": [
+    "clubs",
+    [
+      7,
+      9,
+      10
+    ]
+  ]
+}

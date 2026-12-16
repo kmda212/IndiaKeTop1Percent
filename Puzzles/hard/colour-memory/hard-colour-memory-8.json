@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-8",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the spoon?",
+  "answer": "pink",
+  "pattern": {
+    "spoon": "pink",
+    "book": "brown",
+    "cap": "blue",
+    "bat": "red",
+    "watch": "orange",
+    "mug": "purple",
+    "pencil": "black",
+    "lamp": "green"
+  },
+  "preview": {
+    "spoon": "pink",
+    "book": "brown",
+    "cap": "blue",
+    "bat": "red",
+    "watch": "orange",
+    "mug": "purple",
+    "pencil": "black",
+    "lamp": "green"
+  }
+}

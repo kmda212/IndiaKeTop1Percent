@@ -1,0 +1,18 @@
+{
+  "id": "hard-age-ordering-2",
+  "category": "Age ordering",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Riya is 1 year(s) older than Noor. Kiran is 2 year(s) older than Riya. Ali is 3 year(s) older than Arun. Noor is 5 year(s) older than Ali. Youngest first, who bats in position 4?",
+  "answer": "Riya",
+  "pattern": [
+    [
+      3,
+      5,
+      1,
+      2
+    ],
+    3
+  ]
+}

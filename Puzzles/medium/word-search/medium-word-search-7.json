@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-7",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['CHAIR', 'PLATE', 'WATER', 'GRAPE', 'PLANT', 'SHIRT']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "PLATE, SHIRT, WATER",
+  "pattern": [
+    "PLATE",
+    "SHIRT",
+    "WATER"
+  ],
+  "visual": [
+    "SHIRT",
+    "XQZZX",
+    "WATER",
+    "ZZZZQ",
+    "XQZXQ",
+    "PLATE",
+    "QXXZQ"
+  ]
+}

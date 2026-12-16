@@ -1,0 +1,15 @@
+{
+  "id": "easy-seating-arrangements-19",
+  "category": "Seating arrangements",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "At the cinema: Pia is immediately left of Arun. Tara is immediately left of Pia. Riya is immediately left of Tara. Who sits in seat 3 from the left?",
+  "answer": "Pia",
+  "pattern": [
+    "Riya",
+    "Tara",
+    "Pia",
+    "Arun"
+  ]
+}

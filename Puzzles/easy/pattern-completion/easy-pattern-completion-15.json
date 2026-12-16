@@ -1,0 +1,15 @@
+{
+  "id": "easy-pattern-completion-15",
+  "category": "Pattern completion",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "The bracelet repeats every 3 beads. Which bead comes next?",
+  "answer": "◆",
+  "pattern": [
+    "▲",
+    "★",
+    "◆"
+  ],
+  "visual": "▲ ★ ◆ ▲ ★ ◆ ▲ ★"
+}

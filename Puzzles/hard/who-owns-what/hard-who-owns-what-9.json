@@ -1,0 +1,16 @@
+{
+  "id": "hard-who-owns-what-9",
+  "category": "Who owns what?",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Joy', 'Arun', 'Pia', 'Jai', 'Riya'] have one pet each from ['rabbit', 'parrot', 'turtle', 'dog', 'hamster'], all different. Pia owns either the parrot or the turtle. Joy owns the rabbit. Jai owns either the turtle or the dog. Arun owns either the rabbit or the parrot. Who owns the hamster?",
+  "answer": "Riya",
+  "pattern": {
+    "Joy": "rabbit",
+    "Arun": "parrot",
+    "Pia": "turtle",
+    "Jai": "dog",
+    "Riya": "hamster"
+  }
+}

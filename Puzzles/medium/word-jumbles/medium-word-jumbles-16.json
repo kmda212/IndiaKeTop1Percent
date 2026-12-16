@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-16",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as EARBD?",
+  "answer": "BREAD",
+  "pattern": [
+    "A",
+    "B",
+    "D",
+    "E",
+    "R"
+  ],
+  "options": [
+    "HORSE",
+    "BREAD",
+    "BRICK",
+    "PLANT"
+  ]
+}

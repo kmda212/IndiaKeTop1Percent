@@ -1,0 +1,15 @@
+{
+  "id": "medium-item-frequency-19",
+  "category": "Item frequency",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which drink sold most? Orders: lassi, lime, lassi, lassi, tea, tea, coffee, coffee, lime, lassi, lime, lassi, tea, lime, tea, lime, coffee, lassi, lime, lassi, lassi, lime",
+  "answer": "lassi",
+  "pattern": [
+    3,
+    4,
+    7,
+    8
+  ]
+}

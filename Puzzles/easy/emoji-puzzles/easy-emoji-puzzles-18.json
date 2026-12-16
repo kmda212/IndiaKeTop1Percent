@@ -1,0 +1,19 @@
+{
+  "id": "easy-emoji-puzzles-18",
+  "category": "Emoji puzzles",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "coconut palm",
+  "pattern": [
+    "🌴🥥"
+  ],
+  "visual": "🌴🥥",
+  "options": [
+    "coconut palm",
+    "lemon tea",
+    "potato fries",
+    "raincoat"
+  ]
+}

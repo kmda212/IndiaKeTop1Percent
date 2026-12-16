@@ -1,0 +1,27 @@
+{
+  "id": "easy-change-detection-14",
+  "category": "Change detection",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which two objects swapped places? Name them in alphabetical order.",
+  "answer": "book, lamp",
+  "pattern": [
+    "bag",
+    "bat",
+    "book",
+    "lamp"
+  ],
+  "preview": [
+    "bag",
+    "bat",
+    "book",
+    "lamp"
+  ],
+  "visual": [
+    "bag",
+    "bat",
+    "lamp",
+    "book"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "id": "medium-paper-folding-6",
+  "category": "Paper folding",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Punch 6 holes in a flat sheet. Fold paper in half 4 time(s) and punch 2 holes through all layers. No holes overlap or touch folds. How many holes when fully open?",
+  "answer": "38",
+  "pattern": [
+    4,
+    2,
+    6,
+    0
+  ]
+}

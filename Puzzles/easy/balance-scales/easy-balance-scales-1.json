@@ -1,0 +1,15 @@
+{
+  "id": "easy-balance-scales-1",
+  "category": "Balance scales",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "6 identical apples balance 5 identical oranges. With 24 apples on that side, how many oranges balance it?",
+  "answer": "20",
+  "pattern": [
+    6,
+    5,
+    4,
+    0
+  ]
+}

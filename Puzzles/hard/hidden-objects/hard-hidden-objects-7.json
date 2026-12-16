@@ -1,0 +1,26 @@
+{
+  "id": "hard-hidden-objects-7",
+  "category": "Hidden objects",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find ⊙ on the fabric. Give row, column from 1 at the top left.",
+  "answer": "10, 8",
+  "pattern": [
+    11,
+    106
+  ],
+  "visual": [
+    "◉ ◎ ○ ◎ ◉ ◎ ◉ ◎ ◌ ◎ ○",
+    "◌ ○ ◎ ◎ ◉ ○ ◉ ◌ ◌ ○ ◎",
+    "◉ ○ ○ ◉ ◌ ◎ ○ ◉ ◌ ○ ◉",
+    "◌ ◉ ◉ ○ ○ ○ ◎ ◎ ◉ ◎ ◉",
+    "◉ ◌ ◎ ○ ◉ ◉ ◉ ◎ ◌ ○ ○",
+    "○ ○ ◉ ◎ ○ ◌ ◎ ◎ ◎ ◉ ◌",
+    "◉ ○ ◌ ◌ ○ ◉ ◉ ◉ ○ ◎ ◉",
+    "○ ◎ ◌ ◉ ◌ ○ ○ ○ ◌ ○ ○",
+    "◉ ◉ ○ ○ ◎ ◌ ◉ ◌ ◉ ◉ ◎",
+    "◎ ○ ◌ ◎ ○ ◉ ◌ ⊙ ◎ ◌ ◉",
+    "◉ ◉ ◎ ○ ◎ ◌ ◉ ◉ ◉ ◌ ◌"
+  ]
+}

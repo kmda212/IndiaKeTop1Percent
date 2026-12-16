@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-11",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['BOAT', 'LEAF', 'FORK', 'HAND', 'WOLF']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BOAT, HAND",
+  "pattern": [
+    "BOAT",
+    "HAND"
+  ],
+  "visual": [
+    "QQZZ",
+    "HAND",
+    "ZZZZ",
+    "BOAT",
+    "XXZQ",
+    "ZQQX"
+  ]
+}

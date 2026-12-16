@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-6",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['TICKET', 'BRIDGE', 'GARDEN', 'BASKET', 'BANANA', 'BUTTER', 'TOMATO']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BANANA, BASKET, BRIDGE, GARDEN",
+  "pattern": [
+    "BANANA",
+    "BASKET",
+    "BRIDGE",
+    "GARDEN"
+  ],
+  "visual": [
+    "XXZXZQ",
+    "GARDEN",
+    "QXZZZX",
+    "TEKSAB",
+    "BANANA",
+    "BRIDGE",
+    "ZQZZZQ",
+    "ZXQXZX"
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-19",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "181",
+  "pattern": [
+    181,
+    195,
+    259,
+    275,
+    333,
+    436,
+    475,
+    892
+  ],
+  "preview": [
+    436,
+    195,
+    259,
+    892,
+    181,
+    333,
+    475,
+    275
+  ],
+  "options": [
+    "864",
+    "181",
+    "270",
+    "154"
+  ]
+}

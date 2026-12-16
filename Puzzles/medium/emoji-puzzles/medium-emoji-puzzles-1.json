@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-1",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "mango juice, fire truck",
+  "pattern": [
+    "🥭🧃",
+    "🔥🚚"
+  ],
+  "visual": "🥭🧃 | 🔥🚚",
+  "options": [
+    "lemon tea, fire truck",
+    "mango juice, fire truck",
+    "mango juice, peanut butter",
+    "mango juice, tomato soup"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "id": "medium-matchsticks-5",
+  "category": "Matchsticks",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "The matchstick scoreboard reads 651. Using standard seven-segment digits, move exactly one match to an empty segment. What is the largest possible score?",
+  "answer": "951",
+  "pattern": "651"
+}

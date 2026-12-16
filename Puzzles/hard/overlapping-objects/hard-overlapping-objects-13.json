@@ -1,0 +1,18 @@
+{
+  "id": "hard-overlapping-objects-13",
+  "category": "Overlapping objects",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "These cards lie flat. brown covers part of purple. orange covers part of blue. purple covers part of pink. blue covers part of green. green covers part of brown. red covers part of orange. Which card is on top?",
+  "answer": "red",
+  "pattern": [
+    "red",
+    "orange",
+    "blue",
+    "green",
+    "brown",
+    "purple",
+    "pink"
+  ]
+}

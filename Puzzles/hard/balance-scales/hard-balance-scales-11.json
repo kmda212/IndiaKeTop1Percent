@@ -1,0 +1,15 @@
+{
+  "id": "hard-balance-scales-11",
+  "category": "Balance scales",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "12 identical apples balance 4 identical oranges. Put 10 oranges with the apples on the new scale. With 24 apples on that side, how many oranges balance it?",
+  "answer": "18",
+  "pattern": [
+    12,
+    4,
+    2,
+    10
+  ]
+}

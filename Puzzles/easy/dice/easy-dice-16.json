@@ -1,0 +1,14 @@
+{
+  "id": "easy-dice-16",
+  "category": "Numbered dice",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "How many spaces does Kabir move? Add the top faces.",
+  "answer": "8",
+  "pattern": [
+    3,
+    5
+  ],
+  "visual": "⚄ ⚂"
+}

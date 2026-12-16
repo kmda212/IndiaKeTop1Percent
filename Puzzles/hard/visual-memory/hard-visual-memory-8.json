@@ -1,0 +1,35 @@
+{
+  "id": "hard-visual-memory-8",
+  "category": "Visual memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "825",
+  "pattern": [
+    289,
+    526,
+    638,
+    779,
+    825,
+    842,
+    848,
+    934
+  ],
+  "preview": [
+    934,
+    779,
+    526,
+    289,
+    638,
+    842,
+    848,
+    825
+  ],
+  "options": [
+    "493",
+    "715",
+    "825",
+    "801"
+  ]
+}

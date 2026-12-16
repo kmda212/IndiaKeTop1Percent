@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-13",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the bat?",
+  "answer": "black",
+  "pattern": {
+    "pencil": "blue",
+    "bat": "black",
+    "book": "green",
+    "key": "purple",
+    "bag": "brown",
+    "spoon": "red",
+    "cap": "pink",
+    "lamp": "orange"
+  },
+  "preview": {
+    "pencil": "blue",
+    "bat": "black",
+    "book": "green",
+    "key": "purple",
+    "bag": "brown",
+    "spoon": "red",
+    "cap": "pink",
+    "lamp": "orange"
+  }
+}

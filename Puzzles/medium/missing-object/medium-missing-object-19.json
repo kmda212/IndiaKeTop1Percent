@@ -1,0 +1,35 @@
+{
+  "id": "medium-missing-object-19",
+  "category": "Missing object",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What disappeared from the shelf?",
+  "answer": "watch",
+  "pattern": [
+    [
+      "bag",
+      "book",
+      "lamp",
+      "mug",
+      "pencil",
+      "watch"
+    ],
+    "watch"
+  ],
+  "preview": [
+    "mug",
+    "watch",
+    "bag",
+    "lamp",
+    "book",
+    "pencil"
+  ],
+  "visual": [
+    "mug",
+    "bag",
+    "lamp",
+    "book",
+    "pencil"
+  ]
+}

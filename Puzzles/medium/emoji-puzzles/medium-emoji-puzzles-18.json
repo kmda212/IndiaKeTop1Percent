@@ -1,0 +1,20 @@
+{
+  "id": "medium-emoji-puzzles-18",
+  "category": "Emoji puzzles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "mushroom pizza, coconut palm",
+  "pattern": [
+    "🍄🍕",
+    "🌴🥥"
+  ],
+  "visual": "🍄🍕 | 🌴🥥",
+  "options": [
+    "egg sandwich, coconut palm",
+    "milk chocolate, coconut palm",
+    "mushroom pizza, coconut palm",
+    "toothbrush, coconut palm"
+  ]
+}

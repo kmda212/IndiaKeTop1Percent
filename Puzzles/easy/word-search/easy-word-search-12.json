@@ -1,0 +1,21 @@
+{
+  "id": "easy-word-search-12",
+  "category": "Word search",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 2 words from ['BOAT', 'SHOP', 'BOOK', 'PEAR', 'ROAD']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "PEAR, SHOP",
+  "pattern": [
+    "PEAR",
+    "SHOP"
+  ],
+  "visual": [
+    "SHOP",
+    "XZXX",
+    "QZXZ",
+    "ZZZX",
+    "PEAR",
+    "ZXXX"
+  ]
+}

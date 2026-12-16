@@ -1,0 +1,27 @@
+{
+  "id": "medium-water-flow-7",
+  "category": "Water flow",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Empty tanks start filling together. Each pair shows litres needed and litres per minute. Which tank fills first? Number from 1. [[11, 1], [16, 4], [8, 1], [12, 4]]",
+  "answer": "4",
+  "pattern": [
+    [
+      8,
+      1
+    ],
+    [
+      11,
+      1
+    ],
+    [
+      12,
+      4
+    ],
+    [
+      16,
+      4
+    ]
+  ]
+}

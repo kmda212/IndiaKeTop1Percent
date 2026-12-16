@@ -1,0 +1,14 @@
+{
+  "id": "easy-common-sense-10",
+  "category": "Common sense",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "You pass the runner in position 12. No other places change. What position are you in?",
+  "answer": "12",
+  "pattern": [
+    12,
+    0,
+    0
+  ]
+}

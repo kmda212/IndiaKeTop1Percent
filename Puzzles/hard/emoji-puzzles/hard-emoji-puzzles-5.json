@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-5",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "starfish, sunflower, fire truck",
+  "pattern": [
+    "⭐🐟",
+    "☀🌻",
+    "🔥🚚"
+  ],
+  "visual": "⭐🐟 | ☀🌻 | 🔥🚚",
+  "options": [
+    "iced tea, sunflower, fire truck",
+    "raincoat, sunflower, fire truck",
+    "starfish, iced tea, fire truck",
+    "starfish, sunflower, fire truck"
+  ]
+}

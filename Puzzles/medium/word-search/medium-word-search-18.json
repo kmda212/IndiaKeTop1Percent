@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-18",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['TIGER', 'PLANT', 'PIANO', 'LIGHT', 'FLUTE', 'MANGO']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "FLUTE, PLANT, TIGER",
+  "pattern": [
+    "FLUTE",
+    "PLANT",
+    "TIGER"
+  ],
+  "visual": [
+    "TIGER",
+    "QZQZX",
+    "XZXXZ",
+    "TNALP",
+    "XQQXQ",
+    "ZZXZQ",
+    "ETULF"
+  ]
+}

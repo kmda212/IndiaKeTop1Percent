@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-9",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as LNAPT?",
+  "answer": "PLANT",
+  "pattern": [
+    "A",
+    "L",
+    "N",
+    "P",
+    "T"
+  ],
+  "options": [
+    "PLANT",
+    "GREEN",
+    "SHEEP",
+    "HOUSE"
+  ]
+}

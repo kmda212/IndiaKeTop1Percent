@@ -1,0 +1,23 @@
+{
+  "id": "medium-rotated-objects-17",
+  "category": "Rotated objects",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Turn the badge 180 degrees clockwise. Give its new top row.",
+  "answer": "●●●●●",
+  "pattern": [
+    "●●···",
+    "···●●",
+    "●●·●·",
+    "●●●··",
+    "●●●●●"
+  ],
+  "visual": [
+    "●●···",
+    "···●●",
+    "●●·●·",
+    "●●●··",
+    "●●●●●"
+  ]
+}

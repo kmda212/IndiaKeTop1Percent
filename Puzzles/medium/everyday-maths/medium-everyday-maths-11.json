@@ -1,0 +1,15 @@
+{
+  "id": "medium-everyday-maths-11",
+  "category": "Everyday maths",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Ravi buys 7 notebooks at Rs 90 each. He gets 30% off the books. How many rupees does he pay?",
+  "answer": "441",
+  "pattern": [
+    90,
+    7,
+    30,
+    0
+  ]
+}

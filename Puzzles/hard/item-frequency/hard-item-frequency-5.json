@@ -1,0 +1,16 @@
+{
+  "id": "hard-item-frequency-5",
+  "category": "Item frequency",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which drink sold most? Orders: soda, soda, soda, coffee, lassi, lassi, milk, lassi, lime, coffee, lassi, lassi, coffee, lime, lassi, lassi, coffee, soda, coffee, coffee, lassi, soda",
+  "answer": "lassi",
+  "pattern": [
+    1,
+    2,
+    5,
+    6,
+    8
+  ]
+}

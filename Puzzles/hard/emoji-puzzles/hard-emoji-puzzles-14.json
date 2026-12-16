@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-14",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "garlic bread, honeybee, toothbrush",
+  "pattern": [
+    "🧄🍞",
+    "🍯🐝",
+    "🦷🪥"
+  ],
+  "visual": "🧄🍞 | 🍯🐝 | 🦷🪥",
+  "options": [
+    "garlic bread, apple pie, toothbrush",
+    "garlic bread, honeybee, starfish",
+    "garlic bread, honeybee, toothbrush",
+    "grape juice, honeybee, toothbrush"
+  ]
+}

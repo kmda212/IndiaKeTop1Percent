@@ -1,0 +1,21 @@
+{
+  "id": "easy-position-memory-7",
+  "category": "Position memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which locker held the key? Count from 1 on the left.",
+  "answer": "4",
+  "pattern": [
+    "watch",
+    "bat",
+    "brush",
+    "key"
+  ],
+  "preview": [
+    "watch",
+    "bat",
+    "brush",
+    "key"
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "id": "hard-colour-memory-14",
+  "category": "Colour memory",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the bag?",
+  "answer": "black",
+  "pattern": {
+    "bat": "green",
+    "book": "orange",
+    "pencil": "brown",
+    "cap": "red",
+    "bag": "black",
+    "lamp": "pink",
+    "spoon": "blue",
+    "watch": "purple"
+  },
+  "preview": {
+    "bat": "green",
+    "book": "orange",
+    "pencil": "brown",
+    "cap": "red",
+    "bag": "black",
+    "lamp": "pink",
+    "spoon": "blue",
+    "watch": "purple"
+  }
+}

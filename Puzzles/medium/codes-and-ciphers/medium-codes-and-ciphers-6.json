@@ -1,0 +1,10 @@
+{
+  "id": "medium-codes-and-ciphers-6",
+  "category": "Codes and ciphers",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "The treasure clue uses A=1 to Z=26. Decode 2-18-9-3-11.",
+  "answer": "BRICK",
+  "pattern": "BRICK"
+}

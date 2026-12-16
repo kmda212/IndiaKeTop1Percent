@@ -1,0 +1,49 @@
+{
+  "id": "medium-spot-the-difference-19",
+  "category": "Spot the difference",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Compare the two price lists. Which positions changed? Count from 1 in order.",
+  "answer": "[6, 7]",
+  "pattern": [
+    [
+      36,
+      69,
+      53,
+      19,
+      37,
+      65,
+      83
+    ],
+    [
+      36,
+      69,
+      53,
+      19,
+      37,
+      67,
+      85
+    ]
+  ],
+  "visual": [
+    [
+      36,
+      69,
+      53,
+      19,
+      37,
+      65,
+      83
+    ],
+    [
+      36,
+      69,
+      53,
+      19,
+      37,
+      67,
+      85
+    ]
+  ]
+}

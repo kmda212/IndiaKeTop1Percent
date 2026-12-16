@@ -1,0 +1,21 @@
+{
+  "id": "hard-emoji-puzzles-9",
+  "category": "Emoji puzzles",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which list matches these picture clues in order?",
+  "answer": "coconut palm, milk chocolate, cheeseburger",
+  "pattern": [
+    "🌴🥥",
+    "🥛🍫",
+    "🧀🍔"
+  ],
+  "visual": "🌴🥥 | 🥛🍫 | 🧀🍔",
+  "options": [
+    "coconut palm, milk chocolate, cheeseburger",
+    "coconut palm, milk chocolate, honeybee",
+    "coconut palm, milk chocolate, peanut butter",
+    "coconut palm, starfish, cheeseburger"
+  ]
+}

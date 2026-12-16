@@ -1,0 +1,15 @@
+{
+  "id": "medium-who-owns-what-10",
+  "category": "Who owns what?",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "['Dev', 'Kiran', 'Pia', 'Jai'] have one pet each from ['parrot', 'dog', 'fish', 'hamster'], all different. Pia owns either the dog or the fish. Kiran owns either the parrot or the dog. Dev owns the parrot. Who owns the hamster?",
+  "answer": "Jai",
+  "pattern": {
+    "Dev": "parrot",
+    "Kiran": "dog",
+    "Pia": "fish",
+    "Jai": "hamster"
+  }
+}

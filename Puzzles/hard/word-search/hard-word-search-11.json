@@ -1,0 +1,25 @@
+{
+  "id": "hard-word-search-11",
+  "category": "Word search",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 4 words from ['BANANA', 'POTATO', 'WINDOW', 'BOTTLE', 'TURTLE', 'MONKEY', 'PEPPER']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "BANANA, BOTTLE, POTATO, TURTLE",
+  "pattern": [
+    "BANANA",
+    "BOTTLE",
+    "POTATO",
+    "TURTLE"
+  ],
+  "visual": [
+    "BOTTLE",
+    "BANANA",
+    "ZQZZQZ",
+    "TURTLE",
+    "POTATO",
+    "XZQQQQ",
+    "ZQQQXX",
+    "ZZZXXQ"
+  ]
+}

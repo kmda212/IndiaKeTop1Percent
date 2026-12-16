@@ -1,0 +1,10 @@
+{
+  "id": "medium-word-games-13",
+  "category": "Word games",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "A shop sign reads RIVERSM. Cross out positions [5, 6] (count from 1 on the original). What remains?",
+  "answer": "RIVER",
+  "pattern": "RIVER"
+}

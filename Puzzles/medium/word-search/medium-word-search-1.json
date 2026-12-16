@@ -1,0 +1,23 @@
+{
+  "id": "medium-word-search-1",
+  "category": "Word search",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find 3 words from ['LEMON', 'RIVER', 'HOUSE', 'MANGO', 'APPLE', 'BRICK']. Read whole rows in either direction. List them alphabetically.",
+  "answer": "APPLE, MANGO, RIVER",
+  "pattern": [
+    "APPLE",
+    "MANGO",
+    "RIVER"
+  ],
+  "visual": [
+    "ZZQXZ",
+    "APPLE",
+    "ZXQQZ",
+    "QXZQZ",
+    "RIVER",
+    "QXQXZ",
+    "MANGO"
+  ]
+}

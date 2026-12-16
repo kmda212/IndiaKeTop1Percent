@@ -1,0 +1,31 @@
+{
+  "id": "medium-visual-memory-8",
+  "category": "Visual memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which ticket number did you see?",
+  "answer": "175",
+  "pattern": [
+    175,
+    313,
+    481,
+    496,
+    671,
+    864
+  ],
+  "preview": [
+    496,
+    313,
+    671,
+    481,
+    175,
+    864
+  ],
+  "options": [
+    "876",
+    "970",
+    "175",
+    "706"
+  ]
+}

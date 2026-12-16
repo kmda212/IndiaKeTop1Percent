@@ -1,0 +1,15 @@
+{
+  "id": "easy-family-relationships-6",
+  "category": "Family relationships",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Jay is Sam's father. How is Jay's father's brother related to Sam?",
+  "answer": "great-uncle",
+  "pattern": [
+    [
+      "father"
+    ],
+    "father's brother"
+  ]
+}

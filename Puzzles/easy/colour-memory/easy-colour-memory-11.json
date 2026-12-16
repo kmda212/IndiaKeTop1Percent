@@ -1,0 +1,21 @@
+{
+  "id": "easy-colour-memory-11",
+  "category": "Colour memory",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the pen?",
+  "answer": "orange",
+  "pattern": {
+    "lamp": "black",
+    "mug": "green",
+    "pen": "orange",
+    "brush": "blue"
+  },
+  "preview": {
+    "lamp": "black",
+    "mug": "green",
+    "pen": "orange",
+    "brush": "blue"
+  }
+}

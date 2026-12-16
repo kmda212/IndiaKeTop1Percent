@@ -1,0 +1,25 @@
+{
+  "id": "medium-colour-memory-20",
+  "category": "Colour memory",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "What colour was the pen?",
+  "answer": "black",
+  "pattern": {
+    "watch": "pink",
+    "pen": "black",
+    "bag": "red",
+    "mug": "purple",
+    "cap": "green",
+    "bat": "orange"
+  },
+  "preview": {
+    "watch": "pink",
+    "pen": "black",
+    "bag": "red",
+    "mug": "purple",
+    "cap": "green",
+    "bat": "orange"
+  }
+}

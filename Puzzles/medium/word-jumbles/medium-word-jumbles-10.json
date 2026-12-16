@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-10",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as IERVR?",
+  "answer": "RIVER",
+  "pattern": [
+    "E",
+    "I",
+    "R",
+    "R",
+    "V"
+  ],
+  "options": [
+    "GREEN",
+    "MANGO",
+    "RIVER",
+    "BEACH"
+  ]
+}

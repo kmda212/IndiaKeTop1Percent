@@ -1,0 +1,22 @@
+{
+  "id": "medium-word-jumbles-5",
+  "category": "Word jumbles",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which word did the sign painter mix up as LGTHI?",
+  "answer": "LIGHT",
+  "pattern": [
+    "G",
+    "H",
+    "I",
+    "L",
+    "T"
+  ],
+  "options": [
+    "LIGHT",
+    "RIVER",
+    "PIANO",
+    "PLATE"
+  ]
+}

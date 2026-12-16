@@ -1,0 +1,15 @@
+{
+  "id": "medium-gear-rotation-18",
+  "category": "Gear rotation",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Meshed gears in a line have [28, 26, 30, 14] teeth. The first turns 14 times clockwise. How many turns does the last make and in which direction?",
+  "answer": "28 anticlockwise",
+  "pattern": [
+    28,
+    14,
+    4,
+    14
+  ]
+}

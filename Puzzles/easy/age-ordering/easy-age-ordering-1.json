@@ -1,0 +1,17 @@
+{
+  "id": "easy-age-ordering-1",
+  "category": "Age ordering",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Joy is 12. Dev is 16. Asha is 19. Youngest first, who bats in position 1?",
+  "answer": "Joy",
+  "pattern": [
+    [
+      12,
+      16,
+      19
+    ],
+    0
+  ]
+}
