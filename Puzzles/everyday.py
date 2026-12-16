@@ -27,6 +27,54 @@ def match_score(score):
                if sum(a for _, a, _ in move) == sum(b for _, _, b in move) == 1)
 
 
+def projections(model, paint, limit):
+    front, side = [], []
+    for z in range(limit, 0, -1):
+        front.append("".join(next((paint[y][x] for y in (1, 0) if model[y][x] >= z), ".")
+                             for x in range(3)))
+        side.append("".join(next((paint[y][x] for x in (2, 1, 0) if model[y][x] >= z), ".")
+                            for y in (1, 0)))
+    return {"Front": front, "Right side": side,
+            "Top": ["".join(colour if h else "." for colour, h in zip(colours, row))
+                    for colours, row in zip(paint, model)]}
+
+
+def three_views(d, r, q):
+    limit = 2+d
+    paint = ["".join(r.sample("BYRM", 3)) for _ in range(2)]
+    heights = r.choices(range(1,limit+1), k=3)
+    model = [heights.copy(), heights.copy()]
+    gap, pair, other = r.sample(range(3), 3)
+    model[r.randrange(2)][gap] = 0
+    model[0][pair] = model[1][pair] = limit
+    model[r.randrange(2)][other] = r.randint(1, limit)
+    # Moving the single stack across the gap preserves the front view.
+    while paint[0][pair] == paint[1][pair] or paint[0][gap] != paint[1][gap]:
+        paint[1] = "".join(r.sample("BYRM", 3))
+    if r.choice([True, False]):
+        model[r.randrange(2)][pair] -= 1
+    views = projections(model, paint, limit)
+    choices = [model]
+    for y in range(2):
+        variant = [row.copy() for row in model]
+        variant[y][pair] = limit if variant[y][pair] < limit else limit-1
+        if projections(variant, paint, limit) == views:
+            # A taller neighbour can hide the change. Alter the exposed stack instead.
+            variant[y][pair] = model[y][pair]
+            x = max(i for i, h in enumerate(model[y]) if h)
+            variant[y][x] = 1 if model[y][x] > 1 else 2
+        choices.append(variant)
+    swapped = [row.copy() for row in model]
+    swapped[0][gap], swapped[1][gap] = swapped[1][gap], swapped[0][gap]
+    choices.append(swapped)
+    r.shuffle(choices)
+    letters = list("ABCD")
+    return q("Which stack matches all three views? The dark edge marks the front. "
+             "In the right-side view, the front is on the left.",
+             letters[choices.index(model)], model, options=letters,
+             visual=dict(views=views, paint=paint, models=choices))
+
+
 def everyday(key, d, r, q):
     n = 3 + d
     a, b = r.sample(range(3, 16 + 6*d), 2)
@@ -36,14 +84,7 @@ def everyday(key, d, r, q):
                  "move exactly one match to an empty segment. What is the largest possible score?",
                  match_score(score), score)
     if key == "3d-views":
-        stacks = [r.choices(range(1, n+1), k=n) for _ in range(d+2)]
-        front = list(map(max, zip(*stacks)))
-        side = list(map(max, stacks))
-        target = ("front", "right", "both")[d]
-        return q("Each number is the height of a stack of cartons. Rows run front to back, columns "
-                 f"left to right. Give the skyline heights for {target} view(s). Read front from left "
-                 "to right and right view from front to back; if both, give front first.",
-                 (front, side, [front, side])[d], stacks, visual=stacks)
+        return three_views(d, r, q)
     if key == "family-relationships":
         chain = r.choices(["mother", "father"], k=d+1)
         relation = r.choice(["sister", "brother", "mother", "father", "sister's daughter",

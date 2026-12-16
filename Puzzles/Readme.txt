@@ -1,5 +1,8 @@
 Puzzle bank
 ===========
+Open index.html at the repository root in a browser for untimed practice.
+After changing JSON, rerun the generator to refresh bank.js for offline play.
+
 Open index.csv to filter by difficulty or category. Paths are relative to
 this directory. Every ID is also the JSON filename without its extension.
 
@@ -17,6 +20,9 @@ question and answer are strings. Render visual alongside the question
 (preserve spacing for text grids). For recall puzzles, show preview first,
 then hide it before displaying the question, all within the 60 seconds.
 options are optional. Do not display pattern: it is generator metadata.
+3D views: visual.models holds four height grids (back row first), one per
+letter. visual.paint colours each position. The right-side view shows the
+front row on the left and the back row on the right.
 
 The CSV hash covers question, preview, visual and sorted choices. The separate
 pattern field identifies configurations within each type across all levels.

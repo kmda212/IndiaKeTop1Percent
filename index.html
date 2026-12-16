@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puzzle practice | India Ke Top 1%</title>
+<style>
+  * { box-sizing:border-box }
+  body { margin:0; color:#172643; background:radial-gradient(#e2dbc9 1px,transparent 1px) 0 0/18px 18px #fffaec; font:16px/1.5 system-ui,sans-serif }
+  main { width:min(840px,94%); margin:4vh auto }
+  header,nav,.row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px }
+  h1 { font-size:clamp(24px,5vw,36px); margin:0 0 12px; letter-spacing:-1px }
+  strong { color:#2454bd }
+  #count { background:#ffdb62; padding:6px 14px; border-radius:20px; font-weight:700 }
+  article { margin:18px 0; border:2px solid; padding:clamp(14px,4vw,30px); border-radius:22px; background:white; box-shadow:4px 5px #172643 }
+  button,input,select { padding:10px 14px; border:1.5px solid #adb9d2; border-radius:10px; background:white; font:inherit; color:inherit; max-width:100% }
+  label,button { font-weight:650 }
+  label,nav button { flex:1; min-width:0 }
+  select,input:not([hidden]) { display:block; width:100%; margin:5px 0 12px; font-weight:400 }
+  button,select { cursor:pointer }
+  button:hover:not(:disabled) { border-color:#2050cc }
+  button:disabled { opacity:.5; cursor:default }
+  button[aria-pressed=true],.primary { background:#204fc0; color:white; border-color:#173f9b }
+  h2 { font-size:clamp(17px,3vw,21px); margin:10px 0 18px }
+  #scene:not(:empty) { text-align:center; background:#f1f6ff; border-radius:14px; padding:16px; margin-bottom:18px; overflow:auto; font:700 21px/1.6 monospace; white-space:pre-wrap }
+  #scene svg { width:min(100%,300px); display:block; margin:auto; max-height:210px }
+  #scene span { display:inline-block; margin:6px 12px }
+  #scene.dice { font-size:42px }
+  #choices { display:grid; gap:8px; margin-bottom:12px }
+  #scene.views { display:flex; justify-content:space-evenly; padding:8px; gap:6px; font:600 15px system-ui }
+  #scene.views figure { width:30%; max-width:120px; margin:0 }
+  #scene.views svg { height:112px }
+  #choices.models { grid-template-columns:repeat(4,minmax(0,1fr)) }
+  .models button { padding:6px }
+  .models svg { display:block; width:100%; height:145px }
+  .models .solution { background:#d6f9e7; border:2px solid #108157; color:#10593f }
+  #rotate { margin-bottom:10px; font-size:14px; padding:6px 10px }
+  @media(max-width:640px) { #choices.models { grid-template-columns:repeat(2,minmax(0,1fr)) } .models svg { height:120px } }
+  #choices:empty,#feedback:empty { display:none }
+  #feedback { padding:12px; border-radius:10px; background:#fff2cc; font-weight:bold; overflow-wrap:anywhere }
+  #feedback.good { background:#d6f9e7; color:#10593f }
+  small { color:#50617e }
+  @media(max-width:580px) { label { flex-basis:100% } nav button { padding:10px 4px } }
+</style>
+<main>
+  <header><div><strong>India Ke Top 1%</strong><h1>Puzzle practice</h1></div><span id="count"></span></header>
+  <nav aria-label="Difficulty">
+    <button value="easy">Easy</button><button value="medium">Medium</button><button value="hard">Hard</button>
+  </nav>
+  <article>
+    <div class="row">
+      <label>Question type<select id="type"></select></label>
+      <label>Puzzle ID<select id="id"></select></label>
+    </div>
+    <small id="position"></small>
+    <h2 id="prompt">Puzzle bank unavailable. Run the puzzle generator and reload this page.</h2>
+    <div id="scene"></div>
+    <button hidden class="primary" id="recall">Hide and show question</button>
+    <form hidden id="play">
+      <button type="button" hidden id="rotate">View models from behind</button>
+      <div id="choices"></div>
+      <input id="entry" aria-label="Your answer" placeholder="Your answer" autocomplete="off">
+      <div class="row">
+        <button class="primary" id="check">Check answer</button>
+        <button type="button" id="reveal">Reveal answer</button>
+        <button type="button" id="retry">Retry</button>
+      </div>
+      <p id="feedback" role="status"></p>
+    </form>
+  </article>
+  <footer class="row">
+    <button id="prev">Previous</button><button id="random">Random</button><button id="next">Next &rarr;</button>
+  </footer>
+</main>
+<script src="Puzzles/bank.js"></script>
+<script>
+  const el = id => document.getElementById(id);
+  const type = el("type"), picker = el("id"), scene = el("scene"), entry = el("entry");
+  const feedback = el("feedback"), levels = document.querySelectorAll("nav button");
+  let pool, list, current;
+
+  function selectLevel(level) {
+    levels.forEach(b => b.setAttribute("aria-pressed", b.value === level));
+    pool = puzzles.filter(p => p.difficulty === level);
+    el("count").textContent = `${pool.length.toLocaleString("en-IN")} puzzles`;
+    const previous = type.value;
+    const categories = [...new Set(pool.map(p => p.category))];
+    type.replaceChildren(new Option("All types", ""), ...categories.map(c => new Option(c,c)));
+    if (categories.includes(previous)) type.value = previous;
+    filter();
+  }
+
+  function filter() {
+    list = pool.filter(p => !type.value || p.category === type.value);
+    picker.replaceChildren(...list.map(p => new Option(p.id,p.id)));
+    show(0);
+  }
+
+  const colours = { B:"#82abff", Y:"#ffda65", M:"#64e0bd", R:"#ff907b", ".":"#324563" };
+  const names = { B:"blue", Y:"yellow", M:"mint", R:"coral", ".":"empty" };
+  function projections({views}) {
+    scene.className = "views";
+    for (const [title,rows] of Object.entries(views)) {
+      const figure = document.createElement("figure");
+      const description = rows.map(row => [...row].map(c => names[c]).join(", ")).join("; ");
+      const cells = rows.map((row,y) => [...row].map((c,x) =>
+        `<rect x="${30*x}" y="${30*y}" width="28" height="28" rx="3" fill="${colours[c]}"/>`
+      ).join("")).join("");
+      const edge = title === "Top" ? '<path d="M0 63H88" stroke="#172643" stroke-width="4"/>' : "";
+      const left = -4 - (3-rows[0].length)*15;
+      figure.innerHTML = `<svg role="img" aria-label="${description}" viewBox="${left} -5 96 ${rows.length*30+10}">${cells}${edge}</svg><figcaption>${title}</figcaption>`;
+      scene.append(figure);
+    }
+  }
+
+  function drawModels(reverse) {
+    const {paint,models,views} = current.visual;
+    const top = 22*views.Front.length;
+    models.forEach((model,i) => {
+      let drawing = '<path d="M48 0l72 36-48 24-72-36Z" fill="#d6ddf0" stroke="#acb9d3"/>';
+      if (reverse) drawing += '<path d="M48 0l72 36" stroke="#172643" stroke-width="4"/>';
+      for (let y=0; y<2; y++) for (let x=0; x<3; x++) {
+        const row = reverse ? 1-y : y, col = reverse ? 2-x : x;
+        for (let z=1; z<=model[row][col]; z++) {
+          drawing += `<g transform="translate(${48+24*(x-y)} ${12*(x+y)-22*z})"
+              fill="${colours[paint[row][col]]}" stroke="#172643" stroke-linejoin="round">
+            <path d="M0 0l24 12-24 12-24-12Z"/>
+            <path d="M-24 12l24 12v22l-24-12Z"/>
+            <path d="M24 12L0 24v22l24-12Z"/>
+            <path d="M24 12L0 24v22l24-12Z" fill="#172643" opacity=".23"/></g>`;
+        }
+      }
+      const button = el("choices").children[i];
+      const rows = model.map((row,y) => row.map((h,x) => h ? `${h} ${names[paint[y][x]]}` : "empty").join(", "));
+      button.setAttribute("aria-label", `${current.options[i]}. Back row: ${rows[0]}. Front row: ${rows[1]}.`);
+      if (!reverse) drawing += '<path d="M0 24l72 36" stroke="#172643" stroke-width="4"/>';
+      button.innerHTML = `<svg aria-hidden="true" viewBox="-5 ${-top-5} 130 ${top+70}">${drawing}</svg>${current.options[i]}`;
+    });
+    el("rotate").textContent = reverse ? "View models from the front" : "View models from behind";
+    el("rotate").onclick = () => drawModels(!reverse);
+  }
+
+  function display(data) {
+    scene.replaceChildren();
+    scene.className = "";
+    if (data == null) return;
+    if (current.category === "3D views") return projections(data);
+    if (current.category === "Numbered dice") scene.className = "dice";
+    if (current.category === "Colour and word matching") {
+      for (const [word,ink] of data) {
+        const label = document.createElement("span");
+        label.textContent = word.toUpperCase();
+        label.style.color = ink;
+        label.setAttribute("aria-label", `${word} in ${ink}`);
+        scene.append(label);
+      }
+    } else if (Array.isArray(data)) {
+      const grid = /Sudoku|Word search|Hidden objects|Shadow matching|Rotated objects|Visual counting|Cube folding/.test(current.category);
+      scene.textContent = data.map(row => Array.isArray(row) ? row.join(" – ") : row)
+        .join(grid || Array.isArray(data[0]) ? "\n" : "   ");
+    } else if (typeof data === "object") {
+      scene.textContent = Object.entries(data).map(([item,colour]) => `${item}: ${colour}`).join("\n");
+    } else scene.textContent = data;
+  }
+
+  function show(index) {
+    picker.selectedIndex = index;
+    current = list[index];
+    el("position").textContent = `${current.category} · ${index+1} of ${list.length}`;
+    el("prev").disabled = index === 0;
+    el("next").disabled = index === list.length-1;
+    feedback.textContent = entry.value = "";
+    el("choices").replaceChildren();
+    if (current.preview != null) {
+      el("play").hidden = true;
+      el("recall").hidden = false;
+      el("prompt").textContent = "Memorise this before viewing the question.";
+      display(current.preview);
+    } else ask();
+  }
+
+  function ask() {
+    el("recall").hidden = true;
+    el("play").hidden = false;
+    el("prompt").textContent = current.question;
+    display(current.visual);
+    entry.hidden = !!current.options;
+    const models = current.category === "3D views";
+    el("choices").classList.toggle("models", models);
+    el("rotate").hidden = !models;
+    for (const value of current.options || []) {
+      const choice = document.createElement("button");
+      choice.type = "button";
+      choice.textContent = value;
+      choice.onclick = () => {
+        entry.value = value;
+        feedback.textContent = "";
+        for (const b of el("choices").children) {
+          b.classList.remove("solution");
+          b.setAttribute("aria-pressed", b === choice);
+        }
+      };
+      el("choices").append(choice);
+    }
+    if (models) drawModels(false);
+  }
+
+  function normalize(value) {
+    const text = value.trim().toLowerCase().replace(/[\[\],;\s]+/g," ").trim();
+    return current.category === "Mini Sudoku" ? text.replaceAll(" ","") : text;
+  }
+
+  el("play").onsubmit = event => {
+    event.preventDefault();
+    const answer = normalize(entry.value);
+    const correct = answer === normalize(current.answer);
+    feedback.classList.toggle("good",correct);
+    feedback.textContent = !answer ? "Give an answer first." : correct ? "Correct!" : "Not a match. Try again or reveal the saved answer.";
+  };
+  el("reveal").onclick = () => {
+    if (current.category === "3D views") {
+      el("choices").children[current.options.indexOf(current.answer)].classList.add("solution");
+    }
+    feedback.className = "";
+    feedback.textContent = `Answer: ${current.answer}`;
+  };
+  entry.oninput = () => feedback.textContent = "";
+  levels.forEach(b => b.onclick = () => selectLevel(b.value));
+  type.onchange = filter;
+  picker.onchange = el("retry").onclick = () => show(picker.selectedIndex);
+  el("recall").onclick = ask;
+  el("prev").onclick = () => show(picker.selectedIndex-1);
+  el("next").onclick = () => show(picker.selectedIndex+1);
+  el("random").onclick = () => show(Math.floor(Math.random()*list.length));
+  selectLevel("easy");
+</script>
+</html>

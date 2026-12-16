@@ -58,6 +58,7 @@ def fingerprint(data):
 def build(root, target, category=None, difficulty=None):
     names = categories()
     rows, seen, patterns, pending = {}, set(), set(), {}
+    player = {}
 
     def register(path, data):
         level, key, filename = path.relative_to(root).parts
@@ -73,6 +74,8 @@ def build(root, target, category=None, difficulty=None):
         patterns.add(config)
         number = int(uid.split("-")[-1])
         rows[level, key, number] = (uid, level, key, names[key], path.relative_to(root).as_posix(), digest)
+        player[level, key, number] = json.dumps(
+            {k: v for k, v in data.items() if k != "pattern"}, ensure_ascii=False)
 
     for path in root.rglob("*.json"):
         register(path, json.loads(path.read_text(encoding="utf8")))
@@ -108,11 +111,17 @@ def build(root, target, category=None, difficulty=None):
     buffer = io.StringIO()
     writer = csv.writer(buffer, lineterminator="\n")
     writer.writerow(("id", "difficulty", "type", "category", "path", "sha256"))
-    for key in sorted(rows, key=lambda x: (LEVELS.index(x[0]), *x[1:])):
+    ordered = sorted(rows, key=lambda x: (LEVELS.index(x[0]), *x[1:]))
+    for key in ordered:
         writer.writerow(rows[key])
     index = root / "index.csv"
     if not index.exists() or index.read_text(encoding="utf8") != buffer.getvalue():
         index.write_text(buffer.getvalue(), encoding="utf8", newline="\n")
+    # A classic script works from file:// where fetch of local JSON is blocked.
+    bundle = root / "bank.js"
+    script = "const puzzles = [\n" + ",\n".join(player[k] for k in ordered) + "\n];\n"
+    if not bundle.exists() or bundle.read_text(encoding="utf8") != script:
+        bundle.write_text(script, encoding="utf8", newline="\n")
     print(f"{len(pending)} added; {len(rows)} indexed")
 
 

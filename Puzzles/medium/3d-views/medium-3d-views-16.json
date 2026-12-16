@@ -4,46 +4,96 @@
   "difficulty": "medium",
   "language": "en",
   "seconds": 60,
-  "question": "Each number is the height of a stack of cartons. Rows run front to back, columns left to right. Give the skyline heights for right view(s). Read front from left to right and right view from front to back; if both, give front first.",
-  "answer": "[4, 4, 4]",
+  "question": "Which stack matches all three views? The dark edge marks the front. In the right-side view, the front is on the left.",
+  "answer": "C",
   "pattern": [
     [
-      4,
-      4,
-      1,
-      2
+      3,
+      0,
+      3
     ],
     [
-      4,
+      3,
       2,
-      4,
-      2
-    ],
-    [
-      2,
-      4,
-      4,
-      4
+      1
     ]
   ],
-  "visual": [
-    [
-      4,
-      4,
-      1,
-      2
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "visual": {
+    "views": {
+      "Front": [
+        "Y.B",
+        "YMB",
+        "YMB"
+      ],
+      "Right side": [
+        "YB",
+        "MB",
+        "BB"
+      ],
+      "Top": [
+        "R.B",
+        "YMB"
+      ]
+    },
+    "paint": [
+      "RMB",
+      "YMB"
     ],
-    [
-      4,
-      2,
-      4,
-      2
-    ],
-    [
-      2,
-      4,
-      4,
-      4
+    "models": [
+      [
+        [
+          3,
+          2,
+          3
+        ],
+        [
+          3,
+          0,
+          1
+        ]
+      ],
+      [
+        [
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          3,
+          2,
+          1
+        ]
+      ],
+      [
+        [
+          3,
+          0,
+          3
+        ],
+        [
+          2,
+          2,
+          1
+        ]
+      ]
     ]
-  ]
+  }
 }

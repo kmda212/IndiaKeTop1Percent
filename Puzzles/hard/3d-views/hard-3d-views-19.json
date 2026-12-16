@@ -4,66 +4,98 @@
   "difficulty": "hard",
   "language": "en",
   "seconds": 60,
-  "question": "Each number is the height of a stack of cartons. Rows run front to back, columns left to right. Give the skyline heights for both view(s). Read front from left to right and right view from front to back; if both, give front first.",
-  "answer": "[[4, 5, 4, 5, 3], [5, 5, 5, 4]]",
+  "question": "Which stack matches all three views? The dark edge marks the front. In the right-side view, the front is on the left.",
+  "answer": "A",
   "pattern": [
     [
       4,
-      5,
       2,
-      4,
-      1
-    ],
-    [
-      2,
-      5,
-      4,
-      3,
       3
     ],
     [
       2,
-      3,
-      2,
-      5,
-      2
-    ],
-    [
-      4,
-      4,
-      2,
-      2,
-      1
+      0,
+      4
     ]
   ],
-  "visual": [
-    [
-      4,
-      5,
-      2,
-      4,
-      1
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "visual": {
+    "views": {
+      "Front": [
+        "Y.Y",
+        "Y.Y",
+        "BMY",
+        "BMY"
+      ],
+      "Right side": [
+        "YY",
+        "YB",
+        "YB",
+        "YB"
+      ],
+      "Top": [
+        "YMB",
+        "B.Y"
+      ]
+    },
+    "paint": [
+      "YMB",
+      "BMY"
     ],
-    [
-      2,
-      5,
-      4,
-      3,
-      3
-    ],
-    [
-      2,
-      3,
-      2,
-      5,
-      2
-    ],
-    [
-      4,
-      4,
-      2,
-      2,
-      1
+    "models": [
+      [
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          4,
+          2,
+          3
+        ],
+        [
+          2,
+          0,
+          3
+        ]
+      ],
+      [
+        [
+          4,
+          2,
+          4
+        ],
+        [
+          2,
+          0,
+          4
+        ]
+      ],
+      [
+        [
+          4,
+          0,
+          3
+        ],
+        [
+          2,
+          2,
+          4
+        ]
+      ]
     ]
-  ]
+  }
 }

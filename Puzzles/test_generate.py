@@ -7,6 +7,31 @@ from generate import build, configuration
 
 
 class BankTests(unittest.TestCase):
+    def test_three_views(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 20, "3d-views")
+            for path in root.rglob("*.json"):
+                puzzle = json.loads(path.read_text(encoding="utf8"))
+                visual = puzzle["visual"]
+                matches = []
+                for letter, model in zip(puzzle["options"], visual["models"], strict=True):
+                    views = visual["views"]
+                    front, side = views["Front"], views["Right side"]
+                    faces = [list("...") for _ in front]
+                    right = [list("..") for _ in side]
+                    top = [list("..."), list("...")]
+                    for y, row in enumerate(model):
+                        for x, height in enumerate(row):
+                            for z in range(1, height+1):
+                                colour = visual["paint"][y][x]
+                                top[y][x] = faces[-z][x] = colour
+                                right[-z][1-y] = colour
+                    if all(["".join(row) for row in grid] == clue
+                           for grid, clue in [(faces,front), (right,side), (top,views["Top"])]):
+                        matches.append(letter)
+                self.assertEqual(matches, [puzzle["answer"]], puzzle["id"])
+
     def test_append_and_rerun(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

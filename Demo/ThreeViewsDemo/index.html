@@ -41,7 +41,7 @@
     <header>Three Views <span id="clock" role="timer">00:05</span></header>
     <h1>Which stack of cubes matches all three views?</h1>
     <section aria-label="Clues"></section>
-    <p>The thick line marks the front edge. Match the colours as well as the shape.</p>
+    <p>The thick line marks the front. In the right-side view, the front is on the left.</p>
     <div id="options"></div>
     <p id="status" role="status">Start the timer to choose A, B, C or D.</p>
     <button id="action">Start Puzzle</button>
@@ -52,7 +52,6 @@
     const tins = new URLSearchParams(location.search).get("puzzle") === "tins";
     if (tins) {
       document.querySelector("h1").textContent = "Which tray of spice tins did Meera photograph?";
-      document.querySelector("p").textContent = "The thick line marks the front. In the right-side view, the front is on the left.";
       const link = document.querySelector("footer a");
       link.href = "?puzzle=cubes";
       link.textContent = "Try the cube puzzle";
@@ -82,7 +81,6 @@
       }
       const Front = elevation([1, 0], [0, 1, 2]);
       const Top = model.map((row, y) => row.map((height, x) => height ? paint[y][x] : ".").join(""));
-      if (!tins) return { Front, Back: elevation([0, 1], [2, 1, 0]), Top };
       const side = [3, 2, 1].map(level => [1, 0].map(y => {
         const x = [2, 1, 0].find(col => model[y][col] >= level);
         return x === undefined ? "." : paint[y][x];
@@ -112,7 +110,7 @@
     for (const [title, rows] of Object.entries(views(models[answer]))) {
       const description = rows.map(row => [...row].map(c => names[c]).join(", ")).join("; ");
       const cells = tins ? tinView(title, rows) : rows.map((row, y) => [...row].map((c, x) =>
-        `<rect x="${x * 30}" y="${y * 30}" width="28" height="28" rx="3" fill="${colours[c] || "#2b3b59"}"/>`
+        `<rect x="${x * 30 + (3-row.length)*15}" y="${y * 30}" width="28" height="28" rx="3" fill="${colours[c] || "#2b3b59"}"/>`
       ).join("")).join("");
       const edge = title === "Top" ? '<path d="M0 63H88" stroke="white" stroke-width="4"/>' : "";
       document.querySelector("section").insertAdjacentHTML("beforeend",
@@ -190,7 +188,7 @@
       choices[answer].classList.add("correct");
       statusLine.textContent = (selected === answer ? "Correct! " : "") + (tins
         ? "B matches. The front shows a short mint tin, the top has an empty back-left spot, and the right side shows a shorter coral tin behind the taller one."
-        : "C matches. The front shows one mint cube, the back shows one yellow cube, and the top has an empty back-right corner.");
+        : "C matches. The front shows one mint cube, the right side shows one yellow cube at the base of the rear column, and the top has an empty back-right corner.");
       action.textContent = "Play Again";
       action.onclick = start;
     }
