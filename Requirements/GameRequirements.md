@@ -221,3 +221,15 @@ For recall questions, hide the original scene before asking the question. Includ
 | Picture equations | At a fruit stall, 🥭 + 🥭 + 🍌 costs Rs 50 and 🥭 + 🍌 costs Rs 30. What does one mango cost? | A menu shows 🥪 + 🥪 = Rs 80 and 🥪 + 🧃 = Rs 65. What does the juice cost? |
 | Rebus puzzles | A greeting card shows `HEAD` above `HEELS`. Which phrase does it suggest? | A poster shows `READ` between two lines. What familiar expression does it illustrate? |
 | Hidden assumptions | A farmer has 17 sheep. All but nine come indoors. How many stay outside? | Two fathers and two sons buy one ticket each. How can three tickets be enough? |
+
+### Planned categories — everyday visual reasoning
+
+> | Category | What to show | Example questions |
+> | --- | --- | --- |
+> | Lift stops | A lift panel with the current floor, direction arrow and lit buttons. The lift stops only at selected floors. | Neha enters on floor 2 going up. Buttons 4, 6, 8 and 10 are lit. How many times do the doors open after she boards, including her exit on 8? |
+> | Analogue clock check | A clock face with distinct hour and minute hands and a digital time below it. | The label says 1:45, but the clock shows 2:45. Do they match? If the minute hand points to 9 and the hour hand points exactly to 1, which hand needs adjusting for 1:45? |
+> | Shopping cart | Side-by-side shop catalogues with prices, available sizes, delivery fees and arrival dates. | Meera wants a medium cotton kurta and black leggings by Friday. Which shop delivers both for the lowest total price? Which is fastest within her ₹1,000 budget? |
+> | Board game moves | The current board, whose turn it is and four possible answer diagrams. Exactly one option should answer the question. | In tic-tac-toe, X plays next. Which board is possible after X and O each play once? In chess, which board is impossible after one legal move by White? |
+> | Status expiry | A timeline showing each status, when it was posted and how long it stays visible. Hide it at the exact expiry time. | Anu posts a photo at 8 am for 6 hours, a poll at 10 am for 2 hours and a video at 11 am for 4 hours. Which disappears first? Which lasts longest? How many are visible at noon? |
+> | Changing-room returns | Clothes with visible brand tags, including repeats. Each brand has its own return counter. | Ravi finds ten garments from six brands in a changing room. How many counters must he visit to return them all? How many visits can he skip if one brand collects its own clothes? |
+> | Dress the mannequin | A wardrobe of labelled items and a mannequin, or four dressed mannequins to choose from. | Priya wants blue jeans, a cap that isn't blue and shoes that match the cap. Which outfit meets all three rules? |
