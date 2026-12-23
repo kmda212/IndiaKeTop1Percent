@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PSOTS 5th Floor ke top 1%</title>
+<link rel="stylesheet" href="player.css">
+<style>
+  [hidden] { display:none!important }
+  body { background:radial-gradient(ellipse at top,#294473,transparent 70%),#101c34; min-height:100vh }
+  main { width:min(740px,94%); margin:0 auto; padding:22px 0 48px }
+  h1 { text-align:center; color:white; font-size:clamp(20px,5vw,32px); letter-spacing:-.5px }
+  h1 span { color:#ffda65 }
+  header { position:sticky; top:0; z-index:10; background:#101c34; color:white; padding:10px 12px;
+    border-radius:14px; font-weight:700; font-size:clamp(13px,3vw,17px); gap:6px }
+  #timer { color:#ffda65; font-variant-numeric:tabular-nums; font-size:1.2em }
+  article { border:none; box-shadow:0 10px 32px #07112755; overflow-wrap:anywhere }
+  #intro,#results { text-align:center; padding:clamp(20px,6vw,48px) }
+  .badge { display:inline-block; background:#ffdf78; border-radius:30px; padding:5px 14px; font-weight:750 }
+  #intro h2,#results h2 { font-size:clamp(26px,6vw,40px); line-height:1.15; margin:20px auto }
+  #intro p { max-width:38ch; margin:18px auto }
+  .primary,#undo,#rotate { width:100%; min-height:48px; border-radius:14px }
+  #choices button:not(.stick) { min-height:46px; overflow-wrap:anywhere; min-width:0 }
+  #choices:not(.baskets) { grid-auto-columns:minmax(0,1fr) }
+  #entry { min-height:48px }
+  #outcome { font-weight:750; margin-top:14px }
+  #feedback { margin:8px 0 16px }
+  #final { font-size:54px; display:block; color:#204fc0; font-weight:850 }
+  #scene:not([class]), #scene[class=""] { font-size:clamp(15px,4vw,21px) }
+  #scene { overflow-wrap:normal }
+  #level { text-transform:capitalize }
+  @media(max-width:420px) {
+    #choices.pictures { grid-template-columns:repeat(2,minmax(0,1fr)) }
+    #scene.stalls th,#scene.stalls td { padding:8px 2px; font-size:12px }
+  }
+</style>
+<main>
+  <h1>PSOTS 5th Floor ke <span>top 1%</span></h1>
+  <article id="intro">
+    <span class="badge">10 questions &middot; 10 categories</span>
+    <h2>Ready for the challenge?</h2>
+    <b>3 Easy &nbsp; / &nbsp; 4 Medium &nbsp; / &nbsp; 3 Hard</b>
+    <p>You have 60 seconds per question. You can change your answer until time runs out. Then the answer appears and you earn one point if correct.</p>
+    <button class="primary" id="start" disabled>Start game</button>
+    <p id="error" role="alert">Puzzle bank unavailable. Check that the game files are together.</p>
+  </article>
+  <header hidden id="hud">
+    <span id="progress"></span>
+    <span id="timer" role="timer" aria-label="Time remaining"></span>
+    <span>Score <span id="score"></span>/10</span>
+  </header>
+  <article hidden id="game">
+    <span id="level" class="badge"></span>
+    <h2 id="prompt" tabindex="-1"></h2>
+    <div id="scene"></div>
+    <button hidden id="recall" class="primary">Hide and show question</button>
+    <form id="play" hidden>
+      <button type="button" hidden id="rotate"></button>
+      <div id="choices"></div>
+      <input id="entry" aria-label="Your answer" placeholder="Your answer" autocomplete="off">
+      <button type="button" hidden id="undo">Reset matchsticks</button>
+    </form>
+    <div id="outcome" role="status"></div>
+    <div id="feedback"></div>
+    <button hidden class="primary" id="advance"></button>
+  </article>
+  <article hidden id="results">
+    <span class="badge">Game complete</span>
+    <h2>Your final score</h2>
+    <output id="final"></output>
+    <p id="summary"></p>
+    <button class="primary" id="again">Play again</button>
+  </article>
+</main>
+<script src="prestige-questions.js"></script>
+<script src="player.js"></script>
+<script>
+  let index, score, deadline, latest, interval;
+
+  function startGame() {
+    index = score = 0;
+    el("intro").hidden = el("results").hidden = true;
+    el("hud").hidden = el("game").hidden = false;
+    beginQuestion();
+  }
+
+  function beginQuestion() {
+    current = puzzles[index];
+    el("progress").textContent = `Question ${index+1}/10`;
+    el("level").textContent = current.difficulty;
+    el("score").textContent = score;
+    el("advance").hidden = true;
+    el("outcome").textContent = "";
+    el("play").inert = scene.inert = false;
+    el("undo").hidden = current.category !== "Matchsticks";
+    prepareQuestion();
+    el("prompt").focus({preventScroll:true});
+    window.scrollTo(0,0);
+    latest = "";
+    deadline = Date.now() + 60000;
+    interval = setInterval(updateTimer, 100);
+    updateTimer();
+  }
+
+  function updateTimer() {
+    if (!deadline) return;
+    const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
+    el("timer").textContent = seconds === 60 ? "01:00" : `00:${String(seconds).padStart(2,"0")}`;
+    if (seconds) return;
+    clearInterval(interval);
+    deadline = null;
+    el("play").inert = scene.inert = true;
+    entry.value = latest;
+    const correct = latest.trim() && normalize(latest) === normalize(current.answer);
+    if (correct) score++;
+    el("score").textContent = score;
+    el("outcome").textContent = !latest.trim() ? "No answer" :
+      `${correct ? "Correct! +1" : "Incorrect"} · Your answer: ${latest}`;
+    revealAnswer();
+    feedback.classList.toggle("good",!!correct);
+    el("advance").textContent = index === 9 ? "See final score" : "Next question →";
+    el("advance").hidden = false;
+    el("advance").scrollIntoView({block:"nearest"});
+  }
+
+  document.addEventListener("visibilitychange", updateTimer);
+  function recordAnswer() {
+    if (Date.now() < deadline) latest = entry.value;
+    else updateTimer();
+  }
+  entry.oninput = recordAnswer;
+  el("choices").addEventListener("click", recordAnswer);
+  el("play").addEventListener("click", event => {
+    if (Date.now() >= deadline) {
+      event.stopPropagation();
+      event.preventDefault();
+      updateTimer();
+    }
+  }, true);
+  el("play").onsubmit = event => { event.preventDefault(); entry.blur(); };
+  el("undo").onclick = prepareQuestion;
+  el("recall").onclick = ask;
+  el("advance").onclick = () => {
+    if (el("advance").hidden) return;
+    if (++index < puzzles.length) return beginQuestion();
+    el("game").hidden = el("hud").hidden = el("advance").hidden = true;
+    el("results").hidden = false;
+    el("final").textContent = `${score} / 10`;
+    el("summary").textContent = `${score*10}% correct`;
+    window.scrollTo(0,0);
+  };
+  el("start").onclick = el("again").onclick = startGame;
+  if (typeof puzzles !== "undefined" && typeof prepareQuestion === "function") {
+    if (puzzles.length === 10) {
+      el("error").hidden = true;
+      el("start").disabled = false;
+    } else {
+      el("error").textContent = "A selected question is missing. Refresh the puzzle bank.";
+    }
+  }
+</script>
+</html>
