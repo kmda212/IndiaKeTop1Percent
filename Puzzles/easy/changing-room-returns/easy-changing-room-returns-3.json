@@ -1,0 +1,34 @@
+{
+  "id": "easy-changing-room-returns-3",
+  "category": "Changing-room returns",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. How many counters must Ravi visit?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Kites",
+      "Kites",
+      "Loom",
+      "Naya",
+      "Naya",
+      "Naya",
+      "Sutra"
+    ],
+    "",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Kites",
+      "Sutra",
+      "Naya",
+      "Loom",
+      "Naya",
+      "Naya",
+      "Kites"
+    ]
+  },
+  "explanation": "Items per counter: Kites: 2, Sutra: 1, Naya: 3, Loom: 1."
+}

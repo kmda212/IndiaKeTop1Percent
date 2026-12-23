@@ -1,0 +1,107 @@
+{
+  "id": "hard-shopping-cart-11",
+  "category": "Shopping cart",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Meera needs a size L kurta and one scarf from the same shop. Which shop delivers fastest within ₹1000? Include delivery.",
+  "answer": "Rang",
+  "pattern": [
+    [
+      [
+        "Mela",
+        "L",
+        350,
+        450,
+        0,
+        4
+      ],
+      [
+        "Neel",
+        "M",
+        475,
+        570,
+        30,
+        1
+      ],
+      [
+        "Rang",
+        "L",
+        450,
+        345,
+        80,
+        2
+      ],
+      [
+        "Tara",
+        "L",
+        450,
+        575,
+        0,
+        5
+      ],
+      [
+        "Utsav",
+        "L",
+        300,
+        650,
+        50,
+        3
+      ]
+    ],
+    "L",
+    "delivers fastest within ₹1000"
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Tara",
+        "L",
+        450,
+        575,
+        0,
+        5
+      ],
+      [
+        "Utsav",
+        "L",
+        300,
+        650,
+        50,
+        3
+      ],
+      [
+        "Mela",
+        "L",
+        350,
+        450,
+        0,
+        4
+      ],
+      [
+        "Rang",
+        "L",
+        450,
+        345,
+        80,
+        2
+      ],
+      [
+        "Neel",
+        "M",
+        475,
+        570,
+        30,
+        1
+      ]
+    ]
+  },
+  "options": [
+    "Tara",
+    "Utsav",
+    "Mela",
+    "Rang",
+    "Neel"
+  ],
+  "explanation": "Qualifying shops (kurta + scarf + fee): Utsav: ₹1000, 3d; Mela: ₹800, 4d; Rang: ₹875, 2d."
+}

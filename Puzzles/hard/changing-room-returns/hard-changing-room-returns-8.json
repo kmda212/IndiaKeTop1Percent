@@ -1,0 +1,44 @@
+{
+  "id": "hard-changing-room-returns-8",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Zaraa and Mela share one counter. How many counters receive at least two items?",
+  "answer": "3",
+  "pattern": [
+    [
+      "Aara",
+      "Aara",
+      "Mela",
+      "Mela",
+      "Naya",
+      "Naya",
+      "Naya",
+      "Naya",
+      "Tara",
+      "Zaraa",
+      "Zaraa",
+      "Zaraa"
+    ],
+    " Zaraa and Mela share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Mela",
+      "Mela",
+      "Aara",
+      "Aara",
+      "Zaraa",
+      "Naya",
+      "Zaraa",
+      "Zaraa",
+      "Naya",
+      "Tara",
+      "Naya",
+      "Naya"
+    ]
+  },
+  "explanation": "Items per counter: Aara: 2, Naya: 4, Tara: 1, Zaraa/Mela: 5."
+}

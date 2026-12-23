@@ -1,6 +1,10 @@
 Puzzle bank
 ===========
 Open index.html at the repository root in a browser for untimed practice.
+Open prestige.html for a fixed game (3 easy, 4 medium, 3 hard).
+Each question reveals and scores automatically after 60 seconds.
+Both pages use player.css and player.js. Practice loads Puzzles/bank.js;
+prestige.html uses a separate fixed snapshot in prestige-questions.js.
 After changing JSON, rerun the generator to refresh bank.js for offline play.
 
 Open index.csv to filter by difficulty or category. Paths are relative to
@@ -22,6 +26,9 @@ mixed patterns by difficulty. The subtype field identifies each pattern.
 Calendar IDs 21-40 follow the Calendars pattern table in GameRequirements.md
 in level order. Keep row order and pattern names stable; calendar_pack.py
 adds choices and grids by name. Existing JSON is never overwritten.
+daily_visuals.py generates the seven Everyday visual reasoning categories.
+Board and outfit options A-D correspond to visual.choices in display order.
+Clock angles run clockwise from 12; status times use a 24-hour clock.
 
 question and answer are strings. Show optional explanation only on reveal.
 Render visual alongside the question

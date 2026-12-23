@@ -1,0 +1,46 @@
+{
+  "id": "hard-changing-room-returns-13",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Ritu and Sutra share one counter. How many counters must Ravi visit?",
+  "answer": "5",
+  "pattern": [
+    [
+      "Indi",
+      "Indi",
+      "Indi",
+      "Kites",
+      "Kites",
+      "Naya",
+      "Naya",
+      "Naya",
+      "Ritu",
+      "Sutra",
+      "Sutra",
+      "Sutra",
+      "Tara"
+    ],
+    " Ritu and Sutra share one counter.",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Naya",
+      "Indi",
+      "Ritu",
+      "Kites",
+      "Kites",
+      "Tara",
+      "Sutra",
+      "Naya",
+      "Indi",
+      "Sutra",
+      "Sutra",
+      "Indi",
+      "Naya"
+    ]
+  },
+  "explanation": "Items per counter: Naya: 3, Indi: 3, Kites: 2, Tara: 1, Ritu/Sutra: 4."
+}

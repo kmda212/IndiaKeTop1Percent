@@ -1,0 +1,44 @@
+{
+  "id": "hard-changing-room-returns-17",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Ritu and Indi share one counter. How many counters must Ravi visit?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Indi",
+      "Indi",
+      "Mela",
+      "Naya",
+      "Naya",
+      "Naya",
+      "Naya",
+      "Ritu",
+      "Ritu",
+      "Tara",
+      "Tara",
+      "Tara"
+    ],
+    " Ritu and Indi share one counter.",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Tara",
+      "Tara",
+      "Indi",
+      "Ritu",
+      "Mela",
+      "Naya",
+      "Naya",
+      "Ritu",
+      "Naya",
+      "Naya",
+      "Tara",
+      "Indi"
+    ]
+  },
+  "explanation": "Items per counter: Tara: 3, Mela: 1, Naya: 4, Ritu/Indi: 4."
+}

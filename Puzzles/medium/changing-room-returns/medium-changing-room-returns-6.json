@@ -1,0 +1,42 @@
+{
+  "id": "medium-changing-room-returns-6",
+  "category": "Changing-room returns",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Mora collects its own clothes. How many counters must Ravi visit?",
+  "answer": "5",
+  "pattern": [
+    [
+      "Aara",
+      "Aara",
+      "Loom",
+      "Loom",
+      "Mora",
+      "Mora",
+      "Naya",
+      "Nila",
+      "Nila",
+      "Nila",
+      "Zaraa"
+    ],
+    " Mora collects its own clothes.",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Nila",
+      "Naya",
+      "Aara",
+      "Nila",
+      "Nila",
+      "Mora",
+      "Mora",
+      "Zaraa",
+      "Loom",
+      "Aara",
+      "Loom"
+    ]
+  },
+  "explanation": "Items per counter: Nila: 3, Naya: 1, Aara: 2, Zaraa: 1, Loom: 2."
+}

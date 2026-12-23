@@ -1,0 +1,107 @@
+{
+  "id": "hard-shopping-cart-18",
+  "category": "Shopping cart",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Meera needs a size S kurta and one scarf from the same shop. Which shop is cheapest with delivery in at most 4 days? Include delivery.",
+  "answer": "Tara",
+  "pattern": [
+    [
+      [
+        "Mela",
+        "S",
+        375,
+        400,
+        0,
+        4
+      ],
+      [
+        "Neel",
+        "M",
+        325,
+        420,
+        80,
+        3
+      ],
+      [
+        "Rang",
+        "S",
+        500,
+        300,
+        50,
+        1
+      ],
+      [
+        "Tara",
+        "S",
+        500,
+        220,
+        30,
+        2
+      ],
+      [
+        "Utsav",
+        "S",
+        325,
+        550,
+        0,
+        5
+      ]
+    ],
+    "S",
+    "is cheapest with delivery in at most 4 days"
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Mela",
+        "S",
+        375,
+        400,
+        0,
+        4
+      ],
+      [
+        "Tara",
+        "S",
+        500,
+        220,
+        30,
+        2
+      ],
+      [
+        "Neel",
+        "M",
+        325,
+        420,
+        80,
+        3
+      ],
+      [
+        "Rang",
+        "S",
+        500,
+        300,
+        50,
+        1
+      ],
+      [
+        "Utsav",
+        "S",
+        325,
+        550,
+        0,
+        5
+      ]
+    ]
+  },
+  "options": [
+    "Mela",
+    "Tara",
+    "Neel",
+    "Rang",
+    "Utsav"
+  ],
+  "explanation": "Qualifying shops (kurta + scarf + fee): Mela: ₹775, 4d; Tara: ₹750, 2d; Rang: ₹850, 1d."
+}

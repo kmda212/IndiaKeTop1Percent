@@ -1,0 +1,107 @@
+{
+  "id": "hard-shopping-cart-5",
+  "category": "Shopping cart",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Meera needs a size M kurta and one scarf from the same shop. Which shop delivers fastest within ₹1000? Include delivery.",
+  "answer": "Tara",
+  "pattern": [
+    [
+      [
+        "Mela",
+        "M",
+        350,
+        270,
+        30,
+        5
+      ],
+      [
+        "Neel",
+        "S",
+        325,
+        700,
+        50,
+        6
+      ],
+      [
+        "Rang",
+        "M",
+        325,
+        675,
+        0,
+        4
+      ],
+      [
+        "Tara",
+        "M",
+        400,
+        345,
+        30,
+        1
+      ],
+      [
+        "Utsav",
+        "M",
+        450,
+        650,
+        0,
+        2
+      ]
+    ],
+    "M",
+    "delivers fastest within ₹1000"
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Rang",
+        "M",
+        325,
+        675,
+        0,
+        4
+      ],
+      [
+        "Utsav",
+        "M",
+        450,
+        650,
+        0,
+        2
+      ],
+      [
+        "Mela",
+        "M",
+        350,
+        270,
+        30,
+        5
+      ],
+      [
+        "Tara",
+        "M",
+        400,
+        345,
+        30,
+        1
+      ],
+      [
+        "Neel",
+        "S",
+        325,
+        700,
+        50,
+        6
+      ]
+    ]
+  },
+  "options": [
+    "Rang",
+    "Utsav",
+    "Mela",
+    "Tara",
+    "Neel"
+  ],
+  "explanation": "Qualifying shops (kurta + scarf + fee): Rang: ₹1000, 4d; Mela: ₹650, 5d; Tara: ₹775, 1d."
+}

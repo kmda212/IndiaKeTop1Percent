@@ -1,0 +1,32 @@
+{
+  "id": "easy-changing-room-returns-19",
+  "category": "Changing-room returns",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. How many counters must Ravi visit?",
+  "answer": "3",
+  "pattern": [
+    [
+      "Loom",
+      "Loom",
+      "Mela",
+      "Mela",
+      "Mora",
+      "Mora"
+    ],
+    "",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Mela",
+      "Loom",
+      "Mora",
+      "Mela",
+      "Loom",
+      "Mora"
+    ]
+  },
+  "explanation": "Items per counter: Mela: 2, Loom: 2, Mora: 2."
+}

@@ -1,0 +1,34 @@
+{
+  "id": "hard-board-game-moves-12",
+  "category": "Board game moves",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Tic-tac-toe: which board is impossible after exactly X → O → X? Stop at a win.",
+  "answer": "B",
+  "pattern": [
+    ".XO...O.X",
+    [
+      ".XOOXXO.X",
+      "OXO.X.OXX",
+      "XXO..XOOX",
+      "XXOOO.O.X"
+    ]
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "visual": {
+    "board": ".XO...O.X",
+    "choices": [
+      "XXO..XOOX",
+      "XXOOO.O.X",
+      ".XOOXXO.X",
+      "OXO.X.OXX"
+    ]
+  },
+  "explanation": "Existing marks cannot change. Add only the stated marks in order, stopping at a win."
+}

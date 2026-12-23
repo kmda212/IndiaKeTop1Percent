@@ -1,0 +1,44 @@
+{
+  "id": "hard-changing-room-returns-18",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Nila and Aara share one counter. How many counters receive at least two items?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Aara",
+      "Aara",
+      "Aara",
+      "Indi",
+      "Indi",
+      "Loom",
+      "Loom",
+      "Mela",
+      "Mela",
+      "Nila",
+      "Nila",
+      "Nila"
+    ],
+    " Nila and Aara share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Nila",
+      "Aara",
+      "Mela",
+      "Nila",
+      "Loom",
+      "Nila",
+      "Loom",
+      "Aara",
+      "Indi",
+      "Mela",
+      "Aara",
+      "Indi"
+    ]
+  },
+  "explanation": "Items per counter: Mela: 2, Loom: 2, Indi: 2, Nila/Aara: 6."
+}

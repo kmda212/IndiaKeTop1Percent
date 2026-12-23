@@ -1,0 +1,54 @@
+{
+  "id": "medium-status-expiry-4",
+  "category": "Status expiry",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. Which status disappears first?",
+  "answer": "Poll",
+  "pattern": [
+    [
+      870,
+      900,
+      960,
+      1050
+    ],
+    [
+      420,
+      240,
+      360,
+      150
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "14:30",
+        "7h 00m"
+      ],
+      [
+        "Poll",
+        "15:00",
+        "4h 00m"
+      ],
+      [
+        "Video",
+        "16:00",
+        "6h 00m"
+      ],
+      [
+        "Song",
+        "17:30",
+        "2h 30m"
+      ]
+    ]
+  },
+  "options": [
+    "Photo",
+    "Poll",
+    "Video",
+    "Song"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 21:30, Poll: 19:00, Video: 22:00, Song: 20:00."
+}

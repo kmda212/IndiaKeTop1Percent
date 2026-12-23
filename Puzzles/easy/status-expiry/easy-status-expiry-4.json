@@ -1,0 +1,46 @@
+{
+  "id": "easy-status-expiry-4",
+  "category": "Status expiry",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. Which status disappears first?",
+  "answer": "Video",
+  "pattern": [
+    [
+      540,
+      660,
+      720
+    ],
+    [
+      360,
+      300,
+      60
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "09:00",
+        "6h 00m"
+      ],
+      [
+        "Poll",
+        "11:00",
+        "5h 00m"
+      ],
+      [
+        "Video",
+        "12:00",
+        "1h 00m"
+      ]
+    ]
+  },
+  "options": [
+    "Photo",
+    "Poll",
+    "Video"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 15:00, Poll: 16:00, Video: 13:00."
+}

@@ -1,0 +1,47 @@
+{
+  "id": "easy-status-expiry-9",
+  "category": "Status expiry",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. How many statuses are visible at 14:00? Each disappears exactly at expiry.",
+  "answer": "2",
+  "pattern": [
+    [
+      540,
+      660,
+      720
+    ],
+    [
+      360,
+      480,
+      120
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "09:00",
+        "6h 00m"
+      ],
+      [
+        "Poll",
+        "11:00",
+        "8h 00m"
+      ],
+      [
+        "Video",
+        "12:00",
+        "2h 00m"
+      ]
+    ]
+  },
+  "options": [
+    "0",
+    "1",
+    "2",
+    "3"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 15:00, Poll: 19:00, Video: 14:00."
+}

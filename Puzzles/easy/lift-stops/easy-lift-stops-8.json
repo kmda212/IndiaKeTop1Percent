@@ -1,0 +1,38 @@
+{
+  "id": "easy-lift-stops-8",
+  "category": "Lift stops",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Neha boards here and exits on floor 7. The lift stops only at lit floors. After boarding, how many times do the doors open including her exit?",
+  "answer": "4",
+  "pattern": [
+    {
+      "start": 12,
+      "top": 12,
+      "up": false,
+      "lit": [
+        2,
+        7,
+        8,
+        9,
+        11
+      ]
+    },
+    7,
+    false
+  ],
+  "visual": {
+    "start": 12,
+    "top": 12,
+    "up": false,
+    "lit": [
+      2,
+      7,
+      8,
+      9,
+      11
+    ]
+  },
+  "explanation": "Stops: 11 → 9 → 8 → 7. Count the final stop too."
+}

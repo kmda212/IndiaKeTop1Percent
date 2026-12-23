@@ -1,0 +1,74 @@
+{
+  "id": "easy-dress-the-mannequin-8",
+  "category": "Dress the mannequin",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find Priya’s outfit: purple jeans, a black shirt.",
+  "answer": "C",
+  "pattern": [
+    null,
+    [
+      [
+        "black",
+        "purple",
+        "black",
+        "green"
+      ],
+      [
+        "green",
+        "black",
+        "orange",
+        "black"
+      ],
+      [
+        "green",
+        "black",
+        "purple",
+        "black"
+      ],
+      [
+        "green",
+        "orange",
+        "purple",
+        "orange"
+      ]
+    ]
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "visual": {
+    "board": null,
+    "choices": [
+      [
+        "green",
+        "black",
+        "orange",
+        "black"
+      ],
+      [
+        "black",
+        "purple",
+        "black",
+        "green"
+      ],
+      [
+        "green",
+        "black",
+        "purple",
+        "black"
+      ],
+      [
+        "green",
+        "orange",
+        "purple",
+        "orange"
+      ]
+    ]
+  },
+  "explanation": "The green cap, black shirt, purple jeans and black shoes meet every rule."
+}

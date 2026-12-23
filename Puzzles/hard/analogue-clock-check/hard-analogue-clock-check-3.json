@@ -1,0 +1,26 @@
+{
+  "id": "hard-analogue-clock-check-3",
+  "category": "Analogue clock check",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which hands need adjusting to match the time below the clock?",
+  "answer": "Minute hand",
+  "pattern": {
+    "target": "5:15",
+    "hour": 157.5,
+    "minute": 102
+  },
+  "visual": {
+    "target": "5:15",
+    "hour": 157.5,
+    "minute": 102
+  },
+  "options": [
+    "Neither",
+    "Hour hand",
+    "Minute hand",
+    "Both"
+  ],
+  "explanation": "At 5:15, the long blue hand belongs at minute 15 and the short hand 15/60 of the way from 5 to 6. Hands to adjust: Minute hand."
+}

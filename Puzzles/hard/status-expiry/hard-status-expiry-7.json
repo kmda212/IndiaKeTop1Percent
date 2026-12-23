@@ -1,0 +1,62 @@
+{
+  "id": "hard-status-expiry-7",
+  "category": "Status expiry",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. Which status disappears first?",
+  "answer": "Photo",
+  "pattern": [
+    [
+      1125,
+      1200,
+      1335,
+      1365,
+      1410
+    ],
+    [
+      255,
+      510,
+      480,
+      90,
+      60
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "18:45",
+        "4h 15m"
+      ],
+      [
+        "Poll",
+        "20:00",
+        "8h 30m"
+      ],
+      [
+        "Video",
+        "22:15",
+        "8h 00m"
+      ],
+      [
+        "Song",
+        "22:45",
+        "1h 30m"
+      ],
+      [
+        "Note",
+        "23:30",
+        "1h 00m"
+      ]
+    ]
+  },
+  "options": [
+    "Photo",
+    "Poll",
+    "Video",
+    "Song",
+    "Note"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 23:00, Poll: 04:30 tomorrow, Video: 06:15 tomorrow, Song: 00:15 tomorrow, Note: 00:30 tomorrow."
+}

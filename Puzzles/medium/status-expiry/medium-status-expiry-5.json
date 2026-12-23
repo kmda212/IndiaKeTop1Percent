@@ -1,0 +1,54 @@
+{
+  "id": "medium-status-expiry-5",
+  "category": "Status expiry",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. Which status stays up for the longest duration?",
+  "answer": "Poll",
+  "pattern": [
+    [
+      720,
+      750,
+      810,
+      840
+    ],
+    [
+      210,
+      450,
+      270,
+      330
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "12:00",
+        "3h 30m"
+      ],
+      [
+        "Poll",
+        "12:30",
+        "7h 30m"
+      ],
+      [
+        "Video",
+        "13:30",
+        "4h 30m"
+      ],
+      [
+        "Song",
+        "14:00",
+        "5h 30m"
+      ]
+    ]
+  },
+  "options": [
+    "Photo",
+    "Poll",
+    "Video",
+    "Song"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 15:30, Poll: 20:00, Video: 18:00, Song: 19:30. Compare durations, not expiry times."
+}

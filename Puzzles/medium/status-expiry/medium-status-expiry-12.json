@@ -1,0 +1,55 @@
+{
+  "id": "medium-status-expiry-12",
+  "category": "Status expiry",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. How many statuses are visible at 18:30? Each disappears exactly at expiry.",
+  "answer": "2",
+  "pattern": [
+    [
+      720,
+      780,
+      870,
+      990
+    ],
+    [
+      150,
+      450,
+      240,
+      480
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "12:00",
+        "2h 30m"
+      ],
+      [
+        "Poll",
+        "13:00",
+        "7h 30m"
+      ],
+      [
+        "Video",
+        "14:30",
+        "4h 00m"
+      ],
+      [
+        "Song",
+        "16:30",
+        "8h 00m"
+      ]
+    ]
+  },
+  "options": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 14:30, Poll: 20:30, Video: 18:30, Song: 00:30 tomorrow."
+}

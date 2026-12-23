@@ -1,0 +1,63 @@
+{
+  "id": "hard-status-expiry-9",
+  "category": "Status expiry",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. How many statuses are visible at 23:30? Each disappears exactly at expiry.",
+  "answer": "4",
+  "pattern": [
+    [
+      1155,
+      1200,
+      1275,
+      1305,
+      1395
+    ],
+    [
+      255,
+      360,
+      150,
+      300,
+      375
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "19:15",
+        "4h 15m"
+      ],
+      [
+        "Poll",
+        "20:00",
+        "6h 00m"
+      ],
+      [
+        "Video",
+        "21:15",
+        "2h 30m"
+      ],
+      [
+        "Song",
+        "21:45",
+        "5h 00m"
+      ],
+      [
+        "Note",
+        "23:15",
+        "6h 15m"
+      ]
+    ]
+  },
+  "options": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 23:30, Poll: 02:00 tomorrow, Video: 23:45, Song: 02:45 tomorrow, Note: 05:30 tomorrow."
+}

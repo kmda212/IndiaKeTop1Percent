@@ -1,0 +1,62 @@
+{
+  "id": "hard-status-expiry-2",
+  "category": "Status expiry",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. Which status stays up for the longest duration?",
+  "answer": "Note",
+  "pattern": [
+    [
+      1110,
+      1185,
+      1200,
+      1230,
+      1260
+    ],
+    [
+      240,
+      150,
+      75,
+      495,
+      510
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "18:30",
+        "4h 00m"
+      ],
+      [
+        "Poll",
+        "19:45",
+        "2h 30m"
+      ],
+      [
+        "Video",
+        "20:00",
+        "1h 15m"
+      ],
+      [
+        "Song",
+        "20:30",
+        "8h 15m"
+      ],
+      [
+        "Note",
+        "21:00",
+        "8h 30m"
+      ]
+    ]
+  },
+  "options": [
+    "Photo",
+    "Poll",
+    "Video",
+    "Song",
+    "Note"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 22:30, Poll: 22:15, Video: 21:15, Song: 04:45 tomorrow, Note: 05:30 tomorrow. Compare durations, not expiry times."
+}

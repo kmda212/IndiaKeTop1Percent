@@ -1,0 +1,32 @@
+{
+  "id": "easy-changing-room-returns-8",
+  "category": "Changing-room returns",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. How many counters must Ravi visit?",
+  "answer": "3",
+  "pattern": [
+    [
+      "Loom",
+      "Loom",
+      "Mela",
+      "Naya",
+      "Naya",
+      "Naya"
+    ],
+    "",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Naya",
+      "Naya",
+      "Mela",
+      "Loom",
+      "Naya",
+      "Loom"
+    ]
+  },
+  "explanation": "Items per counter: Naya: 3, Mela: 1, Loom: 2."
+}

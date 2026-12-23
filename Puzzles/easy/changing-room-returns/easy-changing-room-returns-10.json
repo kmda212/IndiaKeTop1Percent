@@ -1,0 +1,34 @@
+{
+  "id": "easy-changing-room-returns-10",
+  "category": "Changing-room returns",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. How many counters must Ravi visit?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Indi",
+      "Kites",
+      "Kites",
+      "Sutra",
+      "Zaraa",
+      "Zaraa",
+      "Zaraa"
+    ],
+    "",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Zaraa",
+      "Kites",
+      "Kites",
+      "Zaraa",
+      "Indi",
+      "Sutra",
+      "Zaraa"
+    ]
+  },
+  "explanation": "Items per counter: Zaraa: 3, Kites: 2, Indi: 1, Sutra: 1."
+}

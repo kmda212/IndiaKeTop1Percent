@@ -1,0 +1,46 @@
+{
+  "id": "easy-status-expiry-11",
+  "category": "Status expiry",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Anu posts these today. Which status stays up for the longest duration?",
+  "answer": "Poll",
+  "pattern": [
+    [
+      480,
+      540,
+      720
+    ],
+    [
+      180,
+      480,
+      120
+    ]
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Photo",
+        "08:00",
+        "3h 00m"
+      ],
+      [
+        "Poll",
+        "09:00",
+        "8h 00m"
+      ],
+      [
+        "Video",
+        "12:00",
+        "2h 00m"
+      ]
+    ]
+  },
+  "options": [
+    "Photo",
+    "Poll",
+    "Video"
+  ],
+  "explanation": "Add each lifetime to its posting time. Expiries: Photo: 11:00, Poll: 17:00, Video: 14:00. Compare durations, not expiry times."
+}

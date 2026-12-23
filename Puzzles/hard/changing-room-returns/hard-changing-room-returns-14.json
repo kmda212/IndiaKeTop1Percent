@@ -1,0 +1,46 @@
+{
+  "id": "hard-changing-room-returns-14",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Tara and Nila share one counter. How many counters receive at least two items?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Indi",
+      "Indi",
+      "Indi",
+      "Indi",
+      "Kites",
+      "Kites",
+      "Kites",
+      "Naya",
+      "Naya",
+      "Nila",
+      "Ritu",
+      "Tara",
+      "Tara"
+    ],
+    " Tara and Nila share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Indi",
+      "Naya",
+      "Kites",
+      "Indi",
+      "Kites",
+      "Tara",
+      "Tara",
+      "Indi",
+      "Indi",
+      "Naya",
+      "Ritu",
+      "Nila",
+      "Kites"
+    ]
+  },
+  "explanation": "Items per counter: Indi: 4, Naya: 2, Kites: 3, Ritu: 1, Tara/Nila: 3."
+}

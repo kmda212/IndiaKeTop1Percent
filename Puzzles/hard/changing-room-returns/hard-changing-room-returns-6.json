@@ -1,0 +1,46 @@
+{
+  "id": "hard-changing-room-returns-6",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Indi and Aara share one counter. How many counters receive at least two items?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Aara",
+      "Aara",
+      "Aara",
+      "Aara",
+      "Indi",
+      "Nila",
+      "Nila",
+      "Sutra",
+      "Tara",
+      "Tara",
+      "Zaraa",
+      "Zaraa",
+      "Zaraa"
+    ],
+    " Indi and Aara share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Aara",
+      "Indi",
+      "Nila",
+      "Zaraa",
+      "Aara",
+      "Sutra",
+      "Aara",
+      "Tara",
+      "Aara",
+      "Tara",
+      "Nila",
+      "Zaraa",
+      "Zaraa"
+    ]
+  },
+  "explanation": "Items per counter: Nila: 2, Zaraa: 3, Sutra: 1, Tara: 2, Indi/Aara: 5."
+}

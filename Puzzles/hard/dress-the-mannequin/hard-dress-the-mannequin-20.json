@@ -1,0 +1,74 @@
+{
+  "id": "hard-dress-the-mannequin-20",
+  "category": "Dress the mannequin",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find Priya’s outfit: black jeans, a green shirt, shoes matching the shirt, no purple cap.",
+  "answer": "A",
+  "pattern": [
+    null,
+    [
+      [
+        "purple",
+        "green",
+        "black",
+        "green"
+      ],
+      [
+        "red",
+        "green",
+        "black",
+        "green"
+      ],
+      [
+        "red",
+        "green",
+        "black",
+        "purple"
+      ],
+      [
+        "red",
+        "purple",
+        "black",
+        "purple"
+      ]
+    ]
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "visual": {
+    "board": null,
+    "choices": [
+      [
+        "red",
+        "green",
+        "black",
+        "green"
+      ],
+      [
+        "red",
+        "purple",
+        "black",
+        "purple"
+      ],
+      [
+        "purple",
+        "green",
+        "black",
+        "green"
+      ],
+      [
+        "red",
+        "green",
+        "black",
+        "purple"
+      ]
+    ]
+  },
+  "explanation": "The red cap, green shirt, black jeans and green shoes meet every rule."
+}

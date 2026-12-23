@@ -1,0 +1,42 @@
+{
+  "id": "medium-changing-room-returns-10",
+  "category": "Changing-room returns",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Loom collects its own clothes. How many counters must Ravi visit?",
+  "answer": "5",
+  "pattern": [
+    [
+      "Kites",
+      "Loom",
+      "Loom",
+      "Loom",
+      "Mela",
+      "Mela",
+      "Naya",
+      "Naya",
+      "Naya",
+      "Ritu",
+      "Sutra"
+    ],
+    " Loom collects its own clothes.",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Sutra",
+      "Ritu",
+      "Mela",
+      "Loom",
+      "Mela",
+      "Naya",
+      "Naya",
+      "Loom",
+      "Kites",
+      "Loom",
+      "Naya"
+    ]
+  },
+  "explanation": "Items per counter: Sutra: 1, Ritu: 1, Mela: 2, Naya: 3, Kites: 1."
+}

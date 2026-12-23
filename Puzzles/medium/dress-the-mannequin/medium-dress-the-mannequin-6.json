@@ -1,0 +1,74 @@
+{
+  "id": "medium-dress-the-mannequin-6",
+  "category": "Dress the mannequin",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find Priya’s outfit: green jeans, a blue shirt, shoes matching the shirt.",
+  "answer": "A",
+  "pattern": [
+    null,
+    [
+      [
+        "red",
+        "blue",
+        "green",
+        "blue"
+      ],
+      [
+        "red",
+        "blue",
+        "green",
+        "purple"
+      ],
+      [
+        "red",
+        "blue",
+        "purple",
+        "blue"
+      ],
+      [
+        "red",
+        "purple",
+        "green",
+        "purple"
+      ]
+    ]
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "visual": {
+    "board": null,
+    "choices": [
+      [
+        "red",
+        "blue",
+        "green",
+        "blue"
+      ],
+      [
+        "red",
+        "blue",
+        "purple",
+        "blue"
+      ],
+      [
+        "red",
+        "purple",
+        "green",
+        "purple"
+      ],
+      [
+        "red",
+        "blue",
+        "green",
+        "purple"
+      ]
+    ]
+  },
+  "explanation": "The red cap, blue shirt, green jeans and blue shoes meet every rule."
+}

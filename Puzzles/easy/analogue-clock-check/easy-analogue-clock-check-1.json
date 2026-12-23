@@ -1,0 +1,24 @@
+{
+  "id": "easy-analogue-clock-check-1",
+  "category": "Analogue clock check",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Does the clock match the time below it?",
+  "answer": "Yes",
+  "pattern": {
+    "target": "3:30",
+    "hour": 105.0,
+    "minute": 180
+  },
+  "visual": {
+    "target": "3:30",
+    "hour": 105.0,
+    "minute": 180
+  },
+  "options": [
+    "Yes",
+    "No"
+  ],
+  "explanation": "At 3:30, the long blue hand belongs at minute 30 and the short hand 30/60 of the way from 3 to 4. Hands to adjust: Neither."
+}

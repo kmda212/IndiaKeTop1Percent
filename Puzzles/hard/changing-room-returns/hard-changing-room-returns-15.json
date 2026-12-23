@@ -1,0 +1,46 @@
+{
+  "id": "hard-changing-room-returns-15",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Mora and Zaraa share one counter. How many counters must Ravi visit?",
+  "answer": "5",
+  "pattern": [
+    [
+      "Indi",
+      "Indi",
+      "Indi",
+      "Mora",
+      "Naya",
+      "Naya",
+      "Nila",
+      "Sutra",
+      "Zaraa",
+      "Zaraa",
+      "Zaraa",
+      "Zaraa",
+      "Zaraa"
+    ],
+    " Mora and Zaraa share one counter.",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Zaraa",
+      "Zaraa",
+      "Mora",
+      "Indi",
+      "Naya",
+      "Zaraa",
+      "Naya",
+      "Zaraa",
+      "Zaraa",
+      "Nila",
+      "Indi",
+      "Indi",
+      "Sutra"
+    ]
+  },
+  "explanation": "Items per counter: Indi: 3, Naya: 2, Nila: 1, Sutra: 1, Mora/Zaraa: 6."
+}

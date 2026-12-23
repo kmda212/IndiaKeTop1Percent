@@ -1,0 +1,90 @@
+{
+  "id": "medium-shopping-cart-13",
+  "category": "Shopping cart",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Meera needs a size L kurta and one scarf from the same shop. Which shop is cheapest with delivery in at most 3 days? Include delivery.",
+  "answer": "Mela",
+  "pattern": [
+    [
+      [
+        "Mela",
+        "L",
+        350,
+        275,
+        50,
+        3
+      ],
+      [
+        "Rang",
+        "M",
+        475,
+        445,
+        30,
+        1
+      ],
+      [
+        "Tara",
+        "L",
+        400,
+        270,
+        80,
+        5
+      ],
+      [
+        "Utsav",
+        "L",
+        475,
+        575,
+        0,
+        2
+      ]
+    ],
+    "L",
+    "is cheapest with delivery in at most 3 days"
+  ],
+  "visual": {
+    "rows": [
+      [
+        "Mela",
+        "L",
+        350,
+        275,
+        50,
+        3
+      ],
+      [
+        "Tara",
+        "L",
+        400,
+        270,
+        80,
+        5
+      ],
+      [
+        "Rang",
+        "M",
+        475,
+        445,
+        30,
+        1
+      ],
+      [
+        "Utsav",
+        "L",
+        475,
+        575,
+        0,
+        2
+      ]
+    ]
+  },
+  "options": [
+    "Mela",
+    "Tara",
+    "Rang",
+    "Utsav"
+  ],
+  "explanation": "Qualifying shops (kurta + scarf + fee): Mela: ₹675, 3d; Utsav: ₹1050, 2d."
+}

@@ -1,0 +1,44 @@
+{
+  "id": "hard-changing-room-returns-3",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Kites and Loom share one counter. How many counters must Ravi visit?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Indi",
+      "Indi",
+      "Kites",
+      "Kites",
+      "Kites",
+      "Kites",
+      "Loom",
+      "Loom",
+      "Loom",
+      "Naya",
+      "Sutra",
+      "Sutra"
+    ],
+    " Kites and Loom share one counter.",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Indi",
+      "Loom",
+      "Sutra",
+      "Indi",
+      "Kites",
+      "Naya",
+      "Kites",
+      "Loom",
+      "Sutra",
+      "Kites",
+      "Kites",
+      "Loom"
+    ]
+  },
+  "explanation": "Items per counter: Indi: 2, Sutra: 2, Naya: 1, Kites/Loom: 7."
+}

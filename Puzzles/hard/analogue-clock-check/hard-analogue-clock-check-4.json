@@ -1,0 +1,26 @@
+{
+  "id": "hard-analogue-clock-check-4",
+  "category": "Analogue clock check",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Which hands need adjusting to match the time below the clock?",
+  "answer": "Both",
+  "pattern": {
+    "target": "1:59",
+    "hour": 44.5,
+    "minute": 6
+  },
+  "visual": {
+    "target": "1:59",
+    "hour": 44.5,
+    "minute": 6
+  },
+  "options": [
+    "Neither",
+    "Hour hand",
+    "Minute hand",
+    "Both"
+  ],
+  "explanation": "At 1:59, the long blue hand belongs at minute 59 and the short hand 59/60 of the way from 1 to 2. Hands to adjust: Both."
+}

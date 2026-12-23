@@ -1,0 +1,44 @@
+{
+  "id": "hard-changing-room-returns-4",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Mora and Indi share one counter. How many counters receive at least two items?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Indi",
+      "Kites",
+      "Kites",
+      "Kites",
+      "Mora",
+      "Nila",
+      "Nila",
+      "Tara",
+      "Tara",
+      "Tara",
+      "Tara",
+      "Tara"
+    ],
+    " Mora and Indi share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Mora",
+      "Tara",
+      "Kites",
+      "Tara",
+      "Tara",
+      "Tara",
+      "Nila",
+      "Tara",
+      "Nila",
+      "Kites",
+      "Kites",
+      "Indi"
+    ]
+  },
+  "explanation": "Items per counter: Tara: 5, Kites: 3, Nila: 2, Mora/Indi: 2."
+}

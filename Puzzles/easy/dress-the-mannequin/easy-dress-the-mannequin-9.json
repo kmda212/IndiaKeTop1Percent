@@ -1,0 +1,74 @@
+{
+  "id": "easy-dress-the-mannequin-9",
+  "category": "Dress the mannequin",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find Priya’s outfit: black jeans, a orange shirt.",
+  "answer": "B",
+  "pattern": [
+    null,
+    [
+      [
+        "orange",
+        "black",
+        "orange",
+        "red"
+      ],
+      [
+        "red",
+        "blue",
+        "black",
+        "red"
+      ],
+      [
+        "red",
+        "orange",
+        "black",
+        "red"
+      ],
+      [
+        "red",
+        "orange",
+        "blue",
+        "red"
+      ]
+    ]
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "visual": {
+    "board": null,
+    "choices": [
+      [
+        "red",
+        "orange",
+        "blue",
+        "red"
+      ],
+      [
+        "red",
+        "orange",
+        "black",
+        "red"
+      ],
+      [
+        "orange",
+        "black",
+        "orange",
+        "red"
+      ],
+      [
+        "red",
+        "blue",
+        "black",
+        "red"
+      ]
+    ]
+  },
+  "explanation": "The red cap, orange shirt, black jeans and red shoes meet every rule."
+}

@@ -9,6 +9,7 @@ import re
 from pathlib import Path
 
 from calendar_pack import challenge
+from daily_visuals import daily
 from everyday import everyday
 from mixed import mixed
 from visual import visual
@@ -98,6 +99,7 @@ def build(root, target, category=None, difficulty=None):
                     data = (challenge(REQUIREMENTS, level, number, puzzle)
                             if key == "calendars" and 21 <= number <= 40 else
                             mixed(key, rank, number, rng, puzzle)
+                            or daily(key, rank, number, rng, puzzle)
                             or everyday(key, rank, rng, puzzle) or visual(key, rank, rng, puzzle)
                             or reasoning(key, rank, rng, puzzle))
                     if not data:

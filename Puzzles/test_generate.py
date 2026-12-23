@@ -8,6 +8,52 @@ from mixed import card_score
 
 
 class BankTests(unittest.TestCase):
+    def test_lift_routes(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 20, "lift-stops")
+            for path in root.rglob("*.json"):
+                item = json.loads(path.read_text(encoding="utf8"))
+                panel = item["visual"]
+                floor = panel["start"]
+                step = 1 if panel["up"] else -1
+                remaining = set(panel["lit"])
+                goal = int(item["question"].split("exits on floor ")[1].split(".")[0])
+                self.assertIn(goal, remaining)
+                stops = 0
+                while goal in remaining:
+                    if not any((s-floor)*step > 0 for s in remaining):
+                        step *= -1
+                    floor += step
+                    self.assertIn(floor, range(1, panel["top"]+1))
+                    if floor in remaining:
+                        remaining.remove(floor)
+                        stops += 1
+                self.assertEqual(int(item["answer"]), stops - ("before her exit" in item["question"]))
+
+    def test_status_expiry_boundary(self):
+        def minutes(label):
+            h, m = map(int, label.split()[0].split(":"))
+            return h*60 + m + (1440 if "tomorrow" in label else 0)
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            build(root, 20, "status-expiry")
+            for path in root.rglob("*.json"):
+                item = json.loads(path.read_text(encoding="utf8"))
+                rows = item["visual"]["rows"]
+                durations = [minutes(d.replace("h ", ":").rstrip("m")) for _, _, d in rows]
+                starts = [minutes(t) for _, t, _ in rows]
+                ends = [a+b for a, b in zip(starts, durations)]
+                if "visible at" in item["question"]:
+                    t = minutes(item["question"].split("visible at ")[1].split("?")[0])
+                    expected = sum(s <= t for s in starts) - sum(e <= t for e in ends)
+                elif "first" in item["question"]:
+                    expected = rows[ends.index(min(ends))][0]
+                else:
+                    expected = rows[durations.index(max(durations))][0]
+                self.assertEqual(item["answer"], str(expected))
+
     def test_calendar_pack(self):
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)

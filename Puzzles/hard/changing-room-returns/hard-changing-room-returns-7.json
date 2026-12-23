@@ -1,0 +1,48 @@
+{
+  "id": "hard-changing-room-returns-7",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Zaraa and Aara share one counter. How many counters must Ravi visit?",
+  "answer": "6",
+  "pattern": [
+    [
+      "Aara",
+      "Aara",
+      "Aara",
+      "Aara",
+      "Indi",
+      "Kites",
+      "Nila",
+      "Nila",
+      "Nila",
+      "Ritu",
+      "Ritu",
+      "Sutra",
+      "Zaraa",
+      "Zaraa"
+    ],
+    " Zaraa and Aara share one counter.",
+    false
+  ],
+  "visual": {
+    "tags": [
+      "Kites",
+      "Ritu",
+      "Nila",
+      "Aara",
+      "Sutra",
+      "Aara",
+      "Aara",
+      "Zaraa",
+      "Aara",
+      "Zaraa",
+      "Nila",
+      "Indi",
+      "Ritu",
+      "Nila"
+    ]
+  },
+  "explanation": "Items per counter: Kites: 1, Ritu: 2, Nila: 3, Sutra: 1, Indi: 1, Zaraa/Aara: 6."
+}

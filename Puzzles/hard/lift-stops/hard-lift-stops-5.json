@@ -1,0 +1,44 @@
+{
+  "id": "hard-lift-stops-5",
+  "category": "Lift stops",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Neha boards here and exits on floor 15. The lift stops only at lit floors. It reverses only after the last lit floor ahead. After boarding, how many times do the doors open including her exit?",
+  "answer": "8",
+  "pattern": [
+    {
+      "start": 13,
+      "top": 20,
+      "up": false,
+      "lit": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        11,
+        12,
+        15
+      ]
+    },
+    15,
+    false
+  ],
+  "visual": {
+    "start": 13,
+    "top": 20,
+    "up": false,
+    "lit": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      11,
+      12,
+      15
+    ]
+  },
+  "explanation": "Stops: 12 → 11 → 7 → 6 → 4 → 3 → 2 → 15. Count the final stop too."
+}

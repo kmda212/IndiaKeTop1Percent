@@ -1,0 +1,48 @@
+{
+  "id": "hard-changing-room-returns-10",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Aara and Kites share one counter. How many counters receive at least two items?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Aara",
+      "Kites",
+      "Kites",
+      "Kites",
+      "Loom",
+      "Nila",
+      "Nila",
+      "Ritu",
+      "Sutra",
+      "Sutra",
+      "Sutra",
+      "Tara",
+      "Tara",
+      "Tara"
+    ],
+    " Aara and Kites share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Aara",
+      "Tara",
+      "Loom",
+      "Tara",
+      "Kites",
+      "Sutra",
+      "Sutra",
+      "Nila",
+      "Sutra",
+      "Kites",
+      "Ritu",
+      "Tara",
+      "Kites",
+      "Nila"
+    ]
+  },
+  "explanation": "Items per counter: Tara: 3, Loom: 1, Sutra: 3, Nila: 2, Ritu: 1, Aara/Kites: 4."
+}

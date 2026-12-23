@@ -1,0 +1,46 @@
+{
+  "id": "hard-changing-room-returns-12",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Ritu and Mela share one counter. How many counters receive at least two items?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Indi",
+      "Indi",
+      "Indi",
+      "Mela",
+      "Mela",
+      "Mora",
+      "Mora",
+      "Ritu",
+      "Sutra",
+      "Tara",
+      "Tara",
+      "Tara",
+      "Tara"
+    ],
+    " Ritu and Mela share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Sutra",
+      "Tara",
+      "Indi",
+      "Mela",
+      "Ritu",
+      "Mora",
+      "Mela",
+      "Tara",
+      "Mora",
+      "Tara",
+      "Tara",
+      "Indi",
+      "Indi"
+    ]
+  },
+  "explanation": "Items per counter: Sutra: 1, Tara: 4, Indi: 3, Mora: 2, Ritu/Mela: 3."
+}

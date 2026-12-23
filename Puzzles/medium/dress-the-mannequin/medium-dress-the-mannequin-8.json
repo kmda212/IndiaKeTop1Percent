@@ -1,0 +1,74 @@
+{
+  "id": "medium-dress-the-mannequin-8",
+  "category": "Dress the mannequin",
+  "difficulty": "medium",
+  "language": "en",
+  "seconds": 60,
+  "question": "Find Priya’s outfit: purple jeans, a black shirt, shoes matching the shirt.",
+  "answer": "D",
+  "pattern": [
+    null,
+    [
+      [
+        "red",
+        "black",
+        "blue",
+        "black"
+      ],
+      [
+        "red",
+        "black",
+        "purple",
+        "black"
+      ],
+      [
+        "red",
+        "black",
+        "purple",
+        "blue"
+      ],
+      [
+        "red",
+        "blue",
+        "purple",
+        "blue"
+      ]
+    ]
+  ],
+  "options": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "visual": {
+    "board": null,
+    "choices": [
+      [
+        "red",
+        "black",
+        "blue",
+        "black"
+      ],
+      [
+        "red",
+        "blue",
+        "purple",
+        "blue"
+      ],
+      [
+        "red",
+        "black",
+        "purple",
+        "blue"
+      ],
+      [
+        "red",
+        "black",
+        "purple",
+        "black"
+      ]
+    ]
+  },
+  "explanation": "The red cap, black shirt, purple jeans and black shoes meet every rule."
+}

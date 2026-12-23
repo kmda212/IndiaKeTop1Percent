@@ -3,98 +3,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Puzzle practice | India Ke Top 1%</title>
-<style>
-  * { box-sizing:border-box }
-  body { margin:0; color:#172643; background:radial-gradient(#e2dbc9 1px,transparent 1px) 0 0/18px 18px #fffaec; font:16px/1.5 system-ui,sans-serif }
-  main { width:min(840px,94%); margin:4vh auto }
-  header,nav,.row { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:12px }
-  h1 { font-size:clamp(24px,5vw,36px); margin:0 0 12px; letter-spacing:-1px }
-  strong { color:#2454bd }
-  #count { background:#ffdb62; padding:6px 14px; border-radius:20px; font-weight:700 }
-  article { margin:18px 0; border:2px solid; padding:clamp(14px,4vw,30px); border-radius:22px; background:white; box-shadow:4px 5px #172643 }
-  button,input,select { padding:10px 14px; border:1.5px solid #adb9d2; border-radius:10px; background:white; font:inherit; color:inherit; max-width:100% }
-  label,button { font-weight:650 }
-  label,nav button { flex:1; min-width:0 }
-  select,input:not([hidden]) { display:block; width:100%; margin:5px 0 12px; font-weight:400 }
-  button,select { cursor:pointer }
-  button:hover:not(:disabled) { border-color:#2050cc }
-  button:disabled { opacity:.5; cursor:default }
-  button[aria-pressed=true],.primary { background:#204fc0; color:white; border-color:#173f9b }
-  h2 { font-size:clamp(17px,3vw,21px); margin:10px 0 18px }
-  #scene:not(:empty) { text-align:center; background:#f1f6ff; border-radius:14px; padding:16px; margin-bottom:18px; overflow:auto; font:700 21px/1.6 monospace; white-space:pre-wrap }
-  #scene svg { width:min(100%,300px); display:block; margin:auto; max-height:210px }
-  #scene span { display:inline-block; margin:6px 12px }
-  #scene.dice { font-size:42px }
-  #scene.matches { background:#172643; color:white; padding:16px 6px; font:500 15px system-ui; container-type:inline-size }
-  .match-board { display:flex; justify-content:center; gap:.12em; margin:0 0 12px; font-size:min(128px,calc(88cqw / var(--digits))) }
-  .match-digit { position:relative; width:1em; height:1.7em }
-  .stick { position:absolute; width:.66em; height:.32em; padding:0; border:none; background:transparent; transform:translate(-50%,-50%); font-size:inherit }
-  .stick.vertical { transform:translate(-50%,-50%) rotate(90deg) }
-  .stick::before { content:""; display:block; height:.09em; border-radius:.04em; background:linear-gradient(#ffdf9d,#d59551); box-shadow:0 3px 4px #0006 }
-  .stick:not(.empty)::after { content:""; position:absolute; right:0; top:.09em; width:.17em; height:.14em; border-radius:50%; background:radial-gradient(at 40% 30%,#ff9e78,#e14135 65%) }
-  .stick.empty::before { background:none; box-shadow:none; outline:2px dashed #98aac7 }
-  .stick.highlight::before { background:#78ffce; box-shadow:0 0 12px #78ffce }
-  .stick.removed::before { outline-color:#ff977e }
-  .stick:disabled { opacity:1 }
-  .stick:enabled:hover,.stick:focus-visible { outline:2px solid white }
-  .sudoku { border-collapse:collapse; margin:auto; border:3px solid #172643; background:white }
-  .sudoku td { width:clamp(40px,13vw,58px); height:clamp(40px,13vw,58px); padding:0; border:1px solid #8290ac; font-size:26px }
-  .sudoku tr:nth-child(2) td { border-bottom:3px solid #172643 }
-  .sudoku td:nth-child(2) { border-right:3px solid #172643 }
-  .sudoku .missing { background:#ffdf76 }
-  .sudoku .solved { background:#d6f9e7; color:#10593f }
-  #scene.stalls { padding:0; border-radius:10px }
-  .stalls table { width:100%; border-collapse:collapse; font:500 clamp(13px,3vw,17px)/1.4 system-ui; white-space:normal }
-  .stalls th,.stalls td { padding:10px 4px }
-  .stalls thead { background:#172643; color:white }
-  .stalls tbody tr:nth-child(even) { background:#e1ebff }
-  #scene.emoji { font-size:clamp(36px,7vw,56px); line-height:1.4; word-break:keep-all }
-  #scene.windows { display:flex; flex-wrap:wrap; justify-content:center; align-items:center; gap:20px }
-  .windows figure { margin:0; max-width:100%; font:600 14px system-ui }
-  .windows figcaption { margin-top:6px }
-  .panes { display:grid; border:2px solid #172643; background:#172643 }
-  .panes div { aspect-ratio:1; border:1px solid #172643; background:#c5e7ff }
-  .red-suit { color:#bc1838 }
-  [aria-pressed=true] .red-suit { color:#ffdfdf }
-  #choices { display:grid; gap:8px; margin-bottom:12px }
-  #scene.views { display:flex; justify-content:space-evenly; padding:8px; gap:6px; font:600 15px system-ui }
-  #scene.views figure { width:30%; max-width:120px; margin:0 }
-  #scene.views svg { height:112px }
-  #choices.models { grid-template-columns:repeat(4,minmax(0,1fr)) }
-  .models button { padding:6px }
-  .models svg { display:block; width:100%; height:145px }
-  #choices.tanks { grid-template-columns:repeat(auto-fit,minmax(min(120px,100%),1fr)) }
-  .tanks button { padding:8px 2px; font-size:15px; text-align:center }
-  .tanks svg { display:block; width:min(100%,160px); margin:6px auto; background:#eef8ff; border-radius:10px }
-  .tanks .water { transform-box:fill-box; transform-origin:bottom; transform:scaleY(0) }
-  .tanks.revealed .water { transform:scaleY(1); animation:fillTank var(--duration) linear }
-  @keyframes fillTank { from { transform:scaleY(0) } }
-  @media(prefers-reduced-motion:reduce) { .tanks.revealed .water { animation:none } }
-  .models .solution, .tanks .solution { background:#d6f9e7; border:2px solid #108157; color:#10593f }
-  #rotate { margin-bottom:10px; font-size:14px; padding:6px 10px }
-  @media(max-width:640px) { #choices.models { grid-template-columns:repeat(2,minmax(0,1fr)) } .models svg { height:120px } }
-  #choices:empty,#feedback:empty { display:none }
-  #feedback { padding:12px; border-radius:10px; background:#fff2cc; font-weight:bold; overflow-wrap:anywhere }
-  #feedback.good { background:#d6f9e7; color:#10593f }
-  small { color:#50617e }
-  @media(max-width:580px) { label { flex-basis:100% } nav button { padding:10px 4px } }
-  #scene.ramps { padding:0; margin:0 auto; max-width:440px; background:#132746; border-radius:16px 16px 0 0 }
-  #scene.ramps svg { width:100%; max-height:none; font:700 15px system-ui }
-  #choices.baskets { display:flex; gap:0; max-width:440px; margin:0 auto 14px; background:#132746; border-radius:0 0 16px 16px; padding-bottom:10px }
-  .baskets button { flex:1; min-width:0; margin:0 1%; padding:9px 0; border-radius:4px 4px 18px 18px; border-top:5px solid #df902c; background:#ffe0a0; color:#482d15; font-size:18px }
-  .baskets button[aria-pressed=true] { background:#2355ce; color:white; border-color:#88cdff }
-  .baskets button.solution { background:#83f4c5; color:#073a32; border-color:#17ad83 }
-  #scene.calendar { padding:8px; font:650 clamp(12px,3vw,17px) system-ui }
-  .calendar table { width:100%; max-width:420px; margin:auto; table-layout:fixed; border-spacing:3px }
-  .calendar table.fragment { max-width:190px }
-  .calendar th { color:#25447c; padding:6px 0 }
-  .calendar td { background:white; padding:9px 0; border-radius:5px }
-  .calendar td:nth-child(n+6) { background:#d6e8ff }
-  .calendar td:empty { background:transparent }
-  .calendar td.marked { background:#ffdc87; color:#522d04; text-decoration:underline }
-  .calendar td.gap { background:#294870; color:white }
-  .calendar .rotated { transform:rotate(180deg) }
-</style>
+<link rel="stylesheet" href="player.css">
 <main>
   <header><div><strong>India Ke Top 1%</strong><h1>Puzzle practice</h1></div><span id="count"></span></header>
   <nav aria-label="Difficulty">
@@ -126,15 +35,19 @@
   </footer>
 </main>
 <script src="Puzzles/bank.js"></script>
+<script src="player.js"></script>
 <script>
-  const el = id => document.getElementById(id);
-  const type = el("type"), picker = el("id"), scene = el("scene"), entry = el("entry");
-  const feedback = el("feedback"), levels = document.querySelectorAll("nav button");
-  let pool, list, current;
+  const type = el("type"), picker = el("id"), levels = document.querySelectorAll("nav button");
+  let pool, list;
+  const params = new URLSearchParams(location.search);
+  const excluded = new Set(params.getAll("exclude"));
+  const ids = params.getAll("question");
+  const bank = ids.length ? ids.map(id => puzzles.find(p => p.id === id)).filter(Boolean) : puzzles;
+  if (ids.length || excluded.size) document.querySelector("h1").textContent = "Filtered puzzle review";
 
   function selectLevel(level) {
     levels.forEach(b => b.setAttribute("aria-pressed", b.value === level));
-    pool = puzzles.filter(p => p.difficulty === level);
+    pool = bank.filter(p => p.difficulty === level && !excluded.has(p.category));
     el("count").textContent = `${pool.length.toLocaleString("en-IN")} puzzles`;
     const previous = type.value;
     const categories = [...new Set(pool.map(p => p.category))];
@@ -146,326 +59,11 @@
   function filter() {
     list = pool.filter(p => !type.value || p.category === type.value);
     picker.replaceChildren(...list.map(p => new Option(p.id,p.id)));
+    if (!list.length) {
+      el("position").textContent = "No matching questions available.";
+      return;
+    }
     show(0);
-  }
-
-  const colours = { B:"#82abff", Y:"#ffda65", M:"#64e0bd", R:"#ff907b", ".":"#324563" };
-  const names = { B:"blue", Y:"yellow", M:"mint", R:"coral", ".":"empty" };
-  function projections({views}) {
-    scene.className = "views";
-    for (const [title,rows] of Object.entries(views)) {
-      const figure = document.createElement("figure");
-      const description = rows.map(row => [...row].map(c => names[c]).join(", ")).join("; ");
-      const cells = rows.map((row,y) => [...row].map((c,x) =>
-        `<rect x="${30*x}" y="${30*y}" width="28" height="28" rx="3" fill="${colours[c]}"/>`
-      ).join("")).join("");
-      const edge = title === "Top" ? '<path d="M0 63H88" stroke="#172643" stroke-width="4"/>' : "";
-      const left = -4 - (3-rows[0].length)*15;
-      figure.innerHTML = `<svg role="img" aria-label="${description}" viewBox="${left} -5 96 ${rows.length*30+10}">${cells}${edge}</svg><figcaption>${title}</figcaption>`;
-      scene.append(figure);
-    }
-  }
-
-  function drawModels(reverse) {
-    const {paint,models,views} = current.visual;
-    const top = 22*views.Front.length;
-    models.forEach((model,i) => {
-      let drawing = '<path d="M48 0l72 36-48 24-72-36Z" fill="#d6ddf0" stroke="#acb9d3"/>';
-      if (reverse) drawing += '<path d="M48 0l72 36" stroke="#172643" stroke-width="4"/>';
-      for (let y=0; y<2; y++) for (let x=0; x<3; x++) {
-        const row = reverse ? 1-y : y, col = reverse ? 2-x : x;
-        for (let z=1; z<=model[row][col]; z++) {
-          drawing += `<g transform="translate(${48+24*(x-y)} ${12*(x+y)-22*z})"
-              fill="${colours[paint[row][col]]}" stroke="#172643" stroke-linejoin="round">
-            <path d="M0 0l24 12-24 12-24-12Z"/>
-            <path d="M-24 12l24 12v22l-24-12Z"/>
-            <path d="M24 12L0 24v22l24-12Z"/>
-            <path d="M24 12L0 24v22l24-12Z" fill="#172643" opacity=".23"/></g>`;
-        }
-      }
-      const button = el("choices").children[i];
-      const rows = model.map((row,y) => row.map((h,x) => h ? `${h} ${names[paint[y][x]]}` : "empty").join(", "));
-      button.setAttribute("aria-label", `${current.options[i]}. Back row: ${rows[0]}. Front row: ${rows[1]}.`);
-      if (!reverse) drawing += '<path d="M0 24l72 36" stroke="#172643" stroke-width="4"/>';
-      button.innerHTML = `<svg aria-hidden="true" viewBox="-5 ${-top-5} 130 ${top+70}">${drawing}</svg>${current.options[i]}`;
-    });
-    el("rotate").textContent = reverse ? "View models from the front" : "View models from behind";
-    el("rotate").onclick = () => drawModels(!reverse);
-  }
-
-  function colourCards(node) {
-    if (current.category !== "Card games" || !/[♥♦]/.test(node.textContent)) return;
-    const parts = node.textContent.split(/(\d*[♥♦])/);
-    node.replaceChildren(...parts.map((text,i) => {
-      if (i % 2 === 0) return text;
-      const red = document.createElement("b");
-      red.className = "red-suit";
-      red.textContent = text;
-      return red;
-    }));
-  }
-
-  function drawWindows(grids) {
-    scene.className = "windows";
-    for (const [rows,cols] of grids) {
-      const figure = document.createElement("figure");
-      figure.style.width = `${cols*28+4}px`;
-      const panes = document.createElement("div");
-      panes.className = "panes";
-      panes.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
-      for (let i=0; i<rows*cols; i++) panes.append(document.createElement("div"));
-      const caption = document.createElement("figcaption");
-      caption.textContent = `${rows} rows × ${cols} columns`;
-      figure.append(panes, caption);
-      scene.append(figure);
-    }
-  }
-
-  function drawTanks(reveal = false) {
-    const choices = el("choices");
-    choices.classList.toggle("revealed", reveal);
-    function tap(x, rate, blocked = false) {
-      return `<g transform="translate(${x},0)">
-        <text y="17" font-size="13">${rate} L/min</text>
-        <path d="M-22 35H0V43" fill="none" stroke="#486782" stroke-width="9"/>
-        <path d="M-18 25H-6M-12 25V33" stroke="#1370be" stroke-width="4"/>
-        ${blocked ? '<path d="M-24 23L6 49M6 23L-24 49" stroke="#c82138" stroke-width="5"/>'
-          : '<path d="M0 49Q-9 61 0 62Q9 61 0 49" fill="#0284c7"/>'}
-      </g>`;
-    }
-    current.visual.forEach(({capacity,inlet,extra,blocked,drain}, i) => {
-      const button = choices.children[i];
-      const rate = inlet + (blocked ? 0 : extra) - drain;
-      const minutes = capacity / rate;
-      const result = reveal ? `${rate} L/min net · ${minutes} min` : "";
-      button.classList.toggle("solution", reveal && String(i+1) === current.answer);
-      button.setAttribute("aria-label", `Tank ${i+1}, ${capacity} litres, ${inlet} litres per minute in`
-        + (extra ? `, second tap ${extra} litres per minute ${blocked ? "blocked" : "open"}` : "")
-        + (drain ? `, ${drain} litres per minute out` : "") + ` ${result}`);
-      button.innerHTML = `Tank ${i+1}
-        <svg aria-hidden="true" viewBox="0 0 140 ${drain ? 203 : 165}" text-anchor="middle" fill="#172643">
-          ${tap(extra ? 35 : 70,inlet)}${extra ? tap(105,extra,blocked) : ""}
-          <rect class="water" style="--duration:${minutes*0.35}s" x="18" y="70" width="104" height="80" fill="#65cefa"/>
-          <path d="M18 66V150H122V66" stroke="#254666" stroke-width="4" fill="none"/>
-          <path d="M20 86h10M20 110h10M20 134h10" stroke="#486782" stroke-width="2"/>
-          <text x="70" y="118" font-size="22">${capacity} L</text>
-          ${drain ? `<path d="M70 150v22m-7-7 7 7 7-7" stroke="#a63614" stroke-width="4" fill="none"/>
-            <text x="70" y="193" fill="#a63614" font-size="15">Out: ${drain} L/min</text>` : ""}
-        </svg>${result}`;
-    });
-  }
-
-  function drawSudoku(grid, answer = "") {
-    const table = document.createElement("table");
-    table.className = "sudoku";
-    table.setAttribute("aria-label", "Mini Sudoku");
-    const body = table.createTBody();
-    let index = 0;
-    for (const digits of grid) {
-      const row = body.insertRow();
-      for (const digit of digits) {
-        const cell = row.insertCell();
-        if (digit === ".") {
-          cell.className = answer ? "solved" : "missing";
-          cell.textContent = answer[index++] || "?";
-        } else cell.textContent = digit;
-      }
-    }
-    scene.replaceChildren(table);
-  }
-
-  function drawStalls(menu) {
-    scene.className = "stalls";
-    const table = document.createElement("table");
-    table.setAttribute("aria-label", "Food stalls");
-    const header = table.createTHead().insertRow();
-    for (const title of ["Stall", "Price", "Food type", "Status"]) {
-      const cell = document.createElement("th");
-      cell.scope = "col";
-      cell.textContent = title;
-      header.append(cell);
-    }
-    const body = table.createTBody();
-    menu.forEach(([price,food,status],i) => {
-      const row = body.insertRow();
-      const number = document.createElement("th");
-      number.scope = "row";
-      number.textContent = i+1;
-      row.append(number);
-      row.insertCell().textContent = `₹${price}`;
-      row.insertCell().textContent = food === "veg" ? "Vegetarian" : "Non-vegetarian";
-      row.insertCell().textContent = status === "open" ? "Open" : "Closed";
-    });
-    scene.append(table);
-  }
-
-  // Same a-g order as the generator: top, upper pair, middle, lower pair, bottom.
-  const segments = ["abcefg","cf","acdeg","acdfg","bcdf","abdfg","abdefg","acf","abcdefg","abcdfg"];
-  const positions = [["top",50,15],["upper left",15,50],["upper right",85,50],
-    ["middle",50,85],["lower left",15,120],["lower right",85,120],["bottom",50,155]];
-
-  function drawMatches(start, solution) {
-    scene.className = "matches";
-    const board = document.createElement("div");
-    board.className = "match-board";
-    board.style.setProperty("--digits",start.length);
-    const hint = document.createElement("div");
-    hint.setAttribute("role","status");
-    hint.textContent = solution ? "Coral marks the original position. Green marks the new one."
-      : "Tap a match, then a dashed space, or type your answer below.";
-    scene.replaceChildren(board,hint);
-    let selected;
-
-    function choose(slot) {
-      if (!slot.classList.contains("empty")) {
-        selected?.classList.remove("highlight");
-        selected = slot;
-        slot.classList.add("highlight");
-        hint.textContent = "Tap a dashed space to place the match.";
-        return;
-      }
-      if (!selected) {
-        hint.textContent = "Select a match first.";
-        return;
-      }
-      const result = [...board.children].map(digit => {
-        const mask = [...digit.children].filter(s => s === slot || (s !== selected && !s.classList.contains("empty")))
-          .map(s => s.dataset.segment).join("");
-        return segments.indexOf(mask);
-      });
-      if (result.includes(-1)) {
-        hint.textContent = "That move leaves an invalid digit. Try another position.";
-        return;
-      }
-      entry.value = result.join("");
-      feedback.textContent = "";
-      drawMatches(start,entry.value);
-      entry.readOnly = true;
-      scene.lastElementChild.textContent = `Your score: ${entry.value}. Check your answer or retry.`;
-    }
-
-    [...start].forEach((value,i) => {
-      const digit = document.createElement("div");
-      digit.className = "match-digit";
-      board.append(digit);
-      positions.forEach(([name,x,y],j) => {
-        const slot = document.createElement("button");
-        const segment = "abcdefg"[j];
-        const wasPresent = segments[value].includes(segment);
-        const present = segments[solution ? solution[i] : value].includes(segment);
-        slot.type = "button";
-        slot.dataset.segment = segment;
-        slot.className = x === 50 ? "stick" : "stick vertical";
-        slot.style.left = `${x/100}em`;
-        slot.style.top = `${y/100}em`;
-        slot.classList.toggle("empty",!present);
-        slot.classList.toggle("highlight",present && !wasPresent);
-        slot.classList.toggle("removed",!present && wasPresent);
-        slot.setAttribute("aria-label",`Digit ${i+1}, ${name}, ${present ? "match" : "empty"}`);
-        slot.disabled = !!solution;
-        slot.onclick = () => choose(slot);
-        digit.append(slot);
-      });
-    });
-  }
-
-  function drawRamps(reveal = false) {
-    const {start,steps,otherRamps} = current.visual;
-    const x = basket => 40 + 80 * current.options.indexOf(String(basket));
-    const bottom = 56 + steps.length * 60;
-    const route = [start];
-    let path = `M${x(start)} 24`;
-    const ramps = [...otherRamps];
-    steps.forEach((step,row) => {
-      const from = route[row], to = from + step;
-      ramps.push([row,from,to]);
-      route.push(to);
-      path += ` V${48+60*row} l${80*step} 30`;
-    });
-    path += ` V${bottom-11}`;
-    const motion = reveal && !matchMedia("(prefers-reduced-motion: reduce)").matches;
-    const ball = reveal ? [x(route.at(-1)),bottom-11] : [x(start),24];
-    scene.className = "ramps";
-    scene.innerHTML = `<svg viewBox="0 0 ${current.options.length*80} ${bottom}" role="img"
-      aria-label="Start above ${start}. Ramps from top to bottom: ${steps.map(s => s<0 ? "left" : "right").join(", ")}. Each moves one basket.">
-      <defs><radialGradient id="marble" cx="30%" cy="25%" r="75%">
-        <stop stop-color="#fff"/><stop offset=".35" stop-color="#ff6554"/><stop offset="1" stop-color="#cd163d"/>
-      </radialGradient></defs>
-      ${current.options.map(n => `<path d="M${x(n)} 45 V${bottom}" stroke="#416085" stroke-dasharray="3 6"/>`).join("")}
-      <text x="${x(start)+22}" y="29" fill="#fff">START</text>
-      ${ramps.map(([row,a,b]) => `<g transform="translate(${x(a)} ${62+row*60}) scale(${b-a} 1)" stroke-linecap="round">
-        <path d="M0 3 L80 33" stroke="#3577ac" stroke-width="9"/>
-        <path d="M0 0 L80 30" stroke="#8ee4ff" stroke-width="6"/>
-        <path d="M33 1 L45 6 L37 11" fill="none" stroke="white" stroke-width="3"/>
-      </g>`).join("")}
-      ${reveal ? `<path d="${path}" fill="none" stroke="#70efbd" stroke-width="3" stroke-dasharray="5 5"/>` : ""}
-      <circle cx="${motion ? 0 : ball[0]}" cy="${motion ? 0 : ball[1]}" r="10" fill="url(#marble)" stroke="#ffe1de">
-        ${motion ? `<animateMotion path="${path}" begin="indefinite" dur="3s" fill="freeze"/>` : ""}
-      </circle></svg>`;
-    if (motion) scene.querySelector("animateMotion").beginElement();
-    if (reveal) feedback.textContent = `Basket ${current.answer}. Follow the marble: ${route.join(" → ")}.`;
-  }
-
-  function drawCalendar({weeks, marked, rotated}) {
-    scene.className = "calendar";
-    const table = document.createElement("table");
-    if (weeks[0].length === 7) {
-      const header = table.createTHead().insertRow();
-      for (const day of ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]) {
-        const th = document.createElement("th");
-        th.scope = "col";
-        th.textContent = day;
-        header.append(th);
-      }
-    } else table.classList.add("fragment");
-    if (rotated) table.classList.add("rotated");
-    const body = table.createTBody();
-    for (const week of weeks) {
-      const row = body.insertRow();
-      for (const day of week) {
-        const cell = row.insertCell();
-        cell.textContent = day ?? "";
-        if (day === "?") cell.className = "gap";
-        if (marked.includes(day)) {
-          cell.className = "marked";
-          cell.setAttribute("aria-label", `${day}, marked`);
-        }
-      }
-    }
-    scene.append(table);
-    if (marked.length) scene.append("Gold = marked dates");
-  }
-
-  function display(data) {
-    scene.replaceChildren();
-    scene.className = "";
-    if (data == null) return;
-    if (current.category === "Calendars" && data.weeks) return drawCalendar(data);
-    if (current.category === "Ball and ramps" && data.steps) return drawRamps();
-    if (current.category === "Water flow") return;
-    if (current.category === "Matchsticks") return drawMatches(data);
-    if (current.category === "Mini Sudoku") return drawSudoku(data);
-    if (current.category === "Counting squares") return drawWindows(data);
-    if (current.category === "Elimination puzzles") return drawStalls(data);
-    if (current.category === "3D views") return projections(data);
-    if (current.category === "Numbered dice") scene.className = "dice";
-    if (current.category === "Emoji puzzles") scene.className = "emoji";
-    if (current.category === "Colour and word matching") {
-      for (const [word,ink] of data) {
-        const label = document.createElement("span");
-        label.textContent = word.toUpperCase();
-        label.style.color = ink;
-        label.setAttribute("aria-label", `${word} in ${ink}`);
-        scene.append(label);
-      }
-    } else if (Array.isArray(data)) {
-      const grid = /Word search|Hidden objects|Shadow matching|Rotated objects|Visual counting|Cube folding/.test(current.category);
-      scene.textContent = data.map(row => Array.isArray(row) ? row.join(" – ") : row)
-        .join(grid || Array.isArray(data[0]) ? "\n" : "   ");
-      colourCards(scene);
-    } else if (typeof data === "object") {
-      scene.textContent = Object.entries(data).map(([item,colour]) => `${item}: ${colour}`).join("\n");
-    } else scene.textContent = data;
   }
 
   function show(index) {
@@ -474,56 +72,7 @@
     el("position").textContent = `${current.subtype || current.category} · ${index+1} of ${list.length}`;
     el("prev").disabled = index === 0;
     el("next").disabled = index === list.length-1;
-    feedback.textContent = entry.value = "";
-    entry.readOnly = false;
-    el("choices").replaceChildren();
-    if (current.preview != null) {
-      el("play").hidden = true;
-      el("recall").hidden = false;
-      el("prompt").textContent = "Memorise this before viewing the question.";
-      display(current.preview);
-    } else ask();
-  }
-
-  function ask() {
-    el("recall").hidden = true;
-    el("play").hidden = false;
-    el("prompt").textContent = current.question;
-    display(current.visual);
-    entry.hidden = !!current.options;
-    const models = current.category === "3D views";
-    const tanks = current.category === "Water flow";
-    const baskets = scene.classList.contains("ramps");
-    el("choices").classList.toggle("baskets", baskets);
-    el("choices").classList.toggle("tanks", tanks);
-    el("choices").classList.remove("revealed");
-    el("choices").classList.toggle("models", models);
-    el("rotate").hidden = !models;
-    for (const value of current.options || []) {
-      const choice = document.createElement("button");
-      choice.type = "button";
-      choice.textContent = value;
-      if (baskets) choice.setAttribute("aria-label", `Basket ${value}`);
-      colourCards(choice);
-      choice.onclick = () => {
-        if (baskets && el("choices").querySelector(".solution")) drawRamps();
-        if (tanks && el("choices").classList.contains("revealed")) drawTanks();
-        entry.value = value;
-        feedback.textContent = "";
-        for (const b of el("choices").children) {
-          b.classList.remove("solution");
-          b.setAttribute("aria-pressed", b === choice);
-        }
-      };
-      el("choices").append(choice);
-    }
-    if (models) drawModels(false);
-    if (tanks) drawTanks();
-  }
-
-  function normalize(value) {
-    const text = value.trim().toLowerCase().replace(/[\[\],;\s]+/g," ").trim();
-    return current.category === "Mini Sudoku" ? text.replaceAll(" ","") : text;
+    prepareQuestion();
   }
 
   el("play").onsubmit = event => {
@@ -533,36 +82,23 @@
     feedback.classList.toggle("good",correct);
     feedback.textContent = !answer ? "Give an answer first." : correct ? "Correct!" : "Not a match. Try again or reveal the saved answer.";
   };
-  el("reveal").onclick = () => {
-    if (current.category === "Matchsticks") drawMatches(current.visual, current.answer);
-    if (current.category === "Mini Sudoku") drawSudoku(current.visual, current.answer);
-    const baskets = scene.classList.contains("ramps");
-    if (current.category === "3D views" || baskets) {
-      el("choices").children[current.options.indexOf(current.answer)].classList.add("solution");
-    }
-    feedback.className = "";
-    feedback.textContent = `Answer: ${current.answer}`;
-    if (baskets) drawRamps(true);
-    if (current.category === "Water flow") {
-      drawTanks(true);
-      const {capacity,inlet,extra,blocked,drain} = current.visual[Number(current.answer)-1];
-      const net = inlet + (blocked ? 0 : extra) - drain;
-      const calculation = `${inlet}${extra && !blocked ? ` + ${extra}` : ""}${drain ? ` − ${drain}` : ""}`;
-      feedback.textContent = `Tank ${current.answer} fills first. `
-        + (blocked ? "Ignore the blocked tap. " : "")
-        + (drain ? `Net flow: ${calculation} = ${net} L/min. ` : "")
-        + `${capacity} L ÷ ${net} L/min = ${capacity/net} minutes.`;
-    }
-    if (current.explanation) feedback.append(document.createElement("br"), current.explanation);
-  };
+  el("reveal").onclick = revealAnswer;
   entry.oninput = () => feedback.textContent = "";
-  levels.forEach(b => b.onclick = () => selectLevel(b.value));
+  levels.forEach(b => {
+    b.disabled = !bank.some(p => p.difficulty === b.value && !excluded.has(p.category));
+    b.onclick = () => selectLevel(b.value);
+  });
   type.onchange = filter;
   picker.onchange = el("retry").onclick = () => show(picker.selectedIndex);
   el("recall").onclick = ask;
   el("prev").onclick = () => show(picker.selectedIndex-1);
   el("next").onclick = () => show(picker.selectedIndex+1);
   el("random").onclick = () => show(Math.floor(Math.random()*list.length));
-  selectLevel("easy");
+  const firstLevel = [...levels].find(b => !b.disabled);
+  if (firstLevel) selectLevel(firstLevel.value);
+  else {
+    el("count").textContent = "No matching questions available.";
+    document.querySelectorAll("button,select,input").forEach(control => control.disabled = true);
+  }
 </script>
 </html>

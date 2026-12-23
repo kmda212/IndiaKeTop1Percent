@@ -1,0 +1,44 @@
+{
+  "id": "hard-changing-room-returns-2",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Mela and Kites share one counter. How many counters receive at least two items?",
+  "answer": "4",
+  "pattern": [
+    [
+      "Indi",
+      "Indi",
+      "Indi",
+      "Indi",
+      "Kites",
+      "Kites",
+      "Kites",
+      "Mela",
+      "Ritu",
+      "Ritu",
+      "Tara",
+      "Tara"
+    ],
+    " Mela and Kites share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Indi",
+      "Ritu",
+      "Ritu",
+      "Kites",
+      "Kites",
+      "Tara",
+      "Indi",
+      "Mela",
+      "Indi",
+      "Indi",
+      "Kites",
+      "Tara"
+    ]
+  },
+  "explanation": "Items per counter: Indi: 4, Ritu: 2, Tara: 2, Mela/Kites: 4."
+}

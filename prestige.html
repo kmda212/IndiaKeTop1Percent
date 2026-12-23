@@ -22,6 +22,7 @@
   #choices button:not(.stick) { min-height:46px; overflow-wrap:anywhere; min-width:0 }
   #choices:not(.baskets) { grid-auto-columns:minmax(0,1fr) }
   #entry { min-height:48px }
+  #play[inert] .answer-hint { display:none }
   #outcome { font-weight:750; margin-top:14px }
   #feedback { margin:8px 0 16px }
   #final { font-size:54px; display:block; color:#204fc0; font-weight:850 }
@@ -58,6 +59,7 @@
       <div id="choices"></div>
       <input id="entry" aria-label="Your answer" placeholder="Your answer" autocomplete="off">
       <button type="button" hidden id="undo">Reset matchsticks</button>
+      <p class="answer-hint">Type or select your answer, then wait for the timer to expire.</p>
     </form>
     <div id="outcome" role="status"></div>
     <div id="feedback"></div>

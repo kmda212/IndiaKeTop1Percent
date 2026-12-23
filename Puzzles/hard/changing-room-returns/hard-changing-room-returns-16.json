@@ -1,0 +1,46 @@
+{
+  "id": "hard-changing-room-returns-16",
+  "category": "Changing-room returns",
+  "difficulty": "hard",
+  "language": "en",
+  "seconds": 60,
+  "question": "Each brand has its own return counter unless stated otherwise. Mora and Zaraa share one counter. How many counters receive at least two items?",
+  "answer": "5",
+  "pattern": [
+    [
+      "Indi",
+      "Indi",
+      "Indi",
+      "Loom",
+      "Loom",
+      "Mora",
+      "Nila",
+      "Nila",
+      "Nila",
+      "Sutra",
+      "Sutra",
+      "Zaraa",
+      "Zaraa"
+    ],
+    " Mora and Zaraa share one counter.",
+    true
+  ],
+  "visual": {
+    "tags": [
+      "Nila",
+      "Sutra",
+      "Nila",
+      "Zaraa",
+      "Nila",
+      "Loom",
+      "Indi",
+      "Loom",
+      "Indi",
+      "Sutra",
+      "Mora",
+      "Zaraa",
+      "Indi"
+    ]
+  },
+  "explanation": "Items per counter: Nila: 3, Sutra: 2, Loom: 2, Indi: 3, Mora/Zaraa: 3."
+}

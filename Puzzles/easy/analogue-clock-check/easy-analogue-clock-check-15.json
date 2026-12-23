@@ -1,0 +1,24 @@
+{
+  "id": "easy-analogue-clock-check-15",
+  "category": "Analogue clock check",
+  "difficulty": "easy",
+  "language": "en",
+  "seconds": 60,
+  "question": "Does the clock match the time below it?",
+  "answer": "No",
+  "pattern": {
+    "target": "11:45",
+    "hour": 22.5,
+    "minute": 270
+  },
+  "visual": {
+    "target": "11:45",
+    "hour": 22.5,
+    "minute": 270
+  },
+  "options": [
+    "Yes",
+    "No"
+  ],
+  "explanation": "At 11:45, the long blue hand belongs at minute 45 and the short hand 45/60 of the way from 11 to 12. Hands to adjust: Hour hand."
+}
