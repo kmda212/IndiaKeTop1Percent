@@ -1,6 +1,7 @@
 Puzzle bank
 ===========
 Open index.html at the repository root in a browser for untimed practice.
+GitHub Pages excludes the root practice page and Puzzles/ via _config.yml.
 Open prestige.html or prestige2.html for two fixed games with different
 category lineups and no shared questions (3 easy, 4 medium, 3 hard).
 Each question reveals and scores automatically after 30 seconds.
