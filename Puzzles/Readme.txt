@@ -3,7 +3,7 @@ Puzzle bank
 Open index.html at the repository root in a browser for untimed practice.
 Open prestige.html or prestige2.html for two fixed games with different
 category lineups and no shared questions (3 easy, 4 medium, 3 hard).
-Each question reveals and scores automatically after 60 seconds.
+Each question reveals and scores automatically after 30 seconds.
 All pages use player.css and player.js. Practice loads Puzzles/bank.js;
 the games load prestige-questions.js and prestige2-questions.js respectively.
 After changing JSON, rerun the generator to refresh bank.js for offline play.

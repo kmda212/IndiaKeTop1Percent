@@ -40,7 +40,7 @@
     <span class="badge">10 questions &middot; 10 categories</span>
     <h2>Ready for the challenge?</h2>
     <b>3 Easy &nbsp; / &nbsp; 4 Medium &nbsp; / &nbsp; 3 Hard</b>
-    <p>You have 60 seconds per question. You can change your answer until time runs out. Then the answer appears and you earn one point if correct.</p>
+    <p>You have 30 seconds per question. You can change your answer until time runs out. Then the answer appears and you earn one point if correct.</p>
     <button class="primary" id="start" disabled>Start game</button>
     <p id="error" role="alert">Puzzle bank unavailable. Check that the game files are together.</p>
   </article>
@@ -98,7 +98,7 @@
     el("prompt").focus({preventScroll:true});
     window.scrollTo(0,0);
     latest = "";
-    deadline = Date.now() + 60000;
+    deadline = Date.now() + 30000;
     interval = setInterval(updateTimer, 100);
     updateTimer();
   }
@@ -106,7 +106,7 @@
   function updateTimer() {
     if (!deadline) return;
     const seconds = Math.max(0, Math.ceil((deadline - Date.now()) / 1000));
-    el("timer").textContent = seconds === 60 ? "01:00" : `00:${String(seconds).padStart(2,"0")}`;
+    el("timer").textContent = `00:${String(seconds).padStart(2,"0")}`;
     if (seconds) return;
     clearInterval(interval);
     deadline = null;
